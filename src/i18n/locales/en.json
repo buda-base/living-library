@@ -1,0 +1,166 @@
+{
+  "header": {
+    "announcement": "Preserving the world's Buddhist textual heritage since 1999",
+    "support": "Support BDRC",
+    "search": "Search"
+  },
+  "nav": {
+    "collections": "Collections",
+    "reading": "Reading Room",
+    "tools": "Tools",
+    "programs": "Programs",
+    "about": "About"
+  },
+  "language": {
+    "label": "Language",
+    "en": "English",
+    "bo": "བོད་ཡིག",
+    "zh": "中文"
+  },
+  "hero": {
+    "badge": "Ratnasāgara · The Ocean of Jewels",
+    "title": "A Digital Library for Buddhist Literature and Wisdom",
+    "searchPlaceholder": "Search works, authors, places, or topics...",
+    "quickLinksLabel": "Quick links — jump into a tradition",
+    "traditions": {
+      "tibetan": "Tibetan",
+      "pali": "Pali / SEA",
+      "sanskrit": "Sanskrit",
+      "chinese": "Chinese"
+    }
+  },
+  "mission": {
+    "eyebrow": "Our mission since 1999",
+    "title": "Preserving the world's Buddhist textual heritage since 1999",
+    "body": "We call our living library <1>Ratnasāgara</1>—the \"Ocean of Jewels.\" The name evokes the legendary library of ancient Nālandā, the great Buddhist university whose vast collected wisdom was lost to history. BDRC exists so that this heritage is never lost again: seeking out, digitizing, organizing, and freely sharing Buddhist literature for scholars, practitioners, and curious minds everywhere."
+  },
+  "curated": {
+    "eyebrow": "Discover",
+    "title": "Curated highlights",
+    "subtitle": "Hand-picked pieces from across the collections—an editor's glimpse of what we preserve, not the full catalog.",
+    "featureTitle": "Explore BUDA 2.0",
+    "featureSubtitle": "The Buddhist Digital Archive",
+    "tibetanCanon": "The Tibetan Canon",
+    "khmer": "Khmer Manuscript Heritage"
+  },
+  "access": {
+    "eyebrow": "Access",
+    "title": "Browse collections by",
+    "subtitle": "The systematic way into the database—search the entire archive by any facet, from tradition to format.",
+    "facets": {
+      "tradition": "Tradition",
+      "collection": "Collection",
+      "people": "People",
+      "place": "Place",
+      "topic": "Topic",
+      "format": "Format"
+    }
+  },
+  "exhibition": {
+    "eyebrow": "Featured online exhibition",
+    "title": "Fragile Palm Leaves",
+    "lead": "A curated deep-dive—one collection, told in full, the way the rest of the archive can be explored.",
+    "body": "Explore a curated digital experience of Southeast Asian Buddhist manuscripts. Discover the intricate script work, ancient conservation techniques, and the diverse regional traditions preserved on these delicate organic materials from the Pali tradition.",
+    "cta": "Enter the Exhibition",
+    "credit": "Photo: Sommai Jaithong, Fragile Palm Leaves Foundation",
+    "paliTitle": "Pali Manuscripts",
+    "paliDesc": "Canonical and non-canonical texts.",
+    "skillingTitle": "The Skilling Collection",
+    "skillingDesc": "A legacy of preservation."
+  },
+  "impact": {
+    "eyebrow": "Our global impact since 1999",
+    "title": "30 Million+ Pages Preserved",
+    "subtitle": "From the high Himalayas to Southeast Asia, BDRC works tirelessly to digitize and preserve endangered Buddhist texts, making them freely available to the world—forever.",
+    "pitch": "Help us digitize and preserve endangered texts. Every $X donation does Y.",
+    "donate": "Donate to BDRC",
+    "share": "Share",
+    "partner": "Learn how libraries, monasteries, and individuals can partner with us to catalog and preserve texts."
+  },
+  "technology": {
+    "eyebrow": "Preservation through innovation",
+    "title": "Technology opening the archive",
+    "subtitle": "Open tools, AI models, and APIs that turn fragile texts into a living, searchable resource for scholars everywhere.",
+    "readMore": "Read more",
+    "error": "Unable to load technology updates right now."
+  },
+  "highlights": {
+    "eyebrow": "From the collection",
+    "title": "Highlights from the archive",
+    "subtitle": "Rare manuscripts, unexpected discoveries, and the stories behind the texts we work to preserve.",
+    "viewAll": "View all",
+    "readStory": "Read the story",
+    "error": "Unable to load archive highlights right now."
+  },
+  "news": {
+    "eyebrow": "What's new",
+    "title": "Latest news & updates",
+    "subtitle": "Releases, new collections, and field notes from our preservation work around the world.",
+    "allNews": "All news",
+    "error": "Unable to load the latest news right now.",
+    "errorLink": "Visit the news page"
+  },
+  "support": {
+    "eyebrow": "Why your support matters",
+    "title": "Help us preserve the next 30 million pages",
+    "body": "Every page we have digitized was made possible by people who believe this heritage must endure. Your gift funds the scanning, OCR, and free access that keep endangered Buddhist texts alive for the next generation of scholars and practitioners.",
+    "donate": "Donate to BDRC",
+    "otherWays": "Other ways to give",
+    "newsletterTitle": "Stay connected",
+    "newsletterDesc": "Scholarly updates on new collections, technical advancements, and online exhibitions—a few times a year.",
+    "emailPlaceholder": "Your email address",
+    "subscribe": "Subscribe"
+  },
+  "footer": {
+    "description": "Digitizing and preserving the world's Buddhist textual heritage since 1999. A 501(c)(3) non-profit organization.",
+    "shareAria": "Share this page",
+    "emailAria": "Email BDRC",
+    "columns": {
+      "resources": "Resources",
+      "organization": "Organization",
+      "legal": "Legal"
+    },
+    "links": {
+      "readingRoom": "Reading Room",
+      "apiDocs": "API Documentation",
+      "librarian": "Librarian Resources",
+      "etexts": "E-Texts & OCR",
+      "ourStory": "Our Story",
+      "geneSmith": "The Gene Smith Legacy",
+      "whoWeAre": "Who we are",
+      "contact": "Contact Us",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Access",
+      "cookies": "Cookie Settings"
+    },
+    "copyright": "© 2026 Buddhist Digital Resource Center. All rights reserved."
+  },
+  "share": {
+    "aria": "Share this page",
+    "x": "X / Twitter",
+    "facebook": "Facebook",
+    "linkedin": "LinkedIn",
+    "email": "Email",
+    "copy": "Copy link",
+    "copied": "Copied!"
+  },
+  "consent": {
+    "banner": "We use essential cookies to run this site and optional analytics cookies to understand how it's used. You can accept, reject, or choose what to allow.",
+    "manage": "Manage",
+    "reject": "Reject",
+    "acceptAll": "Accept all",
+    "title": "Cookie settings",
+    "necessary": "Necessary",
+    "necessaryDesc": "Required for the site to function. Always on.",
+    "analytics": "Analytics",
+    "analyticsDesc": "Helps us understand how the site is used. Optional.",
+    "rejectAll": "Reject all",
+    "save": "Save choices",
+    "close": "Close"
+  },
+  "construction": {
+    "title": "Under construction",
+    "body": "This page is coming soon. In the meantime, explore the rest of the site.",
+    "back": "Back to home"
+  }
+}

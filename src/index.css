@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Ogg";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/ogg-regular.ttf") format("truetype");
+}
+
+@theme {
+  --font-sans: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Ogg", Georgia, "Times New Roman", serif;
+
+  --color-brand: #8b1e2b;
+  --color-brand-hover: #a42a39;
+  --color-maroon: #341010;
+  --color-cream: #fbf4e8;
+  --color-cream-bg: #fbf8f2;
+  --color-gold: #e5a832;
+  --color-gold-soft: #f3c76b;
+  --color-ink: #2a1208;
+  --color-ink-soft: #2a1512;
+}
+
+.material-symbols-outlined {
+  font-family: "Material Symbols Outlined";
+  font-weight: normal;
+  font-style: normal;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  font-feature-settings: "liga";
+  -webkit-font-smoothing: antialiased;
+}
+
+@keyframes ken-burns {
+  0% {
+    transform: scale(1) translate(0, 0);
+  }
+  100% {
+    transform: scale(1.12) translate(-1.5%, -1.5%);
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: var(--color-cream-bg);
+  color: var(--color-ink-soft);
+  -webkit-font-smoothing: antialiased;
+}
