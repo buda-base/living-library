@@ -15,14 +15,22 @@ export function withLang(href: string): string {
   return `${href}${sep}lang=${param}`
 }
 
+// library.bdrc.io is the main archive app — treated as part of the site (same tab).
+function isLibrary(href: string): boolean {
+  return /(^|\/\/|\.)library\.bdrc\.io/i.test(href)
+}
+
 /**
  * Anchor props for a destination. External http(s) links open in a new tab
- * with a safe rel; internal routes and mailto: stay in the same tab.
- * bdrc.io links get the active language appended.
+ * with a safe rel — except library.bdrc.io, which opens in the same tab.
+ * Internal routes and mailto: stay in the same tab. bdrc.io links get the
+ * active language appended.
  */
 export function linkProps(href: string) {
   if (/^https?:/i.test(href)) {
-    return { href: withLang(href), target: "_blank", rel: "noopener noreferrer" } as const
+    const url = withLang(href)
+    if (isLibrary(href)) return { href: url } as const
+    return { href: url, target: "_blank", rel: "noopener noreferrer" } as const
   }
   return { href } as const
 }
