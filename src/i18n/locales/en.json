@@ -43,6 +43,24 @@
     "tibetanCanon": "The Tibetan Canon",
     "khmer": "Khmer Manuscript Heritage"
   },
+  "carousel": {
+    "eyebrow": "Guided pathways",
+    "title": "Explore the living library",
+    "subtitle": "Curated routes into major collections and tools, chosen for first-time visitors—start here if you're not sure where to dig in.",
+    "viewAll": "View all resources",
+    "prev": "Previous cards",
+    "next": "Next cards",
+    "cards": {
+      "digitalDharma": {
+        "title": "Digital Dharma",
+        "subtitle": "Gene Smith's Legacy · Curated Space"
+      },
+      "buda": { "title": "Explore BUDA 2.0", "subtitle": "The Buddhist Digital Archive" },
+      "reading": { "title": "Reading Room", "subtitle": "Online Study Environment" },
+      "ocr": { "title": "OCR & AI Tools", "subtitle": "Search Across Millions of Pages" },
+      "mobile": { "title": "Mobile App", "subtitle": "The Archive in Your Pocket" }
+    }
+  },
   "access": {
     "eyebrow": "Access",
     "title": "Browse collections by",

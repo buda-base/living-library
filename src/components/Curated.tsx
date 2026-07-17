@@ -27,7 +27,8 @@ const SIDE = [
 export default function Curated() {
   const { t } = useTranslation()
   return (
-    <section id="discover" className="mx-auto max-w-[1440px] px-10 pb-20 pt-24">
+    <section id="discover" className="px-10 pb-20 pt-24">
+      <div className="mx-auto max-w-[1440px]">
       <div className="mb-11 border-b border-[rgba(139,30,43,0.18)] pb-[22px]">
         <span className="mb-3 block text-[12px] font-bold uppercase tracking-[0.2em] text-brand">
           {t("curated.eyebrow")}
@@ -63,7 +64,11 @@ export default function Curated() {
         {/* Side stack */}
         <div className="flex flex-col gap-8">
           {SIDE.map((item) => (
-            <a key={item.titleKey} {...linkProps(item.href)} className="group flex flex-col no-underline">
+            <a
+              key={item.titleKey}
+              {...linkProps(item.href)}
+              className="group flex flex-col no-underline"
+            >
               <span className="relative block h-[232px] overflow-hidden border border-[rgba(42,18,8,0.08)] bg-[#F4EBDC]">
                 <img
                   src={item.image}
@@ -77,6 +82,7 @@ export default function Curated() {
             </a>
           ))}
         </div>
+      </div>
       </div>
     </section>
   )

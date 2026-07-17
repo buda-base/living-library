@@ -19,24 +19,26 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-50 w-full">
       {/* Announcement bar */}
-      <div className="flex items-center justify-between gap-6 bg-brand px-10 py-[7px] text-[12px] tracking-[0.08em] text-[rgba(255,250,245,0.92)]">
-        <span className="min-w-0 flex-1 truncate uppercase tracking-[0.18em] opacity-85">
-          {t("header.announcement")}
-        </span>
-        <div className="flex flex-shrink-0 items-center gap-6">
-          <LanguageSwitcher />
-          <a
-            {...linkProps("https://www.bdrc.io/donation/")}
-            className="font-bold uppercase tracking-[0.12em] text-gold-soft no-underline hover:text-[#FFDF9E]"
-          >
-            {t("header.support")}
-          </a>
+      <div className="bg-brand px-10 py-[7px] text-[12px] tracking-[0.08em] text-[rgba(255,250,245,0.92)]">
+        <div className="mx-auto flex max-w-[1440px] items-center justify-between gap-6">
+          <span className="min-w-0 flex-1 truncate uppercase tracking-[0.18em] opacity-85">
+            {t("header.announcement")}
+          </span>
+          <div className="flex flex-shrink-0 items-center gap-6">
+            <LanguageSwitcher />
+            <a
+              {...linkProps("https://www.bdrc.io/donation/")}
+              className="font-bold uppercase tracking-[0.12em] text-gold-soft no-underline hover:text-[#FFDF9E]"
+            >
+              {t("header.support")}
+            </a>
+          </div>
         </div>
       </div>
 
       {/* Main bar */}
-      <div className="border-b border-[rgba(229,168,50,0.25)] bg-maroon">
-        <div className="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-x-7 gap-y-[14px] px-8 py-4">
+      <div className="border-b border-[rgba(229,168,50,0.25)] bg-maroon px-10">
+        <div className="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-x-7 gap-y-[14px] py-4">
           <a
             {...linkProps("https://www.bdrc.io/")}
             className="flex flex-shrink-0 items-center gap-[14px] no-underline"

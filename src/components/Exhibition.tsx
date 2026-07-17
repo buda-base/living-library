@@ -32,7 +32,7 @@ export default function Exhibition() {
         </div>
 
         {/* Content */}
-        <div className="relative flex flex-col justify-center bg-cream-bg px-8 py-20 md:px-24 md:py-[88px]">
+        <div className="relative flex flex-col justify-center bg-cream-bg px-8 py-20 md:py-[88px] md:pl-24 md:pr-[max(6rem,calc((100vw-1440px)/2))]">
           <span className="pointer-events-none absolute left-8 top-8 h-[88px] w-[88px] border-l border-t border-[rgba(139,30,43,0.35)]" />
 
           <span className="mb-6 flex items-center gap-4 text-[12px] font-bold uppercase tracking-[0.2em] text-brand">

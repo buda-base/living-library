@@ -46,8 +46,8 @@ export default function Footer() {
   const { t } = useTranslation()
   const { openSettings } = useConsent()
   return (
-    <footer className="border-t-4 border-brand bg-maroon text-cream">
-      <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-12 px-10 pb-16 pt-20 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
+    <footer className="border-t-4 border-brand bg-maroon px-10 text-cream">
+      <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-12 pb-16 pt-20 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
         {/* Brand column */}
         <div>
           <a
@@ -110,7 +110,7 @@ export default function Footer() {
         ))}
       </div>
 
-      <div className="border-t border-[rgba(251,244,232,0.1)] px-10 py-8 text-center">
+      <div className="mx-auto max-w-[1440px] border-t border-[rgba(251,244,232,0.1)] py-8 text-center">
         <p className="m-0 text-[13px] text-[rgba(251,244,232,0.58)]">{t("footer.copyright")}</p>
       </div>
     </footer>
