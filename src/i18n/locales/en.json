@@ -180,5 +180,9 @@
     "title": "Under construction",
     "body": "This page is coming soon. In the meantime, explore the rest of the site.",
     "back": "Back to home"
+  },
+  "versionUpdate": {
+    "message": "A new version of this site is available.",
+    "action": "Refresh"
   }
 }

@@ -15,6 +15,7 @@ export default function UnderConstruction({ titleKey }: { titleKey?: string }) {
         {titleKey && (
           <span className="mb-3 block text-[12px] font-bold uppercase tracking-[0.2em] text-brand">
             {t(titleKey)}
+            youpi
           </span>
         )}
         <h1 className="m-0 mb-4 font-serif text-[44px] font-normal leading-[1.1] text-ink-soft">

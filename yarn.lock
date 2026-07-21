@@ -269,6 +269,16 @@
   resolved "https://registry.yarnpkg.com/@rolldown/pluginutils/-/pluginutils-1.0.1.tgz#e3fcee093fbb5ce765e1ad088ff4de2889f6f9be"
   integrity sha512-2j9bGt5Jh8hj+vPtgzPtl72j0yRxHAyumoo6TNfAjsLB04UtpSvPbPcDcBMxz7n+9CYB0c1GxQFxYRg2jimqGw==
 
+"@sentinel-js/react@^0.1.6":
+  version "0.1.6"
+  resolved "https://registry.yarnpkg.com/@sentinel-js/react/-/react-0.1.6.tgz#24ef6260f4b5a0cec686c536cc9747e762e00ed4"
+  integrity sha512-gxO/ebbMKb+U4ROgp1AgxTlE9Nn1JwDPQI0j6RFb9UG4jW531FNR5oWtr239jbbj3cGLcfTZeXtAObt8bPjyPw==
+
+"@sentinel-js/vite-plugin@^0.1.5":
+  version "0.1.5"
+  resolved "https://registry.yarnpkg.com/@sentinel-js/vite-plugin/-/vite-plugin-0.1.5.tgz#97915a9b32c06a6033dbd6fdc50b3b0072733926"
+  integrity sha512-VqmMPAeoE10s94VmCLerBp0CQfNF03kvQbH9YEK5MGRju7h8qFscfNnIBKigVLzrm9K/L3XY/xU5uTOmZ8He5g==
+
 "@tailwindcss/node@4.3.2":
   version "4.3.2"
   resolved "https://registry.yarnpkg.com/@tailwindcss/node/-/node-4.3.2.tgz#2ba563b05ff662b9172c9645d78a5edd59f96eb3"

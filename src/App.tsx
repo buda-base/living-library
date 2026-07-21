@@ -3,10 +3,12 @@ import Landing from "./pages/Landing"
 import UnderConstruction from "./pages/UnderConstruction"
 import { ConsentProvider } from "./consent/ConsentContext"
 import CookieConsent from "./components/CookieConsent"
+import VersionUpdate from "./components/VersionUpdate"
 
 export default function App() {
   return (
     <ConsentProvider>
+      <VersionUpdate />
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<Landing />} />
