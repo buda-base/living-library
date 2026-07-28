@@ -3,7 +3,7 @@ import { useTranslation } from "react-i18next"
 import Icon from "./Icon"
 import { linkProps } from "../lib/links"
 
-const VIEW_ALL = "https://library.bdrc.io/"
+const VIEW_ALL = "/buda"
 
 const CARDS = [
   {
@@ -18,7 +18,7 @@ const CARDS = [
     icon: "new_releases",
     image: "/assets/hero.jpg",
     alt: "Newly digitized Buddhist manuscript",
-    href: "https://library.bdrc.io/#samples",
+    href: "/buda#recent-acquisitions",
   },
   {
     key: "reading",
@@ -32,7 +32,7 @@ const CARDS = [
     icon: "explore",
     image: "/assets/lib-buda.jpg",
     alt: "Tibetan manuscript leaf",
-    href: "https://library.bdrc.io/",
+    href: "/buda",
   },
   {
     key: "ocr",

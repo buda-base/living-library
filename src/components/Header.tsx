@@ -6,7 +6,7 @@ import { linkProps } from "../lib/links"
 const NAV = [
   {
     key: "collections",
-    href: "https://library.bdrc.io/osearch/search?type%5B0%5D=Collection",
+    href: "/osearch/search?type%5B0%5D=Collection",
   },
   { key: "reading", href: "/reading" },
   { key: "tools", href: "https://github.com/buda-base/" },

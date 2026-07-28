@@ -7,11 +7,11 @@ const QUICK_LINKS = [
   {
     icon: "temple_buddhist",
     key: "tibetan",
-    href: "https://library.bdrc.io/tradition/bo/?type[0]=Instance&language[0]=LangBo&sortBy=firstScanSyncDate_desc",
+    href: "/tradition/bo/?type[0]=Instance&language[0]=LangBo&sortBy=firstScanSyncDate_desc",
   },
-  { icon: "spa", key: "pali", href: "https://library.bdrc.io/tradition/pi/" },
-  { icon: "history_edu", key: "sanskrit", href: "https://library.bdrc.io/tradition/sa/" },
-  { icon: "draw", key: "chinese", href: "https://library.bdrc.io/tradition/zh/" },
+  { icon: "spa", key: "pali", href: "/tradition/pi/" },
+  { icon: "history_edu", key: "sanskrit", href: "/tradition/sa/" },
+  { icon: "draw", key: "chinese", href: "/tradition/zh/" },
 ]
 
 export default function Hero() {

@@ -4,7 +4,7 @@ import Icon from "./Icon"
 import { withLang } from "../lib/links"
 
 const AUTOSUGGEST_URL = "https://autocomplete.bdrc.io/autosuggest"
-const SEARCH_BASE = "https://library.bdrc.io/osearch/search"
+const SEARCH_BASE = "/osearch/search"
 const MAX_ITEMS = 8
 const DEBOUNCE_MS = 300
 

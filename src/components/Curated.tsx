@@ -2,7 +2,7 @@ import { useTranslation } from "react-i18next"
 import { linkProps } from "../lib/links"
 
 const FEATURE = {
-  href: "https://library.bdrc.io/",
+  href: "/buda",
   image: "/assets/support-bg.jpg",
   alt: "Red lacquered library shelves holding Tibetan texts",
   titleKey: "curated.featureTitle",
@@ -11,7 +11,7 @@ const FEATURE = {
 
 const SIDE = [
   {
-    href: "https://library.bdrc.io/osearch/associated/WA0BC001/search",
+    href: "/osearch/associated/WA0BC001/search",
     image: "/assets/mission-bg.jpg",
     alt: "Gold Tibetan script on black ground",
     titleKey: "curated.tibetanCanon",

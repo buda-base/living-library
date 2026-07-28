@@ -13,7 +13,7 @@ const COLUMNS = [
       { labelKey: "footer.links.librarian", href: "#" }, // TODO: à définir avec l'équipe
       {
         labelKey: "footer.links.etexts",
-        href: "https://library.bdrc.io/osearch/search?etext_access%5B0%5D=3",
+        href: "/osearch/search?etext_access%5B0%5D=3",
       },
     ],
   },
@@ -51,7 +51,7 @@ export default function Footer() {
         {/* Brand column */}
         <div>
           <a
-            {...linkProps("https://library.bdrc.io/")}
+            {...linkProps("/buda")}
             className="mb-7 flex items-center gap-[14px] no-underline"
           >
             <img

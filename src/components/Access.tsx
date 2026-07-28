@@ -6,20 +6,20 @@ const FACETS = [
   {
     icon: "temple_buddhist",
     key: "tradition",
-    href: "https://library.bdrc.io/osearch/search?associatedTradition%5B0%5D=TraditionGeluk",
+    href: "/osearch/search?associatedTradition%5B0%5D=TraditionGeluk",
   },
   {
     icon: "library_books",
     key: "collection",
-    href: "https://library.bdrc.io/osearch/search?inCollection%5B0%5D=PR1PL480",
+    href: "/osearch/search?inCollection%5B0%5D=PR1PL480",
   },
-  { icon: "group", key: "people", href: "https://library.bdrc.io/osearch/search?type%5B0%5D=Person" },
-  { icon: "location_on", key: "place", href: "https://library.bdrc.io/osearch/search?type%5B0%5D=Place" },
-  { icon: "topic", key: "topic", href: "https://library.bdrc.io/osearch/search?type%5B0%5D=Topic" },
+  { icon: "group", key: "people", href: "/osearch/search?type%5B0%5D=Person" },
+  { icon: "location_on", key: "place", href: "/osearch/search?type%5B0%5D=Place" },
+  { icon: "topic", key: "topic", href: "/osearch/search?type%5B0%5D=Topic" },
   {
     icon: "category",
     key: "format",
-    href: "https://library.bdrc.io/osearch/search?printMethod%5B0%5D=PrintMethod_Manuscript",
+    href: "/osearch/search?printMethod%5B0%5D=PrintMethod_Manuscript",
   },
 ]
 
