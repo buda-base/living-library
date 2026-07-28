@@ -85,17 +85,38 @@ BUDA_BUILD=/srv/public-digital-library/build SERVE_ROOT=/srv/www yarn build
 ```
 
 Because it only links top-level names, rebuilding either app is picked up with no
-re-run — hashed files live inside `static/` and `assets/`.
+re-run — with one exception: `index.html` embeds both apps' asset tags, so re-run
+the script (or `yarn build`) after rebuilding BUDA.
+
+On the dev server (`buda4`), nginx serves a single directory,
+`public-digital-library/prod`, so that is where the merged tree goes:
+
+```bash
+cd /usr/local/pdl-dev/public-digital-library && nvm use 14 && yarn build
+cd ../living-library
+BUDA_BUILD=../public-digital-library/build \
+  SERVE_ROOT=/usr/local/pdl-dev/public-digital-library/prod yarn build
+```
+
+Mind the order: BUDA's own `postbuild` republishes `build/` into `prod/`, which
+would otherwise leave BUDA alone there — the merge script must run **after** it,
+and it replaces `prod/` (deleting whatever it was, symlink included).
 
 Three things in that script are not obvious, and each cost a debugging round:
 
-- **BUDA's `index.html` is published as `/_buda.html`**, since this app's owns
-  `/index.html`. It is the rewrite destination for every unlisted path.
-- **`serve -s` cannot work here**, and `serve-handler` applies rewrites
-  *cumulatively*: after a rule matches it re-runs the remaining rules on the
-  result, so a plain `**` catch-all would take `/reading` → `/index.html` →
-  `/_buda.html` and undo itself. Hence the `!(index.html|_buda.html)` exclusions,
-  in two variants (single- and multi-segment paths, which one glob cannot cover).
+- **`index.html` is a dispatcher.** A server may only offer one SPA fallback for
+  paths that are not files — the dev server's nginx does, and its vhost is not
+  ours to change — so a single document has to serve both apps. It embeds both
+  `index.html` files as strings and `document.write`s the one the path calls for.
+  The apps' own documents stay available as `_landing.html` and `_buda.html` for
+  servers that *can* route the fallback per path.
+  Keeping one app's markup as the static skeleton does **not** work:
+  `document.open()` clears the document, but the rest of the original markup stays
+  in the parser's input stream, so that app's bundle loads on top of the one just
+  written and both mount into the same `#root`. Symptom: the right `<title>`, the
+  wrong page.
+  Consequence to keep in mind: do not cache `index.html` aggressively — it changes
+  with every build, since it carries both apps' hashed asset tags.
 - **A self-destroying `service-worker.js` is written** at that URL. BUDA's CRA
   build registers a worker whose navigation route answers *every* navigation with
   the cached `index.html` — this app's, on a shared root — so `/show/…` would never
