@@ -32,33 +32,11 @@ const ns = JSON.parse(readFileSync(join(ROOT, "landing-namespace.json"), "utf8")
 const BUDA_FALLBACK = "_buda.html"
 
 // BUDA's own worker is not shipped: scoped at "/" it would answer every
-// navigation with the cached index.html — the landing's. A self-destroying
-// worker is written at the same URL instead (see KILL_SWITCH_WORKER).
+// navigation with the cached index.html — the landing's. This app ships a
+// self-destroying worker at that URL instead (public/service-worker.js, which
+// the nginx setup also relies on); it is linked from the landing side below.
 const BUDA_SKIP = new Set(["index.html", "service-worker.js", "fonts"])
 const isPrecacheManifest = (name) => name.startsWith("precache-manifest.")
-
-/*
- * Visitors who already installed BUDA's worker are stuck with it: it serves the
- * app from cache, so the app code that now calls unregister() may never run. The
- * browser does re-fetch /service-worker.js to check for updates, and that is the
- * only reliable hook — but it must return valid JS, or the update fails and the
- * old worker survives. This one unregisters itself, drops the caches and reloads
- * open tabs. Keep serving it for as long as old clients may still show up.
- */
-const KILL_SWITCH_WORKER = `/* Retires the service worker this app used to install. */
-self.addEventListener("install", () => self.skipWaiting())
-self.addEventListener("activate", (event) => {
-  event.waitUntil(
-    (async () => {
-      await self.registration.unregister()
-      const keys = await caches.keys()
-      await Promise.all(keys.map((key) => caches.delete(key)))
-      const clients = await self.clients.matchAll({ type: "window" })
-      for (const client of clients) client.navigate(client.url)
-    })(),
-  )
-})
-`
 
 // fonts/ exists in both (Ogg here, Noto* in BUDA) — merged file by file below.
 const LANDING_SKIP = new Set(["fonts", "serve.json", "buda"])
@@ -139,13 +117,16 @@ const serveConfig = {
   ],
 }
 writeFileSync(join(SERVE_ROOT, "serve.json"), JSON.stringify(serveConfig, null, 2) + "\n")
-writeFileSync(join(SERVE_ROOT, "service-worker.js"), KILL_SWITCH_WORKER)
+
+if (!existsSync(join(SERVE_ROOT, "service-worker.js"))) {
+  console.error("build-serve-root: WARNING no service-worker.js — BUDA's own worker would hijack navigations")
+}
 
 console.log(`build-serve-root: ${SERVE_ROOT}`)
 console.log(`  BUDA    ${budaCount} entries + ${BUDA_FALLBACK} (fallback for unlisted paths)`)
 console.log(`  landing ${landingCount} entries, routes: ${ns.routes.join(" ") || "(none)"}`)
 console.log(`  fonts   ${fontCount} files merged`)
-console.log(`  worker  service-worker.js written as a self-destroying stub`)
+console.log(`  worker  service-worker.js from this app (self-destroying stub)`)
 if (conflicts.length) console.log(`  landing won over BUDA for: ${conflicts.join(", ")}`)
 const stats = statSync(join(SERVE_ROOT, BUDA_FALLBACK))
 if (!stats.isFile()) console.error("  WARNING: BUDA fallback does not resolve to a file")
