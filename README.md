@@ -107,22 +107,45 @@ Three things in that script are not obvious, and each cost a debugging round:
 
 ### Server config (nginx)
 
-Untested against a real nginx — paths and `server_name` are placeholders, TLS is
-omitted. Serve `serve-root/` and mirror the two rewrite rules:
+Both variants below are **untested against a real nginx** — paths are
+placeholders and TLS is omitted.
+
+nginx can serve the two builds straight from where they are, with no merge step
+and no extra process. Prefer this when nginx is already serving BUDA:
 
 ```nginx
-root /srv/www;            # the serve-root/ produced by the build
-location = / { }          # index.html — the landing
+root /srv/landing;                 # this app's dist/
+
+location = / { }                   # index.html — the landing
 
 # The landing's routes, mirroring landing-namespace.json.
 location ~ ^/(reading|exhibition(/(pali|skilling))?)$ {
     try_files /index.html =404;
 }
 
-# Everything else is BUDA's: real file if it exists, else its index.
+# Everything else: a file of this app if there is one, otherwise BUDA.
 location / {
-    try_files $uri $uri/ /_buda.html;
+    try_files $uri @buda;
 }
+
+location @buda {
+    root /srv/buda/prod;           # BUDA's build
+    try_files $uri /index.html;    # its index is the fallback for BUDA routes
+}
+```
+
+Checking this app's root first is what resolves the `fonts/` collision on its own:
+`/fonts/ogg-*` is found here, `/fonts/Noto*` falls through to BUDA. It is also why
+`public/service-worker.js` matters — it must win over BUDA's own worker file.
+
+If instead you serve the merged `serve-root/` (as `npx serve` does), the fallback
+is BUDA's index published as `_buda.html`:
+
+```nginx
+root /srv/www;                     # the serve-root/ produced by the build
+location = / { }
+location ~ ^/(reading|exhibition(/(pali|skilling))?)$ { try_files /index.html =404; }
+location / { try_files $uri /_buda.html; }
 ```
 
 ### Reverting to a `/buda/` sub-path
