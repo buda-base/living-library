@@ -58,7 +58,11 @@
       "buda": { "title": "Explore BUDA 2.0", "subtitle": "The Buddhist Digital Archive" },
       "reading": { "title": "Reading Room", "subtitle": "Online Study Environment" },
       "ocr": { "title": "OCR & AI Tools", "subtitle": "Search Across Millions of Pages" },
-      "mobile": { "title": "Mobile App", "subtitle": "The Archive in Your Pocket" }
+      "mobile": { "title": "Mobile App", "subtitle": "The Archive in Your Pocket" },
+      "recentAcquisitions": {
+        "title": "Recent acquisitions",
+        "subtitle": "The Latest Additions to the Archive"
+      }
     }
   },
   "access": {

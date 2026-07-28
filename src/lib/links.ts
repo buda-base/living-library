@@ -11,8 +11,12 @@ export function withLang(href: string): string {
   if (!/(^|\/\/|\.)bdrc\.io/i.test(href)) return href
   const param = LANG_PARAM[i18n.language]
   if (!param) return href
-  const sep = href.includes("?") ? "&" : "?"
-  return `${href}${sep}lang=${param}`
+  // Insert the query param before any #fragment (e.g. "/#samples").
+  const hashIdx = href.indexOf("#")
+  const base = hashIdx >= 0 ? href.slice(0, hashIdx) : href
+  const hash = hashIdx >= 0 ? href.slice(hashIdx) : ""
+  const sep = base.includes("?") ? "&" : "?"
+  return `${base}${sep}lang=${param}${hash}`
 }
 
 // library.bdrc.io is the main archive app — treated as part of the site (same tab).

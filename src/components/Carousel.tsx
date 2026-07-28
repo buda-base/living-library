@@ -14,11 +14,11 @@ const CARDS = [
     href: "https://www.bdrc.io/people/e-gene-smith/",
   },
   {
-    key: "buda",
-    icon: "explore",
-    image: "/assets/lib-buda.jpg",
-    alt: "Tibetan manuscript leaf",
-    href: "https://library.bdrc.io/",
+    key: "recentAcquisitions",
+    icon: "new_releases",
+    image: "/assets/hero.jpg",
+    alt: "Newly digitized Buddhist manuscript",
+    href: "https://library.bdrc.io/#samples",
   },
   {
     key: "reading",
@@ -26,6 +26,13 @@ const CARDS = [
     image: "/assets/lib-reading.jpg",
     alt: "Illuminated manuscript miniature",
     href: "/reading",
+  },
+  {
+    key: "buda",
+    icon: "explore",
+    image: "/assets/lib-buda.jpg",
+    alt: "Tibetan manuscript leaf",
+    href: "https://library.bdrc.io/",
   },
   {
     key: "ocr",

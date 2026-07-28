@@ -18,18 +18,144 @@ yarn build    # type-check + production build
 yarn preview  # preview the build
 ```
 
+## Sharing the site root with the BUDA library app
+
+The library app ([`public-digital-library`](../public-digital-library), React 17 +
+CRA) is served from the **same root** as this landing page, with no prefix — its
+permalinks keep the URLs they always had:
+
+```
+/show/bdr:MW12827        /tradition/pali        /search        /osearch/search
+```
+
+No URL was rewritten, no redirect was added for them. The two codebases stay
+separate; only the URL space is shared, and the split is declared in one file:
+
+**[`landing-namespace.json`](landing-namespace.json)** lists what this landing owns
+— its routes, `/assets/`, `/version.json`, and its own font files. Everything else
+belongs to BUDA, whose `index.html` answers as the fallback. That is what keeps
+unknown paths (any BUDA route, present or future) working without listing them.
+
+> Adding a route to [`src/App.tsx`](src/App.tsx) means adding it to
+> `landing-namespace.json` too, or the server will hand that path to BUDA.
+
+Both [`scripts/build-serve-root.mjs`](scripts/build-serve-root.mjs) (deploy) and
+[`vite.config.ts`](vite.config.ts) (dev proxy) read that file, so the two
+environments cannot drift apart.
+
+### Which app owns what
+
+| | landing | BUDA |
+|---|---|---|
+| routes | `/`, `/reading`, `/exhibition`, `/exhibition/*` | everything else, incl. `/show/:IRI`, `/tradition/*`, `/search`, `/user`, `/login` |
+| home | `/` | `/buda` — the landing owns `/`, so BUDA's home moved there (`src/routes.js`) |
+| assets | `/assets/**`, `/version.json`, `/fonts/ogg-*` | `/static/`, `/icons/`, `/images/`, `/scripts/`, `/tbrc/`, `/tradi/`, `/buda-user-guide/`, `/fonts/Noto*`, ~76 root files (`/config_v2.json`, `/meta.json`, `/library-hero.jpg`, …) |
+
+`fonts/` is the one directory both apps claim; the deploy script merges it file by
+file, this app winning on same-name collisions.
+
+### Dev
+
+```bash
+cd ../public-digital-library && npx serve -s build -l 3000   # or: yarn start
+yarn dev
+```
+
+Anything outside the landing's namespace is forwarded to that port by the
+`buda-dev-proxy` plugin in [`vite.config.ts`](vite.config.ts) — override the target
+with `BUDA_DEV_TARGET`. A plain `server.proxy` entry cannot express this: the split
+is "everything except this list", not a path prefix. The middleware is registered
+in `configureServer`'s body so it runs *before* Vite's static and SPA-fallback
+middlewares, which would otherwise answer `/show/…` with this app's `index.html`.
+
+`optimizeDeps.entries` is pinned to `index.html` for a related reason: the
+dependency scanner crawls every `*.html` under the project, which now includes
+`serve-root/` (symlinks into BUDA's build) and `mockups/`, and then fails on
+imports that only resolve inside those apps.
+
+### Deploy
+
+`yarn build` builds this app and then merges both into `serve-root/` — symlinks
+only, ~120 KB, nothing copied:
+
+```bash
+yarn build
+yarn serve                     # = serve serve-root
+BUDA_BUILD=/srv/public-digital-library/build SERVE_ROOT=/srv/www yarn build
+```
+
+Because it only links top-level names, rebuilding either app is picked up with no
+re-run — hashed files live inside `static/` and `assets/`.
+
+Three things in that script are not obvious, and each cost a debugging round:
+
+- **BUDA's `index.html` is published as `/_buda.html`**, since this app's owns
+  `/index.html`. It is the rewrite destination for every unlisted path.
+- **`serve -s` cannot work here**, and `serve-handler` applies rewrites
+  *cumulatively*: after a rule matches it re-runs the remaining rules on the
+  result, so a plain `**` catch-all would take `/reading` → `/index.html` →
+  `/_buda.html` and undo itself. Hence the `!(index.html|_buda.html)` exclusions,
+  in two variants (single- and multi-segment paths, which one glob cannot cover).
+- **A self-destroying `service-worker.js` is written** at that URL. BUDA's CRA
+  build registers a worker whose navigation route answers *every* navigation with
+  the cached `index.html` — this app's, on a shared root — so `/show/…` would never
+  reach BUDA. The app now calls `unregister()`, but visitors who already have the
+  old worker are served the old app from cache and would never run that code; the
+  browser's update check for `/service-worker.js` is the only reliable hook, and it
+  requires valid JS (HTML or a 404 leaves the old worker in place). Keep serving it
+  as long as old clients may still appear.
+
+### Server config (nginx)
+
+Untested against a real nginx — paths and `server_name` are placeholders, TLS is
+omitted. Serve `serve-root/` and mirror the two rewrite rules:
+
+```nginx
+root /srv/www;            # the serve-root/ produced by the build
+location = / { }          # index.html — the landing
+
+# The landing's routes, mirroring landing-namespace.json.
+location ~ ^/(reading|exhibition(/(pali|skilling))?)$ {
+    try_files /index.html =404;
+}
+
+# Everything else is BUDA's: real file if it exists, else its index.
+location / {
+    try_files $uri $uri/ /_buda.html;
+}
+```
+
+### Reverting to a `/buda/` sub-path
+
+The prefix machinery in BUDA is still in place and idle. Set `homepage` in its
+`package.json` back to `/buda` and rebuild: its bundles, router `basename`,
+react-clear-cache `basePath`, `src/lib/appPath.js` and the `prefix-public-paths`
+post-build pass all follow that one value.
+
 ## Fonts
 
 The page uses three typefaces, matching the mockup:
 
 - **Hanken Grotesk** (body) — loaded from Google Fonts
 - **Material Symbols Outlined** (icons) — loaded from Google Fonts
-- **Ogg** (serif headings) — self-hosted from [`public/fonts/`](public/fonts/)
+- **Ogg** (serif headings, default) — self-hosted from [`public/fonts/`](public/fonts/)
 
 > **⚠️ Ogg licensing note**
 > Ogg (Ogg Roman) is a **commercial typeface by Sharp Type** (© Lucas Sharp).
 > The font file was extracted from the original standalone mockup and is committed
 > here for development convenience only. Before shipping to production / any public
-> deployment, confirm we hold a valid web license for Ogg, or replace it with a
-> licensed alternative. The `--font-serif` token in `src/index.css` falls back to
-> Georgia if the file is removed.
+> deployment, confirm we hold a valid web license for Ogg, or switch the serif font
+> to a licensed / open alternative (see below). The `--font-serif` token in
+> `src/index.css` falls back to Georgia if the file is removed.
+
+### Trying other serif fonts (`?font=`)
+
+The heading serif can be swapped at runtime with the `?font=` URL param
+(handled in [`src/lib/serifFont.ts`](src/lib/serifFont.ts)):
+
+- Presets: `?font=ogg` (default), `?font=prata`, `?font=playfair`, `?font=newsreader`
+- Any Google Fonts family, loaded on the fly: `?font=Cormorant+Garamond`
+- A full Google Fonts URL (host restricted to `fonts.googleapis.com`):
+  `?font=https://fonts.googleapis.com/css2?family=Lora:wght@400..700`
+
+This is meant for previewing/choosing a font; the default stays Ogg.
