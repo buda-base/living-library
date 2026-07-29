@@ -75,10 +75,24 @@ function applySerif(def: FontDef) {
   )
 }
 
+/**
+ * The `?font=` value this page was loaded with, verbatim and only if it resolved
+ * to a usable font — captured at boot so it can be forwarded to the links that
+ * leave this page (see lib/links.ts). BUDA reads the same param, so following a
+ * decorated link keeps the comparison on the same heading font.
+ */
+let activeFontParam: string | null = null
+
+export function serifFontParam(): string | null {
+  return activeFontParam
+}
+
 export function initSerifFont() {
   if (typeof window === "undefined") return
   const param = new URLSearchParams(window.location.search).get("font")
   if (!param) return
   const def = resolveFont(param)
-  if (def) applySerif(def)
+  if (!def) return
+  activeFontParam = param
+  applySerif(def)
 }

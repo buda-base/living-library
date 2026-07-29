@@ -1,4 +1,5 @@
 import i18n from "../i18n/config"
+import { serifFontParam } from "./serifFont"
 
 // bdrc.io accepts a ?lang query param. English is the default (no param).
 const LANG_PARAM: Record<string, string> = {
@@ -22,9 +23,21 @@ function withParams(href: string, params: Record<string, string>): string {
   return `${base}${base.includes("?") ? "&" : "?"}${query}${hash}`
 }
 
-/** Append the active language to bdrc.io links (leaves others untouched). */
+/**
+ * Forward this page's ?font= to same-origin links. BUDA shares this origin (see
+ * README) and reads the same param, so a link followed with ?font=prata keeps
+ * the same heading font on the other side instead of falling back to Ogg.
+ * No-op when the page was loaded without the param, i.e. in production.
+ */
+function withFont(href: string): string {
+  if (/^[a-z][a-z0-9+.-]*:/i.test(href)) return href // absolute URL or mailto:
+  const font = serifFontParam()
+  return font ? withParams(href, { font: encodeURIComponent(font) }) : href
+}
+
+/** The active language on bdrc.io links, this page's ?font= on same-origin ones. */
 export function withLang(href: string): string {
-  if (!BDRC_HOST.test(href)) return href
+  if (!BDRC_HOST.test(href)) return withFont(href)
   const param = LANG_PARAM[i18n.language]
   return param ? withParams(href, { lang: param }) : href
 }
@@ -58,5 +71,5 @@ export function linkProps(href: string) {
   if (/^https?:/i.test(href)) {
     return { href: withSiteParams(href), target: "_blank", rel: "noopener noreferrer" } as const
   }
-  return { href } as const
+  return { href: withFont(href) } as const
 }
