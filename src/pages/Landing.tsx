@@ -10,8 +10,12 @@ import Technology from "../components/Technology"
 import News from "../components/News"
 import Support from "../components/Support"
 import Footer from "../components/Footer"
+import useHashScroll from "../hooks/useHashScroll"
 
 export default function Landing() {
+  // Arriving on "/#browse" should scroll, as it would on a served document
+  useHashScroll()
+
   return (
     <>
       <Header />

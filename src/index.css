@@ -51,6 +51,13 @@ html {
   scroll-behavior: smooth;
 }
 
+/* The header is sticky: without this margin an anchored section stops behind it
+   and its heading stays hidden. useHashScroll publishes the measured height;
+   200px is the fallback for when the script has not run. */
+section[id] {
+  scroll-margin-top: var(--anchor-offset, 200px);
+}
+
 body {
   margin: 0;
   font-family: var(--font-sans);
