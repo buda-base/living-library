@@ -20,13 +20,14 @@ const CARDS = [
     alt: "Newly digitized Buddhist manuscript",
     href: "/buda#recent-acquisitions",
   },
-  {
-    key: "reading",
-    icon: "local_library",
-    image: "/assets/lib-reading.jpg",
-    alt: "Illuminated manuscript miniature",
-    href: "/reading",
-  },
+  // Reading room off until it exists — re-enable with the /reading page.
+  // {
+  //   key: "reading",
+  //   icon: "local_library",
+  //   image: "/assets/lib-reading.jpg",
+  //   alt: "Illuminated manuscript miniature",
+  //   href: "/reading",
+  // },
   {
     key: "buda",
     icon: "explore",

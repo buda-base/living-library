@@ -8,7 +8,8 @@ const COLUMNS = [
   {
     titleKey: "footer.columns.resources",
     links: [
-      { labelKey: "footer.links.readingRoom", href: "/reading" },
+      // Reading room off until it exists — re-enable with the /reading page.
+      // { labelKey: "footer.links.readingRoom", href: "/reading" },
       { labelKey: "footer.links.apiDocs", href: "https://github.com/buda-base/" },
       { labelKey: "footer.links.librarian", href: "#" }, // TODO: à définir avec l'équipe
       {

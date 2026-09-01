@@ -8,7 +8,8 @@ const NAV = [
     key: "collections",
     href: "/osearch/search?type%5B0%5D=Collection",
   },
-  { key: "reading", href: "/reading" },
+  // Reading room off until it exists — re-enable with the /reading page.
+  // { key: "reading", href: "/reading" },
   { key: "tools", href: "https://github.com/buda-base/" },
   { key: "programs", href: "https://www.bdrc.io/programs/" },
   { key: "about", href: "https://www.bdrc.io/about-us/" },
