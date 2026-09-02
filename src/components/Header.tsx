@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom"
 import { useTranslation } from "react-i18next"
 import Icon from "./Icon"
 import LanguageSwitcher from "./LanguageSwitcher"
@@ -41,8 +42,12 @@ export default function Header() {
       {/* Main bar */}
       <div className="border-b border-[rgba(229,168,50,0.25)] bg-maroon px-10">
         <div className="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-x-7 gap-y-[14px] py-4">
-          <a
-            {...linkProps("https://www.bdrc.io/")}
+          {/* The brand is this page's own home, not bdrc.io — it came pointing
+              there from the standalone mockup. Routed rather than a plain href so
+              it costs nothing on the landing itself; linkProps still carries the
+              page's ?font= across. */}
+          <Link
+            to={linkProps("/").href}
             className="flex flex-shrink-0 items-center gap-[14px] no-underline"
           >
             <img
@@ -57,7 +62,7 @@ export default function Header() {
                 Resource Center
               </span>
             </span>
-          </a>
+          </Link>
 
           <nav className="flex min-w-0 flex-1 flex-wrap items-center justify-end gap-x-2 gap-y-[10px]">
             {NAV.map((item) => (

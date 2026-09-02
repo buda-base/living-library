@@ -51,8 +51,11 @@ export default function Footer() {
       <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-12 pb-16 pt-20 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
         {/* Brand column */}
         <div>
+          {/* The organisation, not the site: this column is the 501(c)(3) blurb and
+              the Organization links, all of which live on bdrc.io. The header's
+              brand is the one that goes to this page's own home. */}
           <a
-            {...linkProps("/buda")}
+            {...linkProps("https://www.bdrc.io/")}
             className="mb-7 flex items-center gap-[14px] no-underline"
           >
             <img
