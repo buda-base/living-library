@@ -5,6 +5,9 @@
     "search": "འཚོལ་ཞིབ།"
   },
   "nav": {
+    "home": "གཙོ་ངོས།",
+    "breadcrumb": "ལམ་ཐིག",
+    "gettingStarted": "འགོ་འཛུགས།",
     "collections": "ཕྱོགས་བསྒྲིགས།",
     "reading": "ཀློག་ཁང་།",
     "tools": "ལག་ཆ།",

@@ -20,6 +20,7 @@ const BUDA_TARGET = process.env.BUDA_DEV_TARGET ?? 'http://localhost:3000'
 
 const ns = JSON.parse(readFileSync(new URL('./landing-namespace.json', import.meta.url), 'utf8')) as {
   routes: string[]
+  routePrefixes: string[]
   assetPrefixes: string[]
   assetFiles: string[]
   fontFilePrefixes: string[]
@@ -32,6 +33,7 @@ const VITE_INTERNAL = ['/@', '/__vite', '/src/', '/node_modules/']
 
 function isLandingPath(pathname: string): boolean {
   if (pathname === '/' || ns.routes.includes(pathname)) return true
+  if (ns.routePrefixes.some((p) => pathname.startsWith(p))) return true
   if (ns.assetFiles.includes(pathname)) return true
   if (ns.assetPrefixes.some((p) => pathname.startsWith(p))) return true
   if (VITE_INTERNAL.some((p) => pathname.startsWith(p))) return true

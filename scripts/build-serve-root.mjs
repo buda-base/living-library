@@ -139,8 +139,10 @@ const dispatcher = `<!doctype html>
    Serves the landing page on its own paths, the BUDA library app on all others. */
 (function () {
   var LANDING_PATHS = ${JSON.stringify(["/", ...ns.routes])};
+  var LANDING_PREFIXES = ${JSON.stringify(ns.routePrefixes ?? [])};
   var path = location.pathname.replace(/\\/+$/, "") || "/";
-  var doc = LANDING_PATHS.indexOf(path) !== -1 ? ${asLiteral(landingIndex)} : ${asLiteral(budaIndex)};
+  var isLanding = LANDING_PATHS.indexOf(path) !== -1 || LANDING_PREFIXES.some(function (p) { return path.indexOf(p) === 0 });
+  var doc = isLanding ? ${asLiteral(landingIndex)} : ${asLiteral(budaIndex)};
   document.open();
   document.write(doc);
   document.close();
@@ -169,7 +171,7 @@ if (!existsSync(join(SERVE_ROOT, "service-worker.js"))) {
 console.log(`build-serve-root: ${SERVE_ROOT}`)
 console.log(`  BUDA    ${budaCount} entries + ${BUDA_FALLBACK} (same document as the dispatcher swaps in)`)
 console.log(`  landing ${landingCount} entries, routes: ${ns.routes.join(" ") || "(none)"}`)
-console.log(`  index   dispatcher: landing markup, swaps to BUDA outside ${["/", ...ns.routes].length} paths`)
+console.log(`  index   dispatcher: landing markup, swaps to BUDA outside ${["/", ...ns.routes].length} paths + ${(ns.routePrefixes ?? []).length} prefixes`)
 console.log(`  fonts   ${fontCount} files merged`)
 console.log(`  worker  service-worker.js from this app (self-destroying stub)`)
 if (conflicts.length) console.log(`  landing won over BUDA for: ${conflicts.join(", ")}`)

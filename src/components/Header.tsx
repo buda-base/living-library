@@ -4,6 +4,7 @@ import LanguageSwitcher from "./LanguageSwitcher"
 import { linkProps } from "../lib/links"
 
 const NAV = [
+  { key: "gettingStarted", href: "/getting-started" },
   {
     key: "collections",
     href: "/osearch/search?type%5B0%5D=Collection",

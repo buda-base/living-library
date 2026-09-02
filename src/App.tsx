@@ -1,6 +1,7 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom"
 import Landing from "./pages/Landing"
 import UnderConstruction from "./pages/UnderConstruction"
+import GettingStarted from "./pages/GettingStarted"
 import { ConsentProvider } from "./consent/ConsentContext"
 import CookieConsent from "./components/CookieConsent"
 import VersionUpdate from "./components/VersionUpdate"
@@ -12,6 +13,8 @@ export default function App() {
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<Landing />} />
+          <Route path="/getting-started" element={<GettingStarted />} />
+          <Route path="/getting-started/:slug" element={<GettingStarted />} />
           <Route path="/reading" element={<UnderConstruction titleKey="nav.reading" />} />
           <Route path="/exhibition" element={<UnderConstruction titleKey="exhibition.title" />} />
           <Route

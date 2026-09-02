@@ -5,6 +5,9 @@
     "search": "Search"
   },
   "nav": {
+    "home": "Home",
+    "breadcrumb": "Breadcrumb",
+    "gettingStarted": "Getting started",
     "collections": "Collections",
     "reading": "Reading Room",
     "tools": "Tools",

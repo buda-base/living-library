@@ -1,0 +1,427 @@
+/*
+ * Getting started / orientation pages — ported from the "BUDA Hub Welcome"
+ * design canvas (mockups/2026-08-21-buda-hub-pages/hub.css).
+ *
+ * Everything is scoped under .hub-page: these pages sit inside the landing's
+ * own chrome (Header + Footer), so the design's own topbar and footer rules are
+ * deliberately absent. Tailwind's preflight has already flattened headings and
+ * lists, hence the explicit sizes below.
+ *
+ * The heading face is the app's --font-serif, not the design's hardcoded Prata,
+ * so the ?font= switcher (lib/serifFont.ts) reaches these pages too.
+ */
+.hub-page {
+  --hub-card: #fffefa;
+  --hub-muted: #7d6350;
+  --hub-body: #5c4a42;
+  --hub-line: rgba(42, 18, 8, 0.12);
+  --hub-band: #f4ebdc;
+
+  font-size: 16.5px;
+  line-height: 1.65;
+  color: var(--color-ink-soft);
+  background: var(--color-cream-bg);
+}
+
+.hub-page .wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+.hub-page a {
+  color: var(--color-brand);
+  text-decoration: none;
+}
+.hub-page a:hover {
+  color: var(--color-brand-hover);
+}
+
+/* ---- hero ------------------------------------------------------------- */
+.hub-page .hero {
+  position: relative;
+  overflow: hidden;
+  background: var(--color-maroon);
+}
+.hub-page .hero-img {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center 22%;
+  animation: ken-burns 40s ease-in-out infinite alternate;
+}
+.hub-page .hero-veil {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(52, 16, 16, 0.08) 0%,
+    rgba(52, 16, 16, 0.22) 34%,
+    rgba(52, 16, 16, 0.7) 62%,
+    rgba(52, 16, 16, 0.9) 100%
+  );
+}
+.hub-page .hero-in {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 76px 28px;
+  min-height: 420px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+.hub-page .hero-txt {
+  max-width: 520px;
+}
+.hub-page .hero .eyebrow {
+  color: var(--color-gold-soft);
+  margin-bottom: 14px;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.75);
+}
+.hub-page .hero h1 {
+  color: var(--color-cream);
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+}
+.hub-page .hero .standfirst {
+  color: rgba(251, 244, 232, 0.92);
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.5);
+}
+.hub-page .hero .standfirst strong {
+  color: var(--color-cream);
+}
+.hub-page .hero .cta {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+/* The design only ever put the ghost variant on the light page-head band;
+   against the veiled hero its maroon on maroon disappears. */
+.hub-page .hero .cta.ghost {
+  border-color: rgba(251, 244, 232, 0.7);
+  color: var(--color-cream);
+}
+.hub-page .hero .cta.ghost:hover {
+  background: var(--color-cream);
+  color: var(--color-maroon);
+  border-color: var(--color-cream);
+}
+
+/* ---- breadcrumb ------------------------------------------------------- */
+/* BUDA's .ariane, ported: 13.5px, maroon links with no underline until hover,
+   the current page as plain ink, and a ">" inserted by CSS rather than markup. */
+.hub-page .hub-crumbs .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  padding-top: 20px;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--hub-muted);
+}
+.hub-page .hub-crumbs a {
+  font-weight: 600;
+}
+.hub-page .hub-crumbs a:hover {
+  text-decoration: underline;
+}
+.hub-page .hub-crumbs span {
+  color: var(--hub-body);
+}
+.hub-page .hub-crumbs .wrap > :not(:first-child)::before {
+  content: ">";
+  display: inline-block;
+  margin: 0 10px;
+  color: #9c8475;
+  pointer-events: none;
+}
+/* The last crumb is a page title and can be long; let it wrap rather than
+   pushing the row wider than the column. */
+.hub-page .hub-crumbs span[aria-current] {
+  min-width: 0;
+}
+
+/* ---- headings, standfirst, calls to action ---------------------------- */
+.hub-page .eyebrow {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--color-brand);
+  margin-bottom: 12px;
+}
+.hub-page h1 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 42px;
+  line-height: 1.12;
+  margin-bottom: 14px;
+  text-wrap: balance;
+}
+.hub-page .standfirst {
+  font-size: 19px;
+  line-height: 1.55;
+  color: var(--hub-body);
+  max-width: 44em;
+  text-wrap: pretty;
+}
+.hub-page .cta {
+  display: inline-block;
+  margin-top: 26px;
+  margin-right: 10px;
+  background: var(--color-brand);
+  color: var(--color-cream);
+  padding: 14px 28px;
+  border-radius: 2px;
+  font-size: 13.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  transition:
+    background-color 0.3s,
+    color 0.3s;
+}
+.hub-page .cta:hover {
+  background: var(--color-brand-hover);
+  color: var(--color-cream);
+}
+.hub-page .cta.ghost {
+  background: transparent;
+  border: 1px solid var(--color-brand);
+  color: var(--color-brand);
+}
+.hub-page .cta.ghost:hover {
+  background: var(--color-brand);
+  color: var(--color-cream);
+}
+
+/* ---- sections --------------------------------------------------------- */
+.hub-page main .wrap > section {
+  padding: 42px 0;
+  border-bottom: 1px solid var(--hub-line);
+}
+.hub-page main .wrap > section:last-child {
+  border-bottom: none;
+}
+.hub-page h2 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 27px;
+  margin-bottom: 16px;
+}
+.hub-page section p {
+  color: var(--hub-body);
+  max-width: 46em;
+  margin-bottom: 14px;
+  text-wrap: pretty;
+}
+.hub-page section p:last-child {
+  margin-bottom: 0;
+}
+.hub-page section p strong {
+  color: var(--color-ink-soft);
+}
+.hub-page .why {
+  background: var(--hub-card);
+  border-left: 3px solid var(--color-gold);
+  padding: 22px 26px;
+  border-radius: 2px;
+}
+
+/* ---- card grid -------------------------------------------------------- */
+.hub-page .cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+  margin-top: 8px;
+}
+.hub-page .card {
+  display: flex;
+  flex-direction: column;
+  background: var(--hub-card);
+  border: 1px solid var(--hub-line);
+  border-radius: 2px;
+  padding: 20px 22px;
+  transition:
+    box-shadow 0.25s,
+    transform 0.25s;
+}
+.hub-page a.card:hover {
+  box-shadow: 0 12px 30px rgba(42, 18, 8, 0.12);
+  transform: translateY(-2px);
+}
+.hub-page .card.primary {
+  border-color: rgba(139, 30, 43, 0.45);
+  box-shadow: 0 8px 24px rgba(139, 30, 43, 0.1);
+}
+.hub-page .card-title {
+  font-family: var(--font-serif);
+  font-size: 19px;
+  color: var(--color-ink-soft);
+  display: block;
+  margin-bottom: 6px;
+}
+.hub-page .card p {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--hub-muted);
+  margin: 0;
+  max-width: none;
+}
+.hub-page .card .go {
+  display: block;
+  margin-top: auto;
+  padding-top: 12px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--color-brand);
+}
+.hub-page .card .links {
+  margin-top: auto;
+  padding-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+}
+.hub-page .card .links a {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+/* card with a thumbnail */
+.hub-page .card.thumbed {
+  padding: 0;
+  overflow: hidden;
+}
+.hub-page .card.thumbed .thumb {
+  display: block;
+  aspect-ratio: 16 / 9;
+  background: #e8dcc8;
+  overflow: hidden;
+  border-bottom: 1px solid var(--hub-line);
+}
+.hub-page .card.thumbed .thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+.hub-page a.card.thumbed:hover .thumb img {
+  transform: scale(1.05);
+}
+/* Logos and emblems: letterbox instead of cropping. White, because the
+   partner logos WordPress serves are flattened onto white themselves. */
+.hub-page .card.thumbed .thumb-contain {
+  background: #fff;
+}
+.hub-page .card.thumbed .thumb-contain img {
+  object-fit: contain;
+  padding: 14px;
+}
+.hub-page .card.thumbed .body {
+  padding: 18px 22px 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.hub-page .card.thumbed .body .go {
+  padding-top: 10px;
+}
+
+/* ---- "when you arrive" numbered list ---------------------------------- */
+.hub-page .steps {
+  margin-top: 6px;
+  list-style: none;
+  counter-reset: n;
+}
+.hub-page .steps li {
+  counter-increment: n;
+  position: relative;
+  padding: 14px 0 14px 52px;
+  border-bottom: 1px solid var(--hub-line);
+  color: var(--hub-body);
+  max-width: 46em;
+}
+.hub-page .steps li:last-child {
+  border-bottom: none;
+}
+.hub-page .steps li::before {
+  content: counter(n);
+  position: absolute;
+  left: 0;
+  top: 12px;
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--color-brand);
+  color: var(--color-brand);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 14px;
+}
+.hub-page .guide-link {
+  margin-top: 18px;
+  font-size: 14.5px;
+}
+
+/* plain bullet list (the filter sidebar rundown) */
+.hub-page .bullets {
+  color: var(--hub-body);
+  max-width: 46em;
+  padding-left: 1.2em;
+  line-height: 1.8;
+  list-style: disc;
+}
+.hub-page .bullets strong {
+  color: var(--color-ink-soft);
+}
+
+/* ---- record-number table --------------------------------------------- */
+.hub-page table {
+  border-collapse: collapse;
+  width: 100%;
+  max-width: 46em;
+  font-size: 14.5px;
+  margin: 8px 0 14px;
+}
+.hub-page th,
+.hub-page td {
+  text-align: left;
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--hub-line);
+  color: var(--hub-body);
+  vertical-align: top;
+}
+.hub-page th {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--color-ink-soft);
+}
+.hub-page td code {
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 13px;
+  color: var(--color-brand);
+}
+
+@media (max-width: 760px) {
+  .hub-page .hero-in {
+    justify-content: flex-start;
+    padding: 56px 28px;
+  }
+  .hub-page .hero-veil {
+    background: linear-gradient(180deg, rgba(52, 16, 16, 0.35), rgba(52, 16, 16, 0.85));
+  }
+}
+@media (max-width: 640px) {
+  .hub-page h1 {
+    font-size: 32px;
+  }
+}

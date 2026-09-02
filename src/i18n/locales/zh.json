@@ -5,6 +5,9 @@
     "search": "搜索"
   },
   "nav": {
+    "home": "首页",
+    "breadcrumb": "导航路径",
+    "gettingStarted": "新手入门",
     "collections": "馆藏",
     "reading": "阅览室",
     "tools": "工具",
