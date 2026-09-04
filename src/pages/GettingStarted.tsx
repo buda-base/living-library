@@ -78,16 +78,24 @@ function Card({ card }: { card: HubCard }) {
     .filter(Boolean)
     .join(" ")
 
-  const thumb = image && (
-    <span className={image.contain ? "thumb thumb-contain" : "thumb"}>
-      <img
-        src={image.src}
-        alt={image.alt ?? ""}
-        loading="lazy"
-        style={image.position ? { objectPosition: image.position } : undefined}
-      />
-    </span>
-  )
+  const thumb =
+    image &&
+    (image.icon ? (
+      // Drawn as a mask, like the facet marks on the landing: the icon files are
+      // currentColor-based, so as an <img> they would not take the card's colour.
+      <span className="thumb thumb-icon" aria-hidden>
+        <span style={{ maskImage: `url(${image.src})`, WebkitMaskImage: `url(${image.src})` }} />
+      </span>
+    ) : (
+      <span className={image.contain ? "thumb thumb-contain" : "thumb"}>
+        <img
+          src={image.src}
+          alt={image.alt ?? ""}
+          loading="lazy"
+          style={image.position ? { objectPosition: image.position } : undefined}
+        />
+      </span>
+    ))
 
   const title = <span className="card-title">{card.title}</span>
   const body = <p>{card.body}</p>
@@ -169,9 +177,23 @@ function Block({ block, ctas }: { block: HubBlock; ctas?: HubCta[] }) {
       )
     case "cards":
       return (
-        <div className="cards">
+        <div className={block.columns === 6 ? "cards cards-6" : "cards"}>
           {block.cards.map((card) => (
             <Card key={card.title} card={card} />
+          ))}
+        </div>
+      )
+    case "plates":
+      // BUDA's own tradition-page tiles, same markup: the picture fills the
+      // 4:3 frame and the label sits over its bottom-left corner. alt is empty
+      // because that label is the link's text.
+      return (
+        <div className="plates">
+          {block.plates.map((plate) => (
+            <a key={plate.href} {...linkProps(plate.href)} className="plate">
+              <img src={plate.img} alt="" loading="lazy" />
+              <span>{plate.label}</span>
+            </a>
           ))}
         </div>
       )

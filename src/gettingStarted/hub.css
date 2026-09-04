@@ -23,10 +23,15 @@
   background: var(--color-cream-bg);
 }
 
+/* The site's grid: 1440px of content between 40px gutters, which is what the
+   Header and the Footer draw (an outer px-10 around a max-w-[1440px] child).
+   Expressed on one element that is 1440 + 2 * 40, so the content edges land on
+   the topbar's text at every width. The design's own 1200/28 was narrower than
+   everything above and below it. */
 .hub-page .wrap {
-  max-width: 1200px;
+  max-width: 1520px;
   margin: 0 auto;
-  padding: 0 28px;
+  padding: 0 40px;
 }
 
 .hub-page a {
@@ -64,9 +69,9 @@
 .hub-page .hero-in {
   position: relative;
   z-index: 2;
-  max-width: 1200px;
+  max-width: 1520px;
   margin: 0 auto;
-  padding: 76px 28px;
+  padding: 76px 40px;
   min-height: 420px;
   display: flex;
   justify-content: flex-end;
@@ -113,7 +118,9 @@
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
-  padding-top: 20px;
+  /* the trail needs air under the hero, closer to the 42px the sections carry
+     than to the 20px it sat on */
+  padding-top: 34px;
   font-size: 13.5px;
   line-height: 1.5;
   color: var(--hub-muted);
@@ -277,11 +284,15 @@
   letter-spacing: 0.12em;
   color: var(--color-brand);
 }
+/* The two links to opposite edges of the capsule: Works on the left, Teachers on
+   the right. A capsule with a single link ("Selected works", on the three genres)
+   keeps it on the left, where space-between leaves it. */
 .hub-page .card .links {
   margin-top: auto;
   padding-top: 12px;
   display: flex;
   flex-wrap: wrap;
+  justify-content: space-between;
   gap: 6px 16px;
 }
 .hub-page .card .links a {
@@ -318,6 +329,25 @@
 .hub-page .card.thumbed .thumb-contain {
   background: #fff;
 }
+/* a record, not an article: its mark on the band colour instead of a picture */
+.hub-page .card.thumbed .thumb-icon {
+  background: var(--hub-band);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hub-page .card.thumbed .thumb-icon > span {
+  width: 56px;
+  height: 56px;
+  background: var(--color-brand);
+  mask-repeat: no-repeat;
+  -webkit-mask-repeat: no-repeat;
+  mask-position: center;
+  -webkit-mask-position: center;
+  mask-size: contain;
+  -webkit-mask-size: contain;
+}
+
 .hub-page .card.thumbed .thumb-contain img {
   object-fit: contain;
   padding: 14px;
@@ -330,6 +360,107 @@
 }
 .hub-page .card.thumbed .body .go {
   padding-top: 10px;
+}
+
+/* ---- the tradition page's picture grid --------------------------------
+ *
+ * Ported from BUDA's .tradi-cards a.has-img, measured on /tradition/bo/: a 4:3
+ * frame with the image absolutely filling it and the label over its bottom-left
+ * corner, in the heading face at 23px. Its fixed 275px columns become auto-fit
+ * here so the twelve tiles land on two clean rows at this page's width.
+ */
+.hub-page .plates {
+  display: grid;
+  gap: 22px;
+  margin-top: 8px;
+}
+
+/* Six across: the twelve plates and the twelve capsules each land on two rows,
+   and the two grids stay in step with one another. One knob, --hub-cols, so the
+   count and its breakpoints live in a single place.
+   minmax(0, 1fr) rather than 1fr so a long label ("Notice of Contents") cannot
+   push its column wider than the rest. */
+.hub-page {
+  --hub-cols: 6;
+}
+@media (max-width: 1400px) {
+  .hub-page {
+    --hub-cols: 4;
+  }
+}
+@media (max-width: 1120px) {
+  .hub-page {
+    --hub-cols: 3;
+  }
+}
+@media (max-width: 840px) {
+  .hub-page {
+    --hub-cols: 2;
+  }
+}
+@media (max-width: 560px) {
+  .hub-page {
+    --hub-cols: 1;
+  }
+}
+.hub-page .plates,
+.hub-page .cards.cards-6 {
+  grid-template-columns: repeat(var(--hub-cols), minmax(0, 1fr));
+  /* the plates carry BUDA's 22px rather than the card grid's 16px; the capsules
+     take it too, so the two grids sit column over column */
+  gap: 22px;
+}
+.hub-page .plate {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border-radius: 2px;
+  box-shadow: 0 6px 20px rgba(42, 18, 8, 0.08);
+  aspect-ratio: 4 / 3;
+  transition:
+    box-shadow 0.25s,
+    transform 0.25s;
+}
+.hub-page .plate:hover {
+  box-shadow: 0 12px 30px rgba(42, 18, 8, 0.18);
+  transform: translateY(-2px);
+}
+.hub-page .plate img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+/* BUDA lays the label bare on the picture. At its 276px tiles that mostly holds;
+   at the narrower ones here the thangkas won — Bon, Geluk, Sakya, Kadam and
+   Notice of Contents were all unreadable. A scrim over the bottom of the frame
+   fixes every plate at once, where a text-shadow alone did not. */
+.hub-page .plate::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 58%;
+  background: linear-gradient(
+    180deg,
+    rgba(24, 8, 8, 0) 0%,
+    rgba(24, 8, 8, 0.5) 60%,
+    rgba(24, 8, 8, 0.8) 100%
+  );
+  pointer-events: none;
+}
+.hub-page .plate span {
+  position: absolute;
+  z-index: 1;
+  left: 18px;
+  right: 14px;
+  bottom: 14px;
+  font-family: var(--font-serif);
+  font-size: 23px;
+  line-height: 1.15;
+  color: var(--color-cream);
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.5);
 }
 
 /* ---- "when you arrive" numbered list ---------------------------------- */
@@ -414,7 +545,7 @@
 @media (max-width: 760px) {
   .hub-page .hero-in {
     justify-content: flex-start;
-    padding: 56px 28px;
+    padding: 56px 40px;
   }
   .hub-page .hero-veil {
     background: linear-gradient(180deg, rgba(52, 16, 16, 0.35), rgba(52, 16, 16, 0.85));

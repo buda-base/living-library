@@ -39,12 +39,16 @@ export type HubCard = {
   links?: { label: string; href: string }[]
 }
 
+/** One tile of the tradition page's picture grid. */
+export type HubPlate = { label: string; href: string; img: string }
+
 export type HubBlock =
   | { kind: "prose"; children: ReactNode }
   | { kind: "why"; children: ReactNode }
   | { kind: "bullets"; items: ReactNode[] }
   | { kind: "steps"; items: ReactNode[]; guide?: ReactNode }
-  | { kind: "cards"; cards: HubCard[] }
+  | { kind: "cards"; cards: HubCard[]; columns?: 6 }
+  | { kind: "plates"; plates: HubPlate[] }
   | { kind: "table"; head: [string, string]; rows: [string, ReactNode][] }
 
 export type HubSection = { title: string; blocks: HubBlock[] }
@@ -434,7 +438,7 @@ const SEARCH: HubPage = {
       ],
     },
     {
-      title: "When you arrive",
+      title: "When you arrive on a BUDA query page",
       blocks: [
         {
           kind: "steps",
@@ -749,7 +753,7 @@ const RECENT_ACQUISITIONS: HubPage = {
       ],
     },
     {
-      title: "When you arrive",
+      title: "When you arrive on a BUDA query page",
       blocks: [
         {
           kind: "steps",
@@ -886,7 +890,7 @@ const TRADITION_TIBETAN: HubPage = {
       ],
     },
     {
-      title: "When you arrive",
+      title: "When you arrive on a BUDA query page",
       blocks: [
         {
           kind: "steps",
@@ -1035,7 +1039,7 @@ const TRADITION_PALI: HubPage = {
       ],
     },
     {
-      title: "When you arrive",
+      title: "When you arrive on a BUDA query page",
       blocks: [
         {
           kind: "steps",
@@ -1176,7 +1180,7 @@ const TRADITION_SANSKRIT: HubPage = {
       ],
     },
     {
-      title: "When you arrive",
+      title: "When you arrive on a BUDA query page",
       blocks: [
         {
           kind: "steps",
@@ -1310,7 +1314,7 @@ const TRADITION_CHINESE: HubPage = {
       ],
     },
     {
-      title: "When you arrive",
+      title: "When you arrive on a BUDA query page",
       blocks: [
         {
           kind: "steps",
@@ -1440,7 +1444,7 @@ const TIBETAN_CANON: HubPage = {
       ],
     },
     {
-      title: "When you arrive",
+      title: "When you arrive on a BUDA query page",
       blocks: [
         {
           kind: "steps",
@@ -1472,6 +1476,13 @@ const TIBETAN_CANON: HubPage = {
               title: "Open the Derge Kangyur",
               body: "The most cited edition: 103 volumes, carved at Derge in the eighteenth century.",
               href: "/show/bdr:MW22084",
+              // BUDA's own IIIF thumbnail for the record — the edition's title
+              // page. A pecha is far wider than the frame, so it is letterboxed
+              // rather than cropped to a slice.
+              image: {
+                src: "https://iiif.bdrc.io/bdr:MW22084::thumbnail/full/!1000,130/0/default.jpg",
+                contain: true,
+              },
               cta: "Open the record →",
               primary: true,
             },
@@ -1539,6 +1550,27 @@ const school = (tradition: string, worksLabel = "Works") => [
   { label: "Teachers", href: `/osearch/search?type[0]=Person&associatedTradition[0]=${tradition}` },
 ]
 
+/*
+ * The plates BUDA's Tibetan tradition page opens with, ported as they are:
+ * /tbrc/ is BUDA's namespace on the shared root (see README), so these paths
+ * resolve from here too — in production by the merged tree, in dev through the
+ * proxy in vite.config.ts.
+ */
+const TIBETAN_PLATES: HubPlate[] = [
+  { label: "Bon", href: "/tradition/bo/bon", img: "/tbrc/bon.jpg" },
+  { label: "Nyingma", href: "/tradition/bo/nyingma", img: "/tbrc/nyingma.jpg" },
+  { label: "Geluk", href: "/tradition/bo/geluk", img: "/tbrc/gelug.jpg" },
+  { label: "Kagyu", href: "/tradition/bo/kagyu", img: "/tbrc/kagyu.jpg" },
+  { label: "Sakya", href: "/tradition/bo/sakya", img: "/tbrc/sakya.jpg" },
+  { label: "Jonang", href: "/tradition/bo/jonang", img: "/tbrc/jonang2.jpg" },
+  { label: "Rime", href: "/tradition/bo/rime", img: "/tbrc/rismed.jpg" },
+  { label: "Kadam", href: "/tradition/bo/kadampa", img: "/tbrc/kadam.jpg" },
+  { label: "Shije", href: "/tradition/bo/zhije", img: "/tbrc/shije.jpg" },
+  { label: "Poetry", href: "/tradition/bo/poetry", img: "/tbrc/poetry.jpg" },
+  { label: "History", href: "/tradition/bo/history", img: "/tbrc/history.jpg" },
+  { label: "Notice of Contents", href: "/tradition/bo/karchak", img: "/tbrc/karchak.jpg" },
+]
+
 const SCHOOLS: HubPage = {
   slug: "schools",
   title: "Schools of Tibetan Buddhism",
@@ -1550,16 +1582,61 @@ const SCHOOLS: HubPage = {
   hero: `${WP}2020/01/Notebooks-about-Kagyu-history-and-literature-1.jpg`,
   sections: [
     {
+      title: "Selected works by school",
+      blocks: [
+        {
+          kind: "prose",
+          children: (
+            <p>
+              The same plates the{" "}
+              <a href="/tradition/bo/?type[0]=Instance&language[0]=LangBo&sortBy=firstScanSyncDate_desc">
+                Tibetan tradition page
+              </a>{" "}
+              opens with: each one is a shelf of selected works, by school and by genre.
+            </p>
+          ),
+        },
+        {
+          kind: "plates",
+          plates: TIBETAN_PLATES,
+        },
+      ],
+    },
+    {
+      title: "When you arrive on a Selected Works page",
+      blocks: [
+        {
+          kind: "steps",
+          items: [
+            <>
+              A plate opens <strong>Selected Works</strong> for that school or genre — a shelf our
+              librarians chose, not a search, so there is no filter sidebar and no result count.
+            </>,
+            <>
+              The shelf is divided into <strong>categories</strong>: Nyingma opens on Compilations,
+              Collected Writings, Revelations of Concealed Teachings and the Philosophical
+              Traditions. Open one to reach the works themselves.
+            </>,
+            <>
+              <strong>Back</strong> returns to the Tibetan tradition page, where all twelve plates
+              sit together.
+            </>,
+          ],
+        },
+      ],
+    },
+    {
       title: "Choose a school",
       blocks: [
         {
           kind: "prose",
           children: (
             <p>
-              Each capsule below opens the archive filtered to one tradition: its works, or the
-              teachers who wrote them. A note before you choose: tradition labels are editorial. Many
-              texts belong to several schools, or to none, so treat the filter as a lens rather than a
-              wall.
+              A capsule for each plate above. The schools open the archive filtered to that tradition —
+              its works, or the teachers who wrote them; the last three are genres rather than
+              schools, and open their curated shelf. A note before you choose: tradition labels are
+              editorial. Many texts belong to several schools, or to none, so treat the filter as a
+              lens rather than a wall.
             </p>
           ),
         },
@@ -1567,29 +1644,31 @@ const SCHOOLS: HubPage = {
           kind: "cards",
           cards: [
             {
+              title: "Bön",
+              body: "Alongside the Buddhist schools, Tibet's Bön tradition maintains its own canon, its own lineages, and a vast ritual and philosophical literature, well represented in the archive.",
+              links: school("TraditionBon"),
+            },
+            {
               title: "Nyingma",
               body: 'The "Ancient" school, rooted in Tibet\'s first transmission of Buddhism and the figure of Padmasambhava. Its literature includes the treasure (terma) revelations and the works of Longchenpa, whose Seven Treasuries remain its philosophical summit.',
               links: school("TraditionNyingma"),
             },
             {
-              title: "Kadam",
-              body: "The eleventh-century school of Atiśa's followers, source of the mind-training (lojong) literature. Its lineages were later absorbed by the other schools, above all the Geluk.",
-              links: school("TraditionKadam"),
+              title: "Geluk",
+              body: "The school of Tsongkhapa, whose Great Treatise on the Stages of the Path (Lamrim Chenmo) anchors its curriculum. From Ganden monastery its influence spread across Tibet and Mongolia; the Dalai Lamas belong to this tradition.",
+              links: school("TraditionGeluk"),
+            },
+            {
+              title: "Kagyu",
+              body: "The lineages descending from Marpa the Translator, the poet Milarepa, and Gampopa, carried today by several branches. The largest, the Karma Kagyu, is led by the line of the Karmapas; the other branches appear under their own names in the Tradition filter.",
+              // Karma Kagyu is the branch with the material; the body says so, and
+              // the other branches are their own facet values (see the note there).
+              links: school("TraditionKarmaKagyu"),
             },
             {
               title: "Sakya",
               body: 'The school of the five founding masters of Sakya monastery, among them Sakya Paṇḍita, one of Tibet\'s great scholars. Its core transmission is the Lamdre, the "Path with its Fruit."',
               links: school("TraditionSakya"),
-            },
-            {
-              title: "Kagyu",
-              body: "The lineages descending from Marpa the Translator, the poet Milarepa, and Gampopa, carried today by several branches. The largest, the Karma Kagyu, is led by the line of the Karmapas; the other branches appear under their own names in the Tradition filter.",
-              links: school("TraditionKarmaKagyu", "Karma Kagyu works"),
-            },
-            {
-              title: "Geluk",
-              body: "The school of Tsongkhapa, whose Great Treatise on the Stages of the Path (Lamrim Chenmo) anchors its curriculum. From Ganden monastery its influence spread across Tibet and Mongolia; the Dalai Lamas belong to this tradition.",
-              links: school("TraditionGeluk"),
             },
             {
               title: "Jonang",
@@ -1602,23 +1681,48 @@ const SCHOOLS: HubPage = {
               links: school("TraditionRime"),
             },
             {
-              title: "Bön",
-              body: "Alongside the Buddhist schools, Tibet's Bön tradition maintains its own canon, its own lineages, and a vast ritual and philosophical literature, well represented in the archive.",
-              links: school("TraditionBon"),
+              title: "Kadam",
+              body: "The eleventh-century school of Atiśa's followers, source of the mind-training (lojong) literature. Its lineages were later absorbed by the other schools, above all the Geluk.",
+              links: school("TraditionKadam"),
+            },
+            {
+              title: "Shije",
+              body: 'The "Pacification of Suffering", brought from India by Padampa Sangye and carried outside the great monastic schools, alongside the Chöd of his student Machig Labdrön.',
+              links: school("TraditionZhije"),
+            },
+            // The last three are topics in BUDA's tradition config (tmp:T281,
+            // tmp:T1134, tmp:T13), not traditions, so there is no
+            // associatedTradition facet to send them to: they open the same
+            // curated shelf their plate does.
+            {
+              title: "Poetry",
+              body: "Tibetan poetics — the art of kāvya, taken up from the Indian treatises and practised for centuries in verse, praise and ornament.",
+              links: [{ label: "Works", href: "/tradition/bo/poetry" }],
+            },
+            {
+              title: "History",
+              body: "Histories of the dharma and of the lineages that carried it: how Tibet told the story of its own transmission.",
+              links: [{ label: "Works", href: "/tradition/bo/history" }],
+            },
+            {
+              title: "Notice of Contents",
+              body: "The dkar chag: the catalogue a collection or a printery makes of itself, and one of the most useful genres for finding your way through a large set.",
+              links: [{ label: "Works", href: "/tradition/bo/karchak" }],
             },
           ],
+          columns: 6,
         },
       ],
     },
     {
-      title: "When you arrive",
+      title: "When you arrive on a BUDA query page",
       blocks: [
         {
           kind: "steps",
           items: [
             <>
-              The tradition filter is already applied; it appears in the sidebar and can be removed
-              with one click.
+              A capsule's <strong>Works</strong> link opens a search with the tradition filter
+              already applied; it appears in the sidebar and can be removed with one click.
             </>,
             <>
               The best second move is the <strong>Genre</strong> filter: Nyingma plus Biography, or
@@ -1751,7 +1855,7 @@ const COLLECTIONS: HubPage = {
       ],
     },
     {
-      title: "When you arrive",
+      title: "When you arrive on a BUDA query page",
       blocks: [
         {
           kind: "steps",
@@ -1928,7 +2032,7 @@ const PL480: HubPage = {
       ],
     },
     {
-      title: "When you arrive",
+      title: "When you arrive on a BUDA query page",
       blocks: [
         {
           kind: "steps",
@@ -2067,7 +2171,7 @@ const PEOPLE: HubPage = {
       ],
     },
     {
-      title: "When you arrive",
+      title: "When you arrive on a BUDA query page",
       blocks: [
         {
           kind: "steps",
@@ -2099,6 +2203,9 @@ const PEOPLE: HubPage = {
               title: "Example: Tsongkhapa",
               body: "Open the record of the Geluk founder (1357–1419) and see how a person page works.",
               href: "/show/bdr:P64",
+              // A person record has no picture; the Living Library's own person
+              // mark stands in for one.
+              image: { src: "/assets/icons/person.svg", icon: true },
               cta: "Open the record →",
               primary: true,
             },
@@ -2208,7 +2315,7 @@ const PLACES: HubPage = {
       ],
     },
     {
-      title: "When you arrive",
+      title: "When you arrive on a BUDA query page",
       blocks: [
         {
           kind: "steps",
@@ -2341,7 +2448,7 @@ const TOPICS: HubPage = {
       ],
     },
     {
-      title: "When you arrive",
+      title: "When you arrive on a BUDA query page",
       blocks: [
         {
           kind: "steps",
@@ -2427,6 +2534,14 @@ const TOPICS: HubPage = {
   ],
 }
 
+/*
+ * The three print-method cards open a search over versions, so they carry BUDA's
+ * own mark for a version rather than a picture — the way the Tsongkhapa card
+ * carries the person mark. /icons is BUDA's namespace on the shared root, as
+ * Access.tsx already relies on for the place mark.
+ */
+const VERSION_MARK: Thumb = { src: "/icons/search/instance.svg", icon: true }
+
 const FORMATS: HubPage = {
   slug: "formats",
   title: "How the Books Were Made",
@@ -2465,6 +2580,7 @@ const FORMATS: HubPage = {
               body: "Hand-copied volumes and loose-leaf pothi books, from gold-ink canons to village ritual texts. Many are unique copies.",
               href: "/osearch/search?printMethod%5B0%5D=PrintMethod_Manuscript",
               cta: "Browse manuscripts →",
+              image: VERSION_MARK,
               primary: true,
             },
             {
@@ -2473,6 +2589,7 @@ const FORMATS: HubPage = {
               body: "Pages printed from carved wooden blocks, the great publishing technology of Tibet, from printeries such as Derge.",
               href: "/osearch/search?printMethod%5B0%5D=PrintMethod_Relief_WoodBlock",
               cta: "Browse woodblock prints →",
+              image: VERSION_MARK,
             },
             {
               // TODO: verify facet value for modern publications before deploy
@@ -2480,6 +2597,7 @@ const FORMATS: HubPage = {
               body: "Typeset and photo-offset editions of the twentieth and twenty-first centuries, including the exile-era reprints that saved many texts.",
               href: "/osearch/search?printMethod%5B0%5D=PrintMethod_Modern",
               cta: "Browse modern editions →",
+              image: VERSION_MARK,
             },
           ],
         },
@@ -2502,7 +2620,7 @@ const FORMATS: HubPage = {
       ],
     },
     {
-      title: "When you arrive",
+      title: "When you arrive on a BUDA query page",
       blocks: [
         {
           kind: "steps",
@@ -2647,7 +2765,7 @@ const ETEXTS: HubPage = {
       ],
     },
     {
-      title: "When you arrive",
+      title: "When you arrive on a BUDA query page",
       blocks: [
         {
           kind: "steps",

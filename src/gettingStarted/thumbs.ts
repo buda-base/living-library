@@ -28,6 +28,9 @@ export type Thumb = {
   contain?: boolean
   /** object-position, when the 16:9 crop would cut the subject badly. */
   position?: string
+  /** Draw `src` as a tinted mask centred on a plate, for cards that open a
+   *  record rather than an article and so have no picture of their own. */
+  icon?: boolean
 }
 
 const THUMBS: Record<string, Thumb> = {
