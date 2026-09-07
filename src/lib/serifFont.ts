@@ -2,12 +2,13 @@
  * Runtime serif-font switcher via the `?font=` URL param.
  *
  * Examples:
- *   ?font=prata           preset (prata | playfair | newsreader | ogg)
+ *   ?font=prata           preset (literata | prata | playfair | newsreader | ogg)
  *   ?font=Cormorant       any Google Fonts family (loaded on the fly)
  *   ?font=Cormorant+Garamond
  *   ?font=https://fonts.googleapis.com/css2?family=Lora:wght@400..700
  *
- * Default (no param) keeps Ogg, the self-hosted heading font.
+ * Default (no param) keeps Literata (loaded in index.html); ?font=ogg goes back
+ * to the self-hosted Ogg.
  */
 
 type FontDef = { family: string; href?: string }
@@ -16,6 +17,7 @@ const GF = "https://fonts.googleapis.com/css2?family="
 
 const PRESETS: Record<string, FontDef> = {
   ogg: { family: "Ogg" }, // self-hosted (@font-face in index.css) — no external load
+  literata: { family: "Literata" }, // the default — already loaded in index.html
   prata: { family: "Prata", href: `${GF}Prata&display=swap` },
   playfair: {
     family: "Playfair Display",

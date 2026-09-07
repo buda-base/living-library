@@ -26,7 +26,7 @@ function withParams(href: string, params: Record<string, string>): string {
 /**
  * Forward this page's ?font= to same-origin links. BUDA shares this origin (see
  * README) and reads the same param, so a link followed with ?font=prata keeps
- * the same heading font on the other side instead of falling back to Ogg.
+ * the same heading font on the other side instead of falling back to Literata.
  * No-op when the page was loaded without the param, i.e. in production.
  */
 function withFont(href: string): string {
