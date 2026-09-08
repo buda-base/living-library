@@ -201,6 +201,71 @@
   color: var(--color-cream);
 }
 
+/* ---- two columns of sections, when there is room for two ---------------
+ *
+ * The page is as wide as its card and plate grids — 1520px at full size — and a section
+ * of prose across all of it is a 200-character line, which the eye loses on the way
+ * back. So the narrow sections flow in two columns instead of stacking with half the
+ * page empty beside them: "What you will find" and "Why enter here" down the left,
+ * "When you arrive" beside them on the right.
+ *
+ * Columns rather than a grid, because they balance on their own — the browser fills the
+ * left until the two sides even out, which a grid's row-by-row placement cannot do
+ * without knowing the heights. A section never splits across the gap, and the sections
+ * that hold a grid or a table of their own take the full width and break the flow at
+ * that point (column-span: all), so a run of prose is balanced between two of them.
+ *
+ * `columns: 2 34em` is both knobs at once: never more than two, each at least 34em, so
+ * the page falls back to a single column on its own around 1150px.
+ */
+.hub-page main .wrap {
+  columns: 2 34em;
+  column-gap: 64px;
+}
+
+.hub-page main .wrap > section {
+  break-inside: avoid;
+}
+
+.hub-page main .wrap > section:has(.cards),
+.hub-page main .wrap > section:has(.plates) {
+  column-span: all;
+}
+
+/* The steps section opens the second column (the renderer marks it, see
+   startsNewColumn): what comes before it — "What you will find" and "Why enter here" —
+   stays together down the first, which is how the page reads even when the balancer
+   would even the two sides out better by splitting the pair. */
+.hub-page main .wrap > section.col-break {
+  break-before: column;
+}
+
+/* A section of four paragraphs or more (marked .wide by the renderer) would stand as a
+   tall ribbon in one column while the other ran out of things to hold — the PL480 page
+   is the case. It takes the full width instead and splits its own text in two, which
+   keeps the measure of the columns around it: the reading width never changes, only
+   what fills the other half of the page. */
+.hub-page main .wrap > section.wide {
+  column-span: all;
+  columns: 2 34em;
+  column-gap: 56px;
+}
+
+.hub-page main .wrap > section.wide > h2 {
+  column-span: all;
+}
+
+/* The paragraphs are allowed to break across the gap here, unlike everywhere else: kept
+   whole, four paragraphs of very unequal length pile up two and two and the columns end
+   at different heights — on PL480 the right one ran 160px longer. Broken by line, the
+   two sides balance, and orphans/widows keep at least two lines on each side of a
+   break. */
+.hub-page main .wrap > section.wide > p {
+  break-inside: auto;
+  orphans: 2;
+  widows: 2;
+}
+
 /* ---- sections --------------------------------------------------------- */
 .hub-page main .wrap > section {
   padding: 42px 0;
@@ -217,7 +282,9 @@
 }
 .hub-page section p {
   color: var(--hub-body);
-  max-width: 46em;
+  /* the prose runs the width of the section, like the card and plate grids under it: a
+     46em column left half the page empty to the right of every paragraph */
+  max-width: none;
   margin-bottom: 14px;
   text-wrap: pretty;
 }
@@ -475,7 +542,7 @@
   padding: 14px 0 14px 52px;
   border-bottom: 1px solid var(--hub-line);
   color: var(--hub-body);
-  max-width: 46em;
+  max-width: none;
 }
 .hub-page .steps li:last-child {
   border-bottom: none;
@@ -504,7 +571,7 @@
 /* plain bullet list (the filter sidebar rundown) */
 .hub-page .bullets {
   color: var(--hub-body);
-  max-width: 46em;
+  max-width: none;
   padding-left: 1.2em;
   line-height: 1.8;
   list-style: disc;
@@ -517,7 +584,8 @@
 .hub-page table {
   border-collapse: collapse;
   width: 100%;
-  max-width: 46em;
+  /* it sits in a column now, and a column is narrower than the 46em it was held to */
+  max-width: none;
   font-size: 14.5px;
   margin: 8px 0 14px;
 }

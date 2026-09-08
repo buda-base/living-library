@@ -1,4 +1,4 @@
-import { useEffect } from "react"
+import { Children, Fragment, isValidElement, useEffect, useRef, type ReactNode } from "react"
 import { Link, Navigate, useParams } from "react-router-dom"
 import { useTranslation } from "react-i18next"
 import Header from "../components/Header"
@@ -12,6 +12,7 @@ import {
   type HubCard,
   type HubCta,
   type HubPage,
+  type HubSection,
 } from "../gettingStarted/pages"
 import { bdrcThumb } from "../gettingStarted/thumbs"
 import "../gettingStarted/hub.css"
@@ -143,9 +144,42 @@ function Card({ card }: { card: HubCard }) {
   )
 }
 
+/*
+ * A section long enough to unbalance the page's two columns takes the full width instead
+ * and lays its own text out in two columns of the same measure (see .wide in hub.css).
+ *
+ * "Long enough" is counted, not declared, so a page that grows a paragraph gets the
+ * treatment on its own — four paragraphs of prose, which is where a section starts to
+ * stand as tall as everything meant to sit beside it.
+ *
+ * The paragraphs are authored as a fragment, hence the unwrapping: Children.count on a
+ * fragment counts one.
+ */
+const PARAGRAPHS_WIDE = 4
+
+function paragraphCount(node: ReactNode): number {
+  let n = 0
+  Children.forEach(node, (child) => {
+    if (!isValidElement(child)) return
+    if (child.type === Fragment) n += paragraphCount((child.props as { children?: ReactNode }).children)
+    else n += 1
+  })
+  return n
+}
+
+function isWide(section: HubSection): boolean {
+  // prose only: a numbered list of steps in two columns reads as two lists, and step 2
+  // ending in one column to be finished in the other is worse than a short column
+  return section.blocks.some(
+    (b) => b.kind === "prose" && paragraphCount(b.children) >= PARAGRAPHS_WIDE,
+  )
+}
+
 function Block({ block, ctas }: { block: HubBlock; ctas?: HubCta[] }) {
   switch (block.kind) {
     case "prose":
+      // bare paragraphs: the section is a two-column grid and each one is an item of it
+      // (see "the section grid" in hub.css)
       return <>{block.children}</>
     case "why":
       // The hero's call to action is repeated under the "why" note, as in the
@@ -246,7 +280,77 @@ function Crumbs({ page }: { page: HubPage }) {
   )
 }
 
+/*
+ * Where the second column starts.
+ *
+ * The sections of a page flow in two columns (see hub.css), and left to itself the
+ * browser balances them: it fills the first column only up to half the total height, so
+ * whenever one section is tall the first column comes out the shorter of the two — 676px
+ * against 1201 on the results-page guide. Read on the page that looks like a mistake;
+ * a first column longer than the second does not.
+ *
+ * So the break is placed rather than balanced: measure the sections of each run, and
+ * force the column break at the first one that takes the run past its own half. Order is
+ * preserved — the second column is always the tail of the first, never a reshuffle — and
+ * the first column ends up the taller by construction.
+ *
+ * A run is a stretch of sections between two full-width ones (the card and plate grids,
+ * and the long prose sections; they span every column and break the flow anyway). Below
+ * the two-column threshold the page is a single column and every mark is removed.
+ */
+function useColumnBreaks(deps: unknown) {
+  const wrap = useRef<HTMLDivElement>(null)
+
+  useEffect(() => {
+    const el = wrap.current
+    if (!el) return
+
+    const place = () => {
+      const sections = [...el.children].filter(
+        (c): c is HTMLElement => c instanceof HTMLElement && c.tagName === "SECTION",
+      )
+      const single = getComputedStyle(el).columnCount === "1"
+      const marked = new Set<HTMLElement>()
+
+      if (!single) {
+        let run: HTMLElement[] = []
+        const flush = () => {
+          if (run.length < 2) return (run = [])
+          const heights = run.map((s) => s.offsetHeight)
+          const total = heights.reduce((a, b) => a + b, 0)
+          let sum = 0
+          for (let i = 0; i < run.length - 1; i++) {
+            sum += heights[i]
+            if (sum >= total / 2) {
+              marked.add(run[i + 1])
+              break
+            }
+          }
+          run = []
+        }
+        for (const s of sections) {
+          // a full-width section ends the run it follows and starts none
+          if (getComputedStyle(s).columnSpan === "all") flush()
+          else run.push(s)
+        }
+        flush()
+      }
+
+      for (const s of sections) s.classList.toggle("col-break", marked.has(s))
+    }
+
+    place()
+    const ro = new ResizeObserver(place)
+    ro.observe(el)
+    return () => ro.disconnect()
+  }, [deps])
+
+  return wrap
+}
+
 function HubDocument({ page }: { page: HubPage }) {
+  const wrap = useColumnBreaks(page.slug)
+
   useEffect(() => {
     const previous = document.title
     document.title = page.documentTitle ?? `${page.title} — BUDA Orientation`
@@ -279,9 +383,9 @@ function HubDocument({ page }: { page: HubPage }) {
       <Crumbs page={page} />
 
       <main>
-        <div className="wrap">
+        <div className="wrap" ref={wrap}>
           {page.sections.map((section) => (
-            <section key={section.title}>
+            <section key={section.title} className={isWide(section) ? "wide" : undefined}>
               <h2>{section.title}</h2>
               {section.blocks.map((block, i) => (
                 <Block key={i} block={block} ctas={page.ctas} />

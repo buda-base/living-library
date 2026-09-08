@@ -278,6 +278,36 @@ const WELCOME: HubPage = {
       ],
     },
     {
+      title: "When you arrive",
+      blocks: [
+        {
+          kind: "steps",
+          items: [
+            <>
+              The <strong>search box</strong> sits at the top of the page. It accepts Tibetan in
+              Unicode, Wylie transliteration, or rough phonetics, as well as English and other
+              languages.
+            </>,
+            <>
+              Below it, four <strong>tradition doors</strong> scope the archive to Tibetan, Pali and
+              Southeast Asian, Sanskrit, or Chinese material.
+            </>,
+            <>
+              Further down, <strong>Recent Acquisitions</strong> lists the newest scans, with a filter
+              sidebar for narrowing by collection, language, genre, and more.
+            </>,
+            <>Reading is free and requires no account. Signing in adds conveniences, nothing more.</>,
+          ],
+          guide: (
+            <>
+              First time on a results page?{" "}
+              {readingGuide("Here is how to read one.")}
+            </>
+          ),
+        },
+      ],
+    },
+    {
       title: "Go deeper",
       blocks: [
         {
@@ -319,36 +349,6 @@ const WELCOME: HubPage = {
               href: `${GS}/recent-acquisitions`,
             },
           ],
-        },
-      ],
-    },
-    {
-      title: "When you arrive",
-      blocks: [
-        {
-          kind: "steps",
-          items: [
-            <>
-              The <strong>search box</strong> sits at the top of the page. It accepts Tibetan in
-              Unicode, Wylie transliteration, or rough phonetics, as well as English and other
-              languages.
-            </>,
-            <>
-              Below it, four <strong>tradition doors</strong> scope the archive to Tibetan, Pali and
-              Southeast Asian, Sanskrit, or Chinese material.
-            </>,
-            <>
-              Further down, <strong>Recent Acquisitions</strong> lists the newest scans, with a filter
-              sidebar for narrowing by collection, language, genre, and more.
-            </>,
-            <>Reading is free and requires no account. Signing in adds conveniences, nothing more.</>,
-          ],
-          guide: (
-            <>
-              First time on a results page?{" "}
-              {readingGuide("Here is how to read one.")}
-            </>
-          ),
         },
       ],
     },
