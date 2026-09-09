@@ -1,9 +1,10 @@
 import { Children, Fragment, isValidElement, useEffect, useRef, type ReactNode } from "react"
-import { Link, Navigate, useParams } from "react-router-dom"
+import { Navigate, useParams } from "react-router-dom"
 import { useTranslation } from "react-i18next"
 import Header from "../components/Header"
 import Footer from "../components/Footer"
 import { linkProps } from "../lib/links"
+import AppLink from "../components/AppLink"
 import {
   findHubPage,
   GS,
@@ -30,40 +31,11 @@ function defaultCta(href: string): string {
   return href.startsWith(GS) ? "Orientation →" : "Open in the archives →"
 }
 
-/**
- * Anchor for one hub destination. Sibling orientation pages are routed
- * client-side; everything else (BUDA's own paths, bdrc.io) goes through
- * linkProps, which decorates and targets it.
- */
-function HubLink({
-  href,
-  className,
-  children,
-}: {
-  href: string
-  className?: string
-  children: React.ReactNode
-}) {
-  const props = linkProps(href)
-  if (href === "/" || href.startsWith(GS)) {
-    return (
-      <Link to={props.href} className={className}>
-        {children}
-      </Link>
-    )
-  }
-  return (
-    <a {...props} className={className}>
-      {children}
-    </a>
-  )
-}
-
 function Cta({ cta }: { cta: HubCta }) {
   return (
-    <HubLink href={cta.href} className={cta.ghost ? "cta ghost" : "cta"}>
+    <AppLink href={cta.href} className={cta.ghost ? "cta ghost" : "cta"}>
       {cta.label}
-    </HubLink>
+    </AppLink>
   )
 }
 
@@ -123,7 +95,7 @@ function Card({ card }: { card: HubCard }) {
   const go = <span className="go">{card.cta ?? defaultCta(card.href)}</span>
 
   return (
-    <HubLink href={card.href} className={className}>
+    <AppLink href={card.href} className={className}>
       {image ? (
         <>
           {thumb}
@@ -140,7 +112,7 @@ function Card({ card }: { card: HubCard }) {
           {go}
         </>
       )}
-    </HubLink>
+    </AppLink>
   )
 }
 
@@ -266,10 +238,10 @@ function Crumbs({ page }: { page: HubPage }) {
   return (
     <nav className="hub-crumbs" aria-label={t("nav.breadcrumb")}>
       <div className="wrap">
-        <HubLink href="/">{t("nav.home")}</HubLink>
+        <AppLink href="/">{t("nav.home")}</AppLink>
         {page.slug ? (
           <>
-            <HubLink href={GS}>{hub}</HubLink>
+            <AppLink href={GS}>{hub}</AppLink>
             <span aria-current="page">{page.title}</span>
           </>
         ) : (

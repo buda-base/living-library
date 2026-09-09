@@ -1,5 +1,5 @@
 import { useTranslation } from "react-i18next"
-import { linkProps } from "../lib/links"
+import AppLink from "./AppLink"
 
 const FEATURE = {
   href: "/buda",
@@ -11,7 +11,9 @@ const FEATURE = {
 
 const SIDE = [
   {
-    href: "/osearch/associated/WA0BC001/search",
+    // was associated/WA0BC001 — the Kangyur alone, under a label that promises the
+    // whole canon. The orientation page carries both halves, Kangyur and Tengyur.
+    href: "/getting-started/tibetan-canon",
     image: "/assets/mission-bg.jpg",
     alt: "Gold Tibetan script on black ground",
     titleKey: "curated.tibetanCanon",
@@ -43,7 +45,7 @@ export default function Curated() {
 
       <div className="grid grid-cols-1 gap-8 lg:grid-cols-[2fr_1fr]">
         {/* Feature card */}
-        <a {...linkProps(FEATURE.href)} className="group flex h-full flex-col no-underline">
+        <AppLink href={FEATURE.href} className="group flex h-full flex-col no-underline">
           <span className="relative block min-h-[480px] flex-1 overflow-hidden border border-[rgba(42,18,8,0.08)] bg-[#F4EBDC]">
             <img
               src={FEATURE.image}
@@ -59,14 +61,14 @@ export default function Curated() {
               {t(FEATURE.subtitleKey)}
             </span>
           </span>
-        </a>
+        </AppLink>
 
         {/* Side stack */}
         <div className="flex flex-col gap-8">
           {SIDE.map((item) => (
-            <a
+            <AppLink
               key={item.titleKey}
-              {...linkProps(item.href)}
+              href={item.href}
               className="group flex flex-col no-underline"
             >
               <span className="relative block h-[232px] overflow-hidden border border-[rgba(42,18,8,0.08)] bg-[#F4EBDC]">
@@ -79,7 +81,7 @@ export default function Curated() {
               <span className="block h-20 px-0.5 pt-5">
                 <span className="block font-serif text-[22px] text-ink-soft">{t(item.titleKey)}</span>
               </span>
-            </a>
+            </AppLink>
           ))}
         </div>
       </div>
