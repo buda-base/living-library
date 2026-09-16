@@ -1,0 +1,109 @@
+{
+  "hero": {
+    "w": "W1FPL2926",
+    "page": 1,
+    "file": "hero-wrapper.jpg",
+    "width": 2000,
+    "region": "pct:0,0,45,100"
+  },
+  "anatomy": {
+    "w": "W1FPL3984",
+    "page": 7,
+    "file": "anatomy-leaf.jpg",
+    "width": 2400
+  },
+  "plates": [
+    {
+      "w": "W1FPL1245",
+      "page": 1,
+      "file": "plate-01.jpg"
+    },
+    {
+      "w": "W1FPL10548",
+      "page": 1,
+      "file": "plate-02.jpg"
+    },
+    {
+      "w": "W1FPL1300",
+      "page": 1,
+      "file": "plate-03.jpg"
+    },
+    {
+      "w": "W1FPL3550",
+      "page": 1,
+      "file": "plate-04.jpg"
+    },
+    {
+      "w": "W1FPL10683",
+      "page": 1,
+      "file": "plate-05.jpg"
+    },
+    {
+      "w": "W1FPL7037",
+      "page": 1,
+      "file": "plate-06.jpg"
+    },
+    {
+      "w": "W1FPL10738",
+      "page": 1,
+      "file": "plate-07.jpg"
+    },
+    {
+      "w": "W1FPL4560",
+      "page": 1,
+      "file": "plate-08.jpg"
+    },
+    {
+      "w": "W1FPL2058",
+      "page": 2,
+      "file": "plate-09.jpg"
+    },
+    {
+      "w": "W1FPL10197",
+      "page": 1,
+      "file": "plate-10.jpg"
+    },
+    {
+      "w": "W1FPL3984",
+      "page": 1,
+      "file": "plate-11.jpg"
+    },
+    {
+      "w": "W1FPL1006",
+      "page": 1,
+      "file": "plate-12.jpg"
+    }
+  ],
+  "chapter3": [
+    {
+      "w": "W1FPL1006",
+      "page": 12,
+      "file": "ch3-01.jpg"
+    },
+    {
+      "w": "W1FPL10197",
+      "page": 9,
+      "file": "ch3-02.jpg"
+    },
+    {
+      "w": "W1FPL3984",
+      "page": 9,
+      "file": "ch3-03.jpg"
+    },
+    {
+      "w": "W1FPL2058",
+      "page": 5,
+      "file": "ch3-04.jpg"
+    },
+    {
+      "w": "W1FPL1245",
+      "page": 8,
+      "file": "ch3-05.jpg"
+    },
+    {
+      "w": "W1FPL1300",
+      "page": 8,
+      "file": "ch3-06.jpg"
+    }
+  ]
+}
