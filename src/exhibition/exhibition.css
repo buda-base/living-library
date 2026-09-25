@@ -445,6 +445,9 @@
   margin: 0;
 }
 .exh-figure .frame {
+  /* A span, so it needs the block: an inline box ignores the height, collapses
+     to a hairline, and the absolutely positioned image inside has no surface. */
+  display: block;
   position: relative;
   height: 560px;
   overflow: hidden;
