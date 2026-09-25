@@ -1,10 +1,10 @@
 // Harvest real Fragile Palm Leaves metadata from BDRC (collection bdr:PR1FPL01).
 // Usage: node scripts/fpl-harvest.mjs [limit]
-// Writes NDJSON records to mockups/exhibition/assets/fpl/records.ndjson
+// Writes NDJSON records to mockups/FPL Exhibition mockup/assets/fpl/records.ndjson
 import fs from "node:fs";
 import path from "node:path";
 
-const OUT_DIR = process.env.FPL_OUT || "mockups/exhibition/assets/fpl";
+const OUT_DIR = process.env.FPL_OUT || "mockups/FPL Exhibition mockup/assets/fpl";
 const COLLECTION = "PR1FPL01";
 const CONCURRENCY = 8;
 const limit = Number(process.argv[2]) || Infinity;

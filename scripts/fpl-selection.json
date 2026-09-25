@@ -69,9 +69,10 @@
       "file": "plate-11.jpg"
     },
     {
-      "w": "W1FPL1006",
+      "w": "W1FPL3300",
       "page": 1,
-      "file": "plate-12.jpg"
+      "file": "plate-12.jpg",
+      "region": "pct:0,0,48,100"
     }
   ],
   "chapter3": [
@@ -104,6 +105,105 @@
       "w": "W1FPL1300",
       "page": 8,
       "file": "ch3-06.jpg"
+    },
+    {
+      "w": "W1FPL3300",
+      "page": 6,
+      "file": "ch3-07.jpg"
+    }
+  ],
+  "chapterHeroes": [
+    {
+      "w": "W1FPL1006",
+      "page": 12,
+      "file": "hero-ch3.jpg",
+      "width": 2400
+    },
+    {
+      "w": "W1FPL4560",
+      "page": 1,
+      "file": "hero-ch4.jpg",
+      "width": 2400,
+      "region": "pct:0,0,45,100"
+    }
+  ],
+  "frontispieces": [],
+  "frontispieceCh4": [
+    {
+      "w": "W1FPL1311",
+      "page": 1,
+      "file": "front-ch4-1.jpg",
+      "width": 1600
+    },
+    {
+      "w": "W1FPL1311",
+      "page": 2,
+      "file": "front-ch4-2.jpg",
+      "width": 1600
+    },
+    {
+      "w": "W1FPL1311",
+      "page": 3,
+      "file": "front-ch4-3.jpg",
+      "width": 1600
+    }
+  ],
+  "frontispieceEntry": [
+    {
+      "w": "W1FPL1006",
+      "page": 1,
+      "file": "front-entry-1.jpg",
+      "size": "max"
+    },
+    {
+      "w": "W1FPL1006",
+      "page": 2,
+      "file": "front-entry-2.jpg",
+      "size": "max"
+    },
+    {
+      "w": "W1FPL1006",
+      "page": 3,
+      "file": "front-entry-3.jpg",
+      "size": "max"
+    },
+    {
+      "w": "W1FPL1006",
+      "page": 4,
+      "file": "front-entry-4.jpg",
+      "size": "max"
+    }
+  ],
+  "frontispieceCh3": [
+    {
+      "w": "W1FPL1483",
+      "page": 1,
+      "file": "front-ch3-1.jpg",
+      "width": 2400
+    },
+    {
+      "w": "W1FPL1483",
+      "page": 2,
+      "file": "front-ch3-2.jpg",
+      "width": 2400
+    },
+    {
+      "w": "W1FPL1483",
+      "page": 3,
+      "file": "front-ch3-3.jpg",
+      "width": 2400
+    },
+    {
+      "w": "W1FPL1483",
+      "page": 4,
+      "file": "front-ch3-4.jpg",
+      "width": 2400
+    },
+    {
+      "w": "W1FPL1483",
+      "page": 5,
+      "file": "front-ch3-5.jpg",
+      "width": 2400
     }
   ]
 }

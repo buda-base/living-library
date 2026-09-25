@@ -1,0 +1,1367 @@
+/*
+ * Fragile Palm Leaves — online exhibition.
+ *
+ * Ported from mockups/FPL Exhibition mockup/. Scoped under .exh: these pages
+ * sit inside the landing's own chrome (Header + Footer), so the mockup's topbar
+ * and footer rules are deliberately absent, and Tailwind's preflight has already
+ * flattened headings, so the sizes below are explicit.
+ *
+ * The grid is the site's: 1440px of content between 40px gutters, expressed as
+ * one 1520px element, so section edges land on the Header's text at every width
+ * (same rule as gettingStarted/hub.css).
+ */
+.exh {
+  --exh-body: #5c4a42;
+  --exh-muted: #7d6350;
+  --exh-faint: #9c8475;
+  --exh-line: rgba(42, 18, 8, 0.12);
+  --exh-band: #f4ebdc;
+  --exh-card: #fffefa;
+  --exh-dark: #2a1512;
+  --exh-deep: #1c0a08;
+
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--exh-dark);
+  background: var(--color-cream-bg);
+  hyphens: auto;
+}
+
+.exh .wrap {
+  max-width: 1520px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.exh a {
+  color: var(--color-brand);
+}
+
+/* Long-form copy is justified; captions, cards and metadata stay ranged left. */
+.exh .justify {
+  text-align: justify;
+}
+
+.exh .eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--color-brand);
+}
+.exh .eyebrow::before {
+  content: "";
+  width: 36px;
+  height: 1px;
+  background: currentColor;
+}
+
+/* ---- hero -------------------------------------------------------------- */
+
+.exh-hero {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  min-height: 760px;
+  overflow: hidden;
+  background: var(--exh-deep);
+}
+.exh-hero.chapter {
+  min-height: 620px;
+}
+.exh-hero img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.68;
+  animation: exh-breath 40s ease-in-out infinite alternate;
+}
+.exh-hero.chapter img {
+  opacity: 0.72;
+}
+.exh-hero .veil {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(28, 10, 8, 0.72) 0%,
+    rgba(28, 10, 8, 0.25) 38%,
+    rgba(28, 10, 8, 0.92) 100%
+  );
+}
+.exh-hero.chapter .veil {
+  background: linear-gradient(
+    180deg,
+    rgba(28, 10, 8, 0.7) 0%,
+    rgba(28, 10, 8, 0.22) 42%,
+    rgba(42, 21, 18, 0.9) 100%
+  );
+}
+.exh-hero .wrap {
+  position: relative;
+  width: 100%;
+  padding-top: 150px;
+  padding-bottom: 76px;
+}
+.exh-hero .kicker {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 26px;
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+  color: var(--color-gold);
+}
+.exh-hero .kicker::before {
+  content: "";
+  width: 44px;
+  height: 1px;
+  background: currentColor;
+}
+.exh-hero h1 {
+  max-width: 15ch;
+  margin: 0 0 22px;
+  font-family: var(--font-serif);
+  font-size: 104px;
+  font-weight: 400;
+  line-height: 0.94;
+  color: var(--color-cream);
+  text-wrap: balance;
+}
+.exh-hero.chapter h1 {
+  font-size: 76px;
+  line-height: 0.98;
+  max-width: 18ch;
+}
+.exh-hero .standfirst {
+  max-width: 62ch;
+  margin: 0 0 40px;
+  font-size: 19px;
+  line-height: 1.65;
+  color: rgba(251, 244, 232, 0.84);
+  text-wrap: pretty;
+}
+.exh-hero .hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: 72px;
+  align-items: end;
+}
+
+@keyframes exh-breath {
+  from {
+    transform: scale(1.04);
+  }
+  to {
+    transform: scale(1.14);
+  }
+}
+
+.exh-facts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 36px 44px;
+  padding-top: 32px;
+  border-top: 1px solid rgba(251, 244, 232, 0.22);
+}
+.exh-facts .value {
+  display: block;
+  margin-bottom: 5px;
+  font-family: var(--font-serif);
+  font-size: 32px;
+  line-height: 1;
+  color: var(--color-cream);
+}
+.exh-facts .label {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: rgba(229, 168, 50, 0.9);
+}
+
+/* The metadata column beside a chapter title. */
+.exh-meta {
+  border-left: 1px solid rgba(251, 244, 232, 0.2);
+  padding-left: 36px;
+}
+.exh-meta div {
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(251, 244, 232, 0.12);
+}
+.exh-meta .label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 10.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: rgba(229, 168, 50, 0.9);
+}
+.exh-meta .value {
+  display: block;
+  font-size: 15.5px;
+  color: var(--color-cream);
+}
+
+/* ---- breadcrumb -------------------------------------------------------- */
+
+.exh-crumbs {
+  background: var(--exh-dark);
+  color: var(--color-cream);
+}
+.exh-crumbs .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 26px;
+  padding-bottom: 26px;
+  border-bottom: 1px solid rgba(251, 244, 232, 0.14);
+  font-size: 11.5px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: rgba(251, 244, 232, 0.6);
+}
+.exh-crumbs nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+.exh-crumbs a {
+  color: var(--color-gold);
+  text-decoration: none;
+}
+.exh-crumbs [aria-current] {
+  color: var(--color-cream);
+}
+.exh-crumbs .next {
+  color: rgba(251, 244, 232, 0.7);
+  font-weight: 700;
+  text-decoration: none;
+}
+.exh-crumbs .next:hover {
+  color: var(--color-gold);
+}
+
+/* ---- full-bleed image sequence ----------------------------------------- */
+
+.exh-seq {
+  padding-top: 72px;
+}
+.exh-seq figure {
+  margin: 0 0 44px;
+}
+.exh-seq figure:last-of-type {
+  margin-bottom: 0;
+}
+.exh-seq img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.exh-seq figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px 28px;
+  max-width: 1520px;
+  margin: 0 auto;
+  padding: 12px 40px 0;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--exh-muted);
+}
+.exh-seq figcaption .cote {
+  flex-shrink: 0;
+  color: var(--exh-faint);
+  letter-spacing: 0.06em;
+}
+.exh-seq .all {
+  display: inline-block;
+  margin-top: 22px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid rgba(139, 30, 43, 0.4);
+  font-size: 12.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  text-decoration: none;
+}
+
+/* ---- curatorial note --------------------------------------------------- */
+
+.exh-note {
+  border-bottom: 1px solid rgba(42, 18, 8, 0.1);
+}
+.exh-note .wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+  gap: 80px;
+  padding-top: 96px;
+  padding-bottom: 96px;
+}
+.exh-note .lede {
+  margin: 0 0 28px;
+  font-family: var(--font-serif);
+  font-size: 38px;
+  line-height: 1.26;
+  text-wrap: balance;
+}
+.exh-note p:not(.lede) {
+  max-width: 62ch;
+  margin: 0 0 20px;
+  font-size: 17px;
+  line-height: 1.75;
+  color: var(--exh-body);
+}
+.exh-note p:last-child {
+  margin-bottom: 0;
+}
+.exh-credits {
+  border-left: 1px solid rgba(42, 18, 8, 0.14);
+  padding-left: 40px;
+}
+.exh-credits div {
+  padding: 14px 0;
+  border-bottom: 1px solid rgba(42, 18, 8, 0.08);
+}
+.exh-credits .label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 10.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--exh-faint);
+}
+.exh-credits .value {
+  display: block;
+  font-size: 15.5px;
+}
+.exh-credits .footnote {
+  margin-top: 24px;
+  font-size: 13.5px;
+  font-style: italic;
+  line-height: 1.6;
+  color: var(--exh-faint);
+}
+
+/* ---- chapter index ----------------------------------------------------- */
+
+.exh-chapters {
+  background: var(--exh-band);
+  border-bottom: 1px solid rgba(42, 18, 8, 0.1);
+}
+.exh-chapters .wrap {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding-top: 56px;
+  padding-bottom: 56px;
+}
+.exh-chapters a {
+  display: block;
+  padding: 26px 30px;
+  border-left: 1px solid rgba(42, 18, 8, 0.16);
+  text-decoration: none;
+}
+.exh-chapters a:hover {
+  background: rgba(255, 254, 250, 0.7);
+}
+.exh-chapters .num {
+  display: block;
+  margin-bottom: 12px;
+  font-family: var(--font-serif);
+  font-size: 15px;
+  letter-spacing: 0.2em;
+  color: var(--color-brand);
+}
+.exh-chapters .title {
+  display: block;
+  margin-bottom: 8px;
+  font-family: var(--font-serif);
+  font-size: 26px;
+  line-height: 1.15;
+  color: var(--exh-dark);
+}
+.exh-chapters .blurb {
+  display: block;
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: var(--exh-muted);
+}
+
+/* ---- a chapter section on the entry page -------------------------------- */
+
+.exh-chapter .wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: 72px;
+  align-items: center;
+  padding-top: 110px;
+}
+.exh-chapter h2 {
+  margin: 20px 0 24px;
+  font-family: var(--font-serif);
+  font-size: 52px;
+  font-weight: 400;
+  line-height: 1.05;
+}
+.exh-chapter p {
+  max-width: 56ch;
+  margin: 0 0 18px;
+  font-size: 17px;
+  line-height: 1.75;
+  color: var(--exh-body);
+}
+.exh-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 32px;
+}
+.exh-chips span {
+  padding: 6px 14px;
+  border: 1px solid var(--exh-line);
+  border-radius: 999px;
+  background: var(--exh-band);
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--exh-body);
+}
+.exh-figure {
+  margin: 0;
+}
+.exh-figure .frame {
+  position: relative;
+  height: 560px;
+  overflow: hidden;
+  border: 1px solid var(--exh-line);
+  background: var(--exh-band);
+}
+.exh-figure .frame img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.exh-figure figcaption {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding-top: 12px;
+  font-size: 13px;
+  color: var(--exh-muted);
+}
+.exh-figure .cote {
+  color: var(--exh-faint);
+  letter-spacing: 0.06em;
+}
+
+/* ---- pull quote -------------------------------------------------------- */
+
+.exh-quote {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 96px 40px;
+  text-align: center;
+}
+.exh-quote p {
+  margin: 0 0 22px;
+  font-family: var(--font-serif);
+  font-size: 42px;
+  line-height: 1.28;
+  text-wrap: balance;
+}
+.exh-quote .source {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--color-brand);
+}
+
+/* ---- look closer ------------------------------------------------------- */
+
+.exh-closer {
+  background: var(--exh-dark);
+  color: var(--color-cream);
+}
+.exh-closer .wrap {
+  padding-top: 104px;
+  padding-bottom: 104px;
+}
+.exh-closer .head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 36px;
+}
+.exh-closer .eyebrow {
+  color: var(--color-gold);
+  margin-bottom: 20px;
+}
+.exh-closer h2 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 46px;
+  font-weight: 400;
+  line-height: 1.06;
+  color: var(--color-cream);
+}
+.exh-closer .object {
+  max-width: 44ch;
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: rgba(251, 244, 232, 0.66);
+}
+.exh-closer .object .cote {
+  color: var(--exh-faint);
+  letter-spacing: 0.06em;
+}
+.exh-plate-zoom {
+  position: relative;
+  border: 1px solid rgba(229, 168, 50, 0.3);
+  background: #120504;
+}
+.exh-plate-zoom img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.exh-plate-zoom .pin {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: rgba(229, 168, 50, 0.92);
+  box-shadow: 0 0 0 6px rgba(229, 168, 50, 0.22);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--exh-dark);
+}
+.exh-hotspots {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 28px;
+  margin-top: 36px;
+}
+.exh-hotspots > div {
+  display: flex;
+  gap: 14px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(251, 244, 232, 0.14);
+}
+.exh-hotspots .num {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border: 1px solid rgba(229, 168, 50, 0.7);
+  border-radius: 50%;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-gold);
+}
+.exh-hotspots .title {
+  display: block;
+  margin-bottom: 3px;
+  font-size: 17px;
+  color: var(--color-cream);
+}
+.exh-hotspots .text {
+  display: block;
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: rgba(251, 244, 232, 0.7);
+}
+.exh a.exh-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 36px;
+  padding: 16px 30px;
+  background: var(--color-brand);
+  font-size: 12.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--color-cream);
+  text-decoration: none;
+  transition: background 0.3s;
+}
+.exh a.exh-button:hover {
+  background: var(--color-brand-hover);
+  color: var(--color-cream);
+}
+
+/* ---- the plates -------------------------------------------------------- */
+
+.exh-plates .wrap {
+  padding-top: 104px;
+}
+.exh-plates .head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 36px;
+}
+.exh-plates .head h2 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 46px;
+  font-weight: 400;
+  line-height: 1.05;
+}
+.exh-plates .head .kicker {
+  display: block;
+  margin-bottom: 14px;
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--color-brand);
+}
+.exh-plates .browse {
+  padding-bottom: 4px;
+  border-bottom: 1px solid rgba(139, 30, 43, 0.4);
+  font-size: 12.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  text-decoration: none;
+}
+.exh-plates .grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 18px;
+}
+.exh-plates .plate {
+  display: block;
+  text-decoration: none;
+}
+.exh-plates .plate .shot {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border: 1px solid rgba(42, 18, 8, 0.1);
+  background: var(--exh-band);
+}
+.exh-plates .plate img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1.2s;
+}
+.exh-plates .plate:hover img {
+  transform: scale(1.03);
+}
+.exh-plates .plate .cap {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  padding-top: 10px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--exh-muted);
+}
+.exh-plates .plate .cote {
+  flex-shrink: 0;
+  color: var(--exh-faint);
+  letter-spacing: 0.06em;
+}
+
+/* ---- two doors --------------------------------------------------------- */
+
+.exh-doors .wrap {
+  padding-top: 104px;
+  padding-bottom: 104px;
+}
+.exh-doors .kicker {
+  display: block;
+  margin-bottom: 26px;
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--color-brand);
+}
+.exh-doors .grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+}
+.exh-door {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 420px;
+  padding: 44px;
+  overflow: hidden;
+  background: var(--exh-deep);
+  text-decoration: none;
+}
+.exh-door img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.55;
+  transition: transform 1.6s;
+}
+.exh-door:hover img {
+  transform: scale(1.04);
+}
+.exh-door .veil {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(28, 10, 8, 0.15) 30%, rgba(28, 10, 8, 0.9) 100%);
+}
+.exh-door .in {
+  position: relative;
+}
+.exh-door .num {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--color-gold);
+}
+.exh-door .title {
+  display: block;
+  margin-bottom: 12px;
+  font-family: var(--font-serif);
+  font-size: 40px;
+  line-height: 1.08;
+  color: var(--color-cream);
+}
+.exh-door .blurb {
+  display: block;
+  max-width: 46ch;
+  margin-bottom: 20px;
+  font-size: 16px;
+  line-height: 1.6;
+  color: rgba(251, 244, 232, 0.78);
+}
+.exh-door .go {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid rgba(229, 168, 50, 0.7);
+  font-size: 12.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--color-cream);
+}
+
+/* ---- chapter III: essay, genre grid, object cards ---------------------- */
+
+.exh-essay .wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  gap: 80px;
+  padding-top: 96px;
+}
+.exh-essay .lede {
+  margin: 0 0 26px;
+  font-family: var(--font-serif);
+  font-size: 38px;
+  line-height: 1.26;
+  text-wrap: balance;
+}
+.exh-essay p:not(.lede) {
+  max-width: 60ch;
+  margin: 0 0 18px;
+  font-size: 17px;
+  line-height: 1.78;
+  color: var(--exh-body);
+}
+.exh-essay .more {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 14px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid rgba(139, 30, 43, 0.4);
+  font-size: 12.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  text-decoration: none;
+}
+
+.exh-genres .wrap {
+  padding-top: 96px;
+}
+.exh-genres h2 {
+  margin: 0 0 34px;
+  font-family: var(--font-serif);
+  font-size: 46px;
+  font-weight: 400;
+  line-height: 1.05;
+}
+.exh-genres .kicker {
+  display: block;
+  margin-bottom: 14px;
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--color-brand);
+}
+.exh-genres .grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+  border: 1px solid var(--exh-line);
+  background: var(--exh-line);
+}
+.exh-genres .cell {
+  background: var(--exh-card);
+  padding: 30px 30px 34px;
+}
+.exh-genres .top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+.exh-genres .name {
+  font-family: var(--font-serif);
+  font-size: 26px;
+}
+.exh-genres .count {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--exh-faint);
+}
+.exh-genres .role {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--color-brand);
+}
+.exh-genres .note {
+  display: block;
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--exh-body);
+}
+.exh-genres .footnote {
+  margin-top: 14px;
+  font-size: 13px;
+  font-style: italic;
+  color: var(--exh-faint);
+}
+
+.exh-cards .wrap {
+  padding-top: 96px;
+}
+.exh-cards .head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+.exh-cards h2 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 46px;
+  font-weight: 400;
+  line-height: 1.05;
+}
+.exh-cards .hint {
+  font-size: 12.5px;
+  color: var(--exh-muted);
+}
+.exh-cards .grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+}
+.exh-cards .card {
+  display: block;
+  text-decoration: none;
+}
+.exh-cards .shot {
+  position: relative;
+  display: block;
+  height: 170px;
+  overflow: hidden;
+  border: 1px solid rgba(42, 18, 8, 0.1);
+  background: var(--exh-band);
+}
+.exh-cards .shot img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1.2s;
+}
+.exh-cards .card:hover .shot img {
+  transform: scale(1.03);
+}
+.exh-cards .name {
+  display: block;
+  margin: 14px 0 5px;
+  font-family: var(--font-serif);
+  font-size: 21px;
+  color: var(--exh-dark);
+}
+.exh-cards .meta {
+  display: block;
+  font-size: 14px;
+  color: var(--exh-muted);
+}
+
+/* ---- chapter IV: essay columns, chronology, grid, articles ------------- */
+
+.exh-story {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 96px 40px 0;
+}
+.exh-story .lede {
+  margin: 0 0 30px;
+  font-family: var(--font-serif);
+  font-size: 38px;
+  line-height: 1.26;
+  text-wrap: balance;
+}
+.exh-story .cols {
+  columns: 2;
+  column-gap: 56px;
+  font-size: 17px;
+  line-height: 1.78;
+  color: var(--exh-body);
+}
+.exh-story .cols p {
+  margin: 0 0 18px;
+  break-inside: avoid;
+  text-align: justify;
+}
+.exh-story .cols p:last-child {
+  margin-bottom: 0;
+}
+
+.exh-timeline {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 96px 40px 0;
+}
+.exh-timeline .kicker {
+  display: block;
+  margin-bottom: 14px;
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--color-brand);
+}
+.exh-timeline h2 {
+  margin: 0 0 36px;
+  font-family: var(--font-serif);
+  font-size: 46px;
+  font-weight: 400;
+  line-height: 1.05;
+}
+.exh-timeline .rail {
+  border-top: 2px solid rgba(139, 30, 43, 0.35);
+}
+.exh-timeline .row {
+  display: flex;
+  align-items: stretch;
+  border-bottom: 1px solid rgba(42, 18, 8, 0.1);
+}
+.exh-timeline .year {
+  flex: 0 0 190px;
+  padding: 28px 28px 30px 0;
+  font-family: var(--font-serif);
+  font-size: 27px;
+  line-height: 1.1;
+  color: var(--color-brand);
+}
+.exh-timeline .tick {
+  flex: 0 0 1px;
+  background: rgba(139, 30, 43, 0.28);
+}
+.exh-timeline .body {
+  flex: 1;
+  min-width: 0;
+  padding: 28px 0 30px 36px;
+}
+.exh-timeline .title {
+  display: block;
+  margin-bottom: 7px;
+  font-size: 19px;
+  line-height: 1.3;
+}
+.exh-timeline .text {
+  display: block;
+  max-width: 78ch;
+  font-size: 15.5px;
+  line-height: 1.7;
+  color: var(--exh-muted);
+}
+.exh-timeline .footnote {
+  margin-top: 14px;
+  font-size: 13px;
+  font-style: italic;
+  color: var(--exh-faint);
+}
+
+.exh-collection .wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  gap: 26px;
+  padding-top: 96px;
+}
+.exh-collection .stack {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 26px;
+}
+.exh-shot {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border: 1px solid rgba(42, 18, 8, 0.1);
+  background: var(--exh-band);
+  text-decoration: none;
+}
+.exh-shot.tall {
+  min-height: 460px;
+}
+.exh-shot.small {
+  min-height: 217px;
+}
+.exh-shot img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1.6s;
+}
+.exh-shot:hover img {
+  transform: scale(1.04);
+}
+.exh-shot .cap {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 28px 32px;
+  background: linear-gradient(180deg, rgba(28, 10, 8, 0) 0%, rgba(28, 10, 8, 0.88) 100%);
+}
+.exh-shot.small .cap {
+  padding: 20px 24px;
+}
+.exh-shot .title {
+  display: block;
+  margin-bottom: 6px;
+  font-family: var(--font-serif);
+  font-size: 28px;
+  color: var(--color-cream);
+}
+.exh-shot.small .title {
+  font-size: 21px;
+  margin-bottom: 0;
+}
+.exh-shot .text {
+  display: block;
+  font-size: 14.5px;
+  color: rgba(251, 244, 232, 0.78);
+}
+
+.exh-readon .wrap {
+  padding-top: 96px;
+}
+.exh-readon .kicker {
+  display: block;
+  margin-bottom: 26px;
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--color-brand);
+}
+.exh-readon .grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+}
+.exh-article {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgba(42, 18, 8, 0.1);
+  background: var(--exh-card);
+  text-decoration: none;
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+}
+.exh-article:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 40px rgba(42, 18, 8, 0.12);
+}
+.exh-article .shot {
+  position: relative;
+  display: block;
+  height: 190px;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(42, 18, 8, 0.1);
+  background: var(--exh-band);
+}
+.exh-article .shot img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.exh-article .body {
+  display: block;
+  padding: 26px 30px 32px;
+}
+.exh-article .kick {
+  display: block;
+  margin-bottom: 14px;
+  font-size: 10.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--color-brand);
+}
+.exh-article .title {
+  display: block;
+  margin-bottom: 10px;
+  font-family: var(--font-serif);
+  font-size: 25px;
+  line-height: 1.16;
+  color: var(--exh-dark);
+}
+.exh-article .blurb {
+  display: block;
+  margin-bottom: 20px;
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--exh-body);
+}
+.exh-article .go {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--color-brand);
+}
+
+/* ---- closing band ------------------------------------------------------ */
+
+.exh-end .wrap {
+  padding-top: 96px;
+  padding-bottom: 104px;
+}
+.exh-end .band {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  padding: 72px 64px;
+  background: var(--color-brand);
+  color: var(--color-cream);
+}
+.exh-end h2 {
+  margin: 0 0 10px;
+  font-family: var(--font-serif);
+  font-size: 42px;
+  font-weight: 400;
+  line-height: 1.08;
+}
+.exh-end p {
+  max-width: 52ch;
+  margin: 0;
+  font-size: 16.5px;
+  line-height: 1.65;
+  color: rgba(251, 244, 232, 0.85);
+}
+.exh-end .actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+.exh-end .actions a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 30px;
+  border: 1px solid var(--color-cream);
+  font-size: 12.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  text-decoration: none;
+}
+.exh-end .actions .solid {
+  background: var(--color-cream);
+  color: var(--color-brand);
+}
+.exh-end .actions .ghost {
+  color: var(--color-cream);
+}
+.exh-end .actions .ghost:hover {
+  background: rgba(251, 244, 232, 0.12);
+  color: var(--color-cream);
+}
+
+/* ---- narrower screens --------------------------------------------------- */
+
+@media (max-width: 1100px) {
+  .exh-hero h1 {
+    font-size: 72px;
+  }
+  .exh-hero.chapter h1 {
+    font-size: 54px;
+  }
+  .exh-hero .hero-grid,
+  .exh-note .wrap,
+  .exh-chapter .wrap,
+  .exh-essay .wrap,
+  .exh-collection .wrap {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 48px;
+  }
+  .exh-meta,
+  .exh-credits {
+    border-left: 0;
+    padding-left: 0;
+  }
+  .exh-chapters .wrap {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .exh-hotspots {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .exh-genres .grid,
+  .exh-cards .grid,
+  .exh-readon .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .exh-plates .grid > * {
+    grid-column: span 3 !important;
+  }
+  .exh-story .cols {
+    columns: 1;
+  }
+}
+
+@media (max-width: 720px) {
+  .exh .wrap,
+  .exh-seq figcaption {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  .exh-hero h1 {
+    font-size: 46px;
+  }
+  .exh-hero.chapter h1 {
+    font-size: 38px;
+  }
+  .exh-hero {
+    min-height: 560px;
+  }
+  .exh-hero .wrap {
+    padding-top: 110px;
+    padding-bottom: 48px;
+  }
+  .exh-note .lede,
+  .exh-essay .lede,
+  .exh-story .lede {
+    font-size: 28px;
+  }
+  .exh-chapters .wrap,
+  .exh-hotspots,
+  .exh-genres .grid,
+  .exh-cards .grid,
+  .exh-readon .grid,
+  .exh-doors .grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .exh-chapters a {
+    border-left: 0;
+    border-top: 1px solid rgba(42, 18, 8, 0.16);
+    padding: 22px 0;
+  }
+  .exh-plates .grid > * {
+    grid-column: span 6 !important;
+  }
+  .exh-chapter h2,
+  .exh-closer h2,
+  .exh-plates .head h2,
+  .exh-genres h2,
+  .exh-cards h2,
+  .exh-timeline h2 {
+    font-size: 34px;
+  }
+  .exh-quote p {
+    font-size: 28px;
+  }
+  .exh-timeline .row {
+    flex-direction: column;
+  }
+  .exh-timeline .year {
+    flex: none;
+    padding: 24px 0 0;
+  }
+  .exh-timeline .tick {
+    display: none;
+  }
+  .exh-timeline .body {
+    padding: 10px 0 26px;
+  }
+  .exh-end .band {
+    padding: 40px 28px;
+  }
+}
