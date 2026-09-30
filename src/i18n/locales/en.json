@@ -2,7 +2,9 @@
   "header": {
     "announcement": "Preserving the world's Buddhist textual heritage since 1999",
     "support": "Support BDRC",
-    "search": "Search"
+    "search": "Search",
+    "menu": "Menu",
+    "closeMenu": "Close menu"
   },
   "nav": {
     "home": "Home",

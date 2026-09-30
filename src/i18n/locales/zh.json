@@ -2,7 +2,9 @@
   "header": {
     "announcement": "自 1999 年以来致力于保护世界佛教文献遗产",
     "support": "支持 BDRC",
-    "search": "搜索"
+    "search": "搜索",
+    "menu": "菜单",
+    "closeMenu": "关闭菜单"
   },
   "nav": {
     "home": "首页",

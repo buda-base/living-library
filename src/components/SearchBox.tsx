@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react"
+import { useLocation, useNavigate } from "react-router-dom"
 import { useTranslation } from "react-i18next"
 import Icon from "./Icon"
 import { withLang } from "../lib/links"
@@ -9,6 +10,9 @@ const MAX_ITEMS = 8
 const DEBOUNCE_MS = 300
 
 type Suggestion = { lang: string; res: string }
+
+/** The header's Search button focuses this input (see Header). */
+export const SEARCH_INPUT_ID = "hero-search"
 
 /** Strip the <suggested> markup to get the plain query string. */
 function cleanRes(res: string): string {
@@ -31,6 +35,19 @@ export default function SearchBox() {
   const ref = useRef<HTMLDivElement>(null)
   const abortRef = useRef<AbortController | null>(null)
   const timerRef = useRef<ReturnType<typeof setTimeout> | null>(null)
+  const inputRef = useRef<HTMLInputElement>(null)
+  const location = useLocation()
+  const navigate = useNavigate()
+
+  // Arriving from the header's Search button on another page: focus the box,
+  // then drop the flag so a reload or a Back does not focus it again.
+  const focusSearch = (location.state as { focusSearch?: boolean } | null)?.focusSearch
+  useEffect(() => {
+    if (!focusSearch) return
+    inputRef.current?.scrollIntoView({ block: "center" })
+    inputRef.current?.focus({ preventScroll: true })
+    navigate(location.pathname + location.search + location.hash, { replace: true, state: null })
+  }, [focusSearch, navigate, location.pathname, location.search, location.hash])
 
   // Close on outside click.
   useEffect(() => {
@@ -104,6 +121,8 @@ export default function SearchBox() {
       <div className="relative flex flex-1 items-center rounded-[2px] bg-cream-bg">
         <Icon name="search" className="absolute left-[18px] text-[#9C8475]" style={{ fontSize: 24 }} />
         <input
+          ref={inputRef}
+          id={SEARCH_INPUT_ID}
           type="text"
           role="combobox"
           aria-expanded={open && items.length > 0}
