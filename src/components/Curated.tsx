@@ -19,7 +19,7 @@ const SIDE = [
     titleKey: "curated.tibetanCanon",
   },
   {
-    href: "https://khmer-manuscripts.bdrc.io/",
+    href: "/show/bdr:PR1KDPP00",
     image: "/assets/khmer.jpg",
     alt: "Wall of Thai Khoen manuscript bundles",
     titleKey: "curated.khmer",
