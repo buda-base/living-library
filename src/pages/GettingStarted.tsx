@@ -1,4 +1,4 @@
-import { Children, Fragment, isValidElement, useEffect, useRef, type ReactNode } from "react"
+import { Children, Fragment, isValidElement, useEffect, useMemo, useRef, type ReactNode } from "react"
 import { Navigate, useParams } from "react-router-dom"
 import { useTranslation } from "react-i18next"
 import Header from "../components/Header"
@@ -14,6 +14,7 @@ import {
   type HubCta,
   type HubPage,
   type HubSection,
+  type HubT,
 } from "../gettingStarted/pages"
 import { bdrcThumb } from "../gettingStarted/thumbs"
 import "../gettingStarted/hub.css"
@@ -26,9 +27,9 @@ import "../gettingStarted/hub.css"
  */
 
 /** "Read on bdrc.io →" off site, "Orientation →" inside the set. */
-function defaultCta(href: string): string {
-  if (/^https?:/i.test(href)) return "Read on bdrc.io →"
-  return href.startsWith(GS) ? "Orientation →" : "Open in the archives →"
+function defaultCta(t: HubT, href: string): string {
+  if (/^https?:/i.test(href)) return t("common.ctaBdrc")
+  return href.startsWith(GS) ? t("common.ctaOrientation") : t("common.ctaArchives")
 }
 
 function Cta({ cta }: { cta: HubCta }) {
@@ -40,6 +41,7 @@ function Cta({ cta }: { cta: HubCta }) {
 }
 
 function Card({ card }: { card: HubCard }) {
+  const { t } = useTranslation("gettingStarted")
   // A card carries the picture of what it opens: the WordPress thumbnail for a
   // bdrc.io article, the target page's hero for a card into this set. A card
   // naming its own picture keeps it; a card into the library app (/show/…,
@@ -92,7 +94,7 @@ function Card({ card }: { card: HubCard }) {
     )
   }
 
-  const go = <span className="go">{card.cta ?? defaultCta(card.href)}</span>
+  const go = <span className="go">{card.cta ?? defaultCta(t, card.href)}</span>
 
   return (
     <AppLink href={card.href} className={className}>
@@ -321,21 +323,23 @@ function useColumnBreaks(deps: unknown) {
 }
 
 function HubDocument({ page }: { page: HubPage }) {
+  const { t } = useTranslation("gettingStarted")
   const wrap = useColumnBreaks(page.slug)
+  const title = page.documentTitle ?? t("common.documentTitle", { title: page.title })
 
   useEffect(() => {
     const previous = document.title
-    document.title = page.documentTitle ?? `${page.title} — BUDA Orientation`
+    document.title = title
     return () => {
       document.title = previous
     }
-  }, [page])
+  }, [title])
 
   // Follow a card into another orientation page and the browser keeps the old
   // scroll offset, which lands mid-article on these long pages.
   useEffect(() => {
     window.scrollTo({ top: 0 })
-  }, [page])
+  }, [page.slug])
 
   return (
     <div className="hub-page">
@@ -372,14 +376,17 @@ function HubDocument({ page }: { page: HubPage }) {
 
 export default function GettingStarted() {
   const { slug } = useParams()
-  const page = findHubPage(slug)
+  // the page text is a namespace of its own, fetched on first visit: until it
+  // lands, the frame shows without the (otherwise key-filled) body
+  const { t, ready } = useTranslation("gettingStarted", { useSuspense: false })
+  const page = useMemo(() => findHubPage(t, slug), [t, slug])
 
   if (!page) return <Navigate to={GS} replace />
 
   return (
     <>
       <Header />
-      <HubDocument page={page} />
+      {ready && <HubDocument page={page} />}
       <Footer />
     </>
   )

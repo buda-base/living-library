@@ -1,0 +1,7134 @@
+{
+  "bo": {
+    "gettingStarted:common.documentTitle": {
+      "en": "2eeb221793",
+      "auto": true
+    },
+    "gettingStarted:common.ctaBdrc": {
+      "en": "57981dcd5f",
+      "auto": true
+    },
+    "gettingStarted:common.ctaOrientation": {
+      "en": "f014264eb9",
+      "auto": true
+    },
+    "gettingStarted:common.ctaArchives": {
+      "en": "5c72fbcf70",
+      "auto": true
+    },
+    "gettingStarted:common.guide.sidebar": {
+      "en": "750944d17c",
+      "auto": true
+    },
+    "gettingStarted:common.guide.cards": {
+      "en": "d7e5fa8b68",
+      "auto": true
+    },
+    "gettingStarted:common.guide.badges": {
+      "en": "a1cb2622b4",
+      "auto": true
+    },
+    "gettingStarted:common.works": {
+      "en": "bb386903b8",
+      "auto": true
+    },
+    "gettingStarted:common.teachers": {
+      "en": "f2604f9b72",
+      "auto": true
+    },
+    "gettingStarted:common.schools.bon": {
+      "en": "c5fd0c5a34",
+      "auto": true
+    },
+    "gettingStarted:common.schools.nyingma": {
+      "en": "b543ef4af6",
+      "auto": true
+    },
+    "gettingStarted:common.schools.geluk": {
+      "en": "1f80b9bbcd",
+      "auto": true
+    },
+    "gettingStarted:common.schools.kagyu": {
+      "en": "26267e2cd9",
+      "auto": true
+    },
+    "gettingStarted:common.schools.sakya": {
+      "en": "7083ea9cff",
+      "auto": true
+    },
+    "gettingStarted:common.schools.jonang": {
+      "en": "d06869b152",
+      "auto": true
+    },
+    "gettingStarted:common.schools.rime": {
+      "en": "c29eb5e4eb",
+      "auto": true
+    },
+    "gettingStarted:common.schools.kadam": {
+      "en": "a628255b44",
+      "auto": true
+    },
+    "gettingStarted:common.schools.shije": {
+      "en": "30ab9028bb",
+      "auto": true
+    },
+    "gettingStarted:common.schools.poetry": {
+      "en": "4674e99add",
+      "auto": true
+    },
+    "gettingStarted:common.schools.history": {
+      "en": "90ccd64974",
+      "auto": true
+    },
+    "gettingStarted:common.schools.karchak": {
+      "en": "4ff5d62586",
+      "auto": true
+    },
+    "gettingStarted:common.read": {
+      "en": "3d83ab5c4f",
+      "auto": true
+    },
+    "gettingStarted:common.startHere": {
+      "en": "54acc2806d",
+      "auto": true
+    },
+    "gettingStarted:common.card.pali.title": {
+      "en": "10e39c7140",
+      "auto": true
+    },
+    "gettingStarted:common.card.pali.body": {
+      "en": "1c4f62f0d8",
+      "auto": true
+    },
+    "gettingStarted:common.card.faq.title": {
+      "en": "d790b402d7",
+      "auto": true
+    },
+    "gettingStarted:common.card.faq.body": {
+      "en": "acdad6c734",
+      "auto": true
+    },
+    "gettingStarted:common.card.access.title": {
+      "en": "566e23f28b",
+      "auto": true
+    },
+    "gettingStarted:common.card.guide.title": {
+      "en": "5f0f6164e9",
+      "auto": true
+    },
+    "gettingStarted:common.card.filters.title": {
+      "en": "45551ab29a",
+      "auto": true
+    },
+    "gettingStarted:common.card.workVersion.title": {
+      "en": "b79bc2f898",
+      "auto": true
+    },
+    "gettingStarted:common.card.viewer.title": {
+      "en": "761c2bfaae",
+      "auto": true
+    },
+    "gettingStarted:common.card.welcome.title": {
+      "en": "7a7ca52f5e",
+      "auto": true
+    },
+    "gettingStarted:common.card.welcome.body": {
+      "en": "5afa8e0084",
+      "auto": true
+    },
+    "gettingStarted:common.card.discovery.title": {
+      "en": "26eccb5dc9",
+      "auto": true
+    },
+    "gettingStarted:common.card.programs.title": {
+      "en": "7bfacb16af",
+      "auto": true
+    },
+    "gettingStarted:common.card.medical.title": {
+      "en": "613790fbc0",
+      "auto": true
+    },
+    "gettingStarted:common.card.bon.title": {
+      "en": "bbe5957ce7",
+      "auto": true
+    },
+    "gettingStarted:common.card.women.title": {
+      "en": "407d5ca0e6",
+      "auto": true
+    },
+    "gettingStarted:common.card.matho.title": {
+      "en": "1dfa133604",
+      "auto": true
+    },
+    "gettingStarted:common.card.martin.title": {
+      "en": "f43ac198f0",
+      "auto": true
+    },
+    "gettingStarted:common.card.thailand.title": {
+      "en": "1a058b6112",
+      "auto": true
+    },
+    "gettingStarted:common.card.gilt.title": {
+      "en": "1c439ddd91",
+      "auto": true
+    },
+    "gettingStarted:common.card.cambodia.title": {
+      "en": "06c57dc308",
+      "auto": true
+    },
+    "gettingStarted:common.card.network.title": {
+      "en": "b6f224cc9f",
+      "auto": true
+    },
+    "gettingStarted:common.card.network.body": {
+      "en": "f9d9dac671",
+      "auto": true
+    },
+    "gettingStarted:common.card.woodblock.title": {
+      "en": "dd2b8b4166",
+      "auto": true
+    },
+    "gettingStarted:common.card.tulku.title": {
+      "en": "5410be0d08",
+      "auto": true
+    },
+    "gettingStarted:common.card.derge.title": {
+      "en": "a77ffa757c",
+      "auto": true
+    },
+    "gettingStarted:common.card.lamyig.title": {
+      "en": "fba0f4165b",
+      "auto": true
+    },
+    "gettingStarted:common.eyebrow.startHere": {
+      "en": "3b43ca0190",
+      "auto": true
+    },
+    "gettingStarted:common.eyebrow.traditions": {
+      "en": "8a1f221b2f",
+      "auto": true
+    },
+    "gettingStarted:common.eyebrow.catalog": {
+      "en": "131beea31a",
+      "auto": true
+    },
+    "gettingStarted:common.section.find": {
+      "en": "98437d8d21",
+      "auto": true
+    },
+    "gettingStarted:common.section.why": {
+      "en": "e2814c0dd3",
+      "auto": true
+    },
+    "gettingStarted:common.section.deeper": {
+      "en": "eb4d3e9794",
+      "auto": true
+    },
+    "gettingStarted:common.section.arriveQuery": {
+      "en": "aa56a1fb3c",
+      "auto": true
+    },
+    "gettingStarted:common.section.reading": {
+      "en": "0e44c8b638",
+      "auto": true
+    },
+    "gettingStarted:common.openRecord": {
+      "en": "e5f53486c7",
+      "auto": true
+    },
+    "gettingStarted:index.title": {
+      "en": "cae4a88e00",
+      "auto": true
+    },
+    "gettingStarted:index.documentTitle": {
+      "en": "cd45d84b9e",
+      "auto": true
+    },
+    "gettingStarted:index.description": {
+      "en": "cec88bf52f",
+      "auto": true
+    },
+    "gettingStarted:index.eyebrow": {
+      "en": "c2b1e2ced3",
+      "auto": true
+    },
+    "gettingStarted:index.standfirst": {
+      "en": "925e203b43",
+      "auto": true
+    },
+    "gettingStarted:index.start.welcome.body": {
+      "en": "31e17a3d65",
+      "auto": true
+    },
+    "gettingStarted:index.start.search.body": {
+      "en": "047a1937bd",
+      "auto": true
+    },
+    "gettingStarted:index.start.results.title": {
+      "en": "88bab4701a",
+      "auto": true
+    },
+    "gettingStarted:index.start.results.body": {
+      "en": "aed57af210",
+      "auto": true
+    },
+    "gettingStarted:index.start.recent.body": {
+      "en": "fb5c71e77f",
+      "auto": true
+    },
+    "gettingStarted:index.traditions.title": {
+      "en": "05cc63db3d",
+      "auto": true
+    },
+    "gettingStarted:index.traditions.tibetan.title": {
+      "en": "8b6a4f79c6",
+      "auto": true
+    },
+    "gettingStarted:index.traditions.tibetan.body": {
+      "en": "f1482d0e78",
+      "auto": true
+    },
+    "gettingStarted:index.traditions.sanskrit.title": {
+      "en": "65cb06ab4f",
+      "auto": true
+    },
+    "gettingStarted:index.traditions.sanskrit.body": {
+      "en": "817c8a7eeb",
+      "auto": true
+    },
+    "gettingStarted:index.traditions.chinese.title": {
+      "en": "15dc188655",
+      "auto": true
+    },
+    "gettingStarted:index.traditions.chinese.body": {
+      "en": "cfc841feab",
+      "auto": true
+    },
+    "gettingStarted:index.catalog.title": {
+      "en": "f9d3730571",
+      "auto": true
+    },
+    "gettingStarted:index.catalog.canon.body": {
+      "en": "fbba316349",
+      "auto": true
+    },
+    "gettingStarted:index.catalog.schools.body": {
+      "en": "bb1b1e6fcb",
+      "auto": true
+    },
+    "gettingStarted:index.catalog.collections.body": {
+      "en": "e3d20c6010",
+      "auto": true
+    },
+    "gettingStarted:index.catalog.pl480.body": {
+      "en": "b60c6560bd",
+      "auto": true
+    },
+    "gettingStarted:index.catalog.people.body": {
+      "en": "073b985179",
+      "auto": true
+    },
+    "gettingStarted:index.catalog.places.body": {
+      "en": "3f549fb9e5",
+      "auto": true
+    },
+    "gettingStarted:index.catalog.topics.body": {
+      "en": "b3329c8962",
+      "auto": true
+    },
+    "gettingStarted:index.catalog.formats.body": {
+      "en": "55dfb88f4d",
+      "auto": true
+    },
+    "gettingStarted:index.catalog.etexts.body": {
+      "en": "4ed5383020",
+      "auto": true
+    },
+    "gettingStarted:welcome.title": {
+      "en": "71d4fa0ef6",
+      "auto": true
+    },
+    "gettingStarted:welcome.description": {
+      "en": "3b334b7671",
+      "auto": true
+    },
+    "gettingStarted:welcome.standfirst": {
+      "en": "c3569f7b0a",
+      "auto": true
+    },
+    "gettingStarted:welcome.cta": {
+      "en": "74b9ccba26",
+      "auto": true
+    },
+    "gettingStarted:welcome.find.p1": {
+      "en": "843c3b8e1c",
+      "auto": true
+    },
+    "gettingStarted:welcome.find.p2": {
+      "en": "5257965764",
+      "auto": true
+    },
+    "gettingStarted:welcome.why.body": {
+      "en": "668462d62f",
+      "auto": true
+    },
+    "gettingStarted:welcome.arrive.title": {
+      "en": "f799dcf5c7",
+      "auto": true
+    },
+    "gettingStarted:welcome.arrive.step1": {
+      "en": "7a632e0be0",
+      "auto": true
+    },
+    "gettingStarted:welcome.arrive.step2": {
+      "en": "88f948aafe",
+      "auto": true
+    },
+    "gettingStarted:welcome.arrive.step3": {
+      "en": "695a153080",
+      "auto": true
+    },
+    "gettingStarted:welcome.arrive.step4": {
+      "en": "0494f3f4fa",
+      "auto": true
+    },
+    "gettingStarted:welcome.arrive.guide": {
+      "en": "fd5d838c5a",
+      "auto": true
+    },
+    "gettingStarted:welcome.deeper.tibetan.body": {
+      "en": "74d208d0de",
+      "auto": true
+    },
+    "gettingStarted:welcome.deeper.chinese.body": {
+      "en": "4e2cdd5f60",
+      "auto": true
+    },
+    "gettingStarted:welcome.deeper.search.body": {
+      "en": "9ab3b348d6",
+      "auto": true
+    },
+    "gettingStarted:welcome.deeper.canon.body": {
+      "en": "f3cdc011f3",
+      "auto": true
+    },
+    "gettingStarted:welcome.deeper.recent.body": {
+      "en": "9b4d9232d7",
+      "auto": true
+    },
+    "gettingStarted:welcome.about.title": {
+      "en": "ecaa257856",
+      "auto": true
+    },
+    "gettingStarted:welcome.about.intro": {
+      "en": "c737a49d2b",
+      "auto": true
+    },
+    "gettingStarted:welcome.about.buda.title": {
+      "en": "ef26845395",
+      "auto": true
+    },
+    "gettingStarted:welcome.about.buda.body": {
+      "en": "b6ece35d8c",
+      "auto": true
+    },
+    "gettingStarted:welcome.about.access.body": {
+      "en": "6527132d59",
+      "auto": true
+    },
+    "gettingStarted:welcome.about.bdrc.title": {
+      "en": "b59a47acc5",
+      "auto": true
+    },
+    "gettingStarted:welcome.about.bdrc.body": {
+      "en": "efefee567c",
+      "auto": true
+    },
+    "gettingStarted:search.title": {
+      "en": "f16b2738b5",
+      "auto": true
+    },
+    "gettingStarted:search.description": {
+      "en": "dfcf1c3b91",
+      "auto": true
+    },
+    "gettingStarted:search.standfirst": {
+      "en": "a7cb6a0004",
+      "auto": true
+    },
+    "gettingStarted:search.cta": {
+      "en": "e03e852144",
+      "auto": true
+    },
+    "gettingStarted:search.find.p1": {
+      "en": "697903ad56",
+      "auto": true
+    },
+    "gettingStarted:search.find.p2": {
+      "en": "7688681e16",
+      "auto": true
+    },
+    "gettingStarted:search.why.body": {
+      "en": "ed2d0a46b7",
+      "auto": true
+    },
+    "gettingStarted:search.arrive.step1": {
+      "en": "c035c21539",
+      "auto": true
+    },
+    "gettingStarted:search.arrive.step2": {
+      "en": "7557bdc8a3",
+      "auto": true
+    },
+    "gettingStarted:search.arrive.step3": {
+      "en": "d301acf498",
+      "auto": true
+    },
+    "gettingStarted:search.deeper.etexts.body": {
+      "en": "7e8c46129b",
+      "auto": true
+    },
+    "gettingStarted:search.deeper.people.body": {
+      "en": "6b18d1be48",
+      "auto": true
+    },
+    "gettingStarted:search.deeper.topics.body": {
+      "en": "821c0ccd6b",
+      "auto": true
+    },
+    "gettingStarted:search.guide.intro": {
+      "en": "4ec73a5a7d",
+      "auto": true
+    },
+    "gettingStarted:search.guide.common.title": {
+      "en": "9941042deb",
+      "auto": true
+    },
+    "gettingStarted:search.guide.common.body": {
+      "en": "e162afd442",
+      "auto": true
+    },
+    "gettingStarted:search.guide.filters.body": {
+      "en": "9437b40ac6",
+      "auto": true
+    },
+    "gettingStarted:search.guide.workVersion.body": {
+      "en": "c69615b94d",
+      "auto": true
+    },
+    "gettingStarted:search.guide.tips.title": {
+      "en": "05d91e9895",
+      "auto": true
+    },
+    "gettingStarted:search.guide.tips.body": {
+      "en": "fbaa6ffa5d",
+      "auto": true
+    },
+    "gettingStarted:readingResults.title": {
+      "en": "8c9e276faf",
+      "auto": true
+    },
+    "gettingStarted:readingResults.description": {
+      "en": "878066bfb1",
+      "auto": true
+    },
+    "gettingStarted:readingResults.eyebrow": {
+      "en": "f2b3a23c24",
+      "auto": true
+    },
+    "gettingStarted:readingResults.standfirst": {
+      "en": "9379a11c6b",
+      "auto": true
+    },
+    "gettingStarted:readingResults.cta": {
+      "en": "2bbed3a485",
+      "auto": true
+    },
+    "gettingStarted:readingResults.sidebar.title": {
+      "en": "80f58230cc",
+      "auto": true
+    },
+    "gettingStarted:readingResults.sidebar.intro": {
+      "en": "e86bf3f110",
+      "auto": true
+    },
+    "gettingStarted:readingResults.sidebar.item1": {
+      "en": "df52172120",
+      "auto": true
+    },
+    "gettingStarted:readingResults.sidebar.item2": {
+      "en": "9fa005181e",
+      "auto": true
+    },
+    "gettingStarted:readingResults.sidebar.item3": {
+      "en": "8f1d8dbeab",
+      "auto": true
+    },
+    "gettingStarted:readingResults.sidebar.item4": {
+      "en": "7794e71631",
+      "auto": true
+    },
+    "gettingStarted:readingResults.sidebar.item5": {
+      "en": "849850bec5",
+      "auto": true
+    },
+    "gettingStarted:readingResults.sidebar.item6": {
+      "en": "f8c8d5c9c6",
+      "auto": true
+    },
+    "gettingStarted:readingResults.sidebar.item7": {
+      "en": "355e7c5334",
+      "auto": true
+    },
+    "gettingStarted:readingResults.card.title": {
+      "en": "a522bea2bd",
+      "auto": true
+    },
+    "gettingStarted:readingResults.card.body": {
+      "en": "dd2ca9f39f",
+      "auto": true
+    },
+    "gettingStarted:readingResults.records.title": {
+      "en": "a146be0b5c",
+      "auto": true
+    },
+    "gettingStarted:readingResults.records.intro": {
+      "en": "3d365219fa",
+      "auto": true
+    },
+    "gettingStarted:readingResults.records.headPrefix": {
+      "en": "90eceb016c",
+      "auto": true
+    },
+    "gettingStarted:readingResults.records.headWhat": {
+      "en": "d1d1644de9",
+      "auto": true
+    },
+    "gettingStarted:readingResults.records.wa": {
+      "en": "ab06032820",
+      "auto": true
+    },
+    "gettingStarted:readingResults.records.mw": {
+      "en": "5bfb0d75e2",
+      "auto": true
+    },
+    "gettingStarted:readingResults.records.w": {
+      "en": "712cd9af2d",
+      "auto": true
+    },
+    "gettingStarted:readingResults.records.ie": {
+      "en": "5ff1a9c504",
+      "auto": true
+    },
+    "gettingStarted:readingResults.records.p": {
+      "en": "05e76b8f88",
+      "auto": true
+    },
+    "gettingStarted:readingResults.records.g": {
+      "en": "9300560cd9",
+      "auto": true
+    },
+    "gettingStarted:readingResults.records.t": {
+      "en": "3831cb91d6",
+      "auto": true
+    },
+    "gettingStarted:readingResults.records.pr": {
+      "en": "a1d6bbbe1c",
+      "auto": true
+    },
+    "gettingStarted:readingResults.access.title": {
+      "en": "7f2e4b5aaa",
+      "auto": true
+    },
+    "gettingStarted:readingResults.access.body": {
+      "en": "d151c149d9",
+      "auto": true
+    },
+    "gettingStarted:readingResults.layers.title": {
+      "en": "502f5ff715",
+      "auto": true
+    },
+    "gettingStarted:readingResults.layers.body": {
+      "en": "40cf45403f",
+      "auto": true
+    },
+    "gettingStarted:readingResults.guide.intro": {
+      "en": "571661759d",
+      "auto": true
+    },
+    "gettingStarted:readingResults.guide.filters.body": {
+      "en": "a27e171da4",
+      "auto": true
+    },
+    "gettingStarted:readingResults.guide.sorting.title": {
+      "en": "0bb20fe928",
+      "auto": true
+    },
+    "gettingStarted:readingResults.guide.sorting.body": {
+      "en": "21a01cb116",
+      "auto": true
+    },
+    "gettingStarted:readingResults.guide.workVersion.body": {
+      "en": "34f69bf560",
+      "auto": true
+    },
+    "gettingStarted:readingResults.guide.viewer.body": {
+      "en": "6243cca2f8",
+      "auto": true
+    },
+    "gettingStarted:readingResults.guide.access.body": {
+      "en": "3c1f9c7b53",
+      "auto": true
+    },
+    "gettingStarted:recentAcquisitions.title": {
+      "en": "31e472814c",
+      "auto": true
+    },
+    "gettingStarted:recentAcquisitions.description": {
+      "en": "2a21275ce1",
+      "auto": true
+    },
+    "gettingStarted:recentAcquisitions.standfirst": {
+      "en": "4fa3d9c99e",
+      "auto": true
+    },
+    "gettingStarted:recentAcquisitions.cta": {
+      "en": "40940631f1",
+      "auto": true
+    },
+    "gettingStarted:recentAcquisitions.find.p1": {
+      "en": "3812c45b7e",
+      "auto": true
+    },
+    "gettingStarted:recentAcquisitions.find.p2": {
+      "en": "73e2509f4c",
+      "auto": true
+    },
+    "gettingStarted:recentAcquisitions.why.body": {
+      "en": "d01956cdf3",
+      "auto": true
+    },
+    "gettingStarted:recentAcquisitions.arrive.step1": {
+      "en": "60ff86160a",
+      "auto": true
+    },
+    "gettingStarted:recentAcquisitions.arrive.step2": {
+      "en": "781763440b",
+      "auto": true
+    },
+    "gettingStarted:recentAcquisitions.arrive.step3": {
+      "en": "759879509e",
+      "auto": true
+    },
+    "gettingStarted:recentAcquisitions.deeper.collections.body": {
+      "en": "45667e54c6",
+      "auto": true
+    },
+    "gettingStarted:recentAcquisitions.deeper.pali.body": {
+      "en": "9f21ff2a15",
+      "auto": true
+    },
+    "gettingStarted:recentAcquisitions.reading.intro": {
+      "en": "85aca1960e",
+      "auto": true
+    },
+    "gettingStarted:recentAcquisitions.reading.discovery.body": {
+      "en": "737df256a1",
+      "auto": true
+    },
+    "gettingStarted:recentAcquisitions.reading.backlog.title": {
+      "en": "89bfed0409",
+      "auto": true
+    },
+    "gettingStarted:recentAcquisitions.reading.backlog.body": {
+      "en": "4dbdaad9e8",
+      "auto": true
+    },
+    "gettingStarted:recentAcquisitions.reading.programs.body": {
+      "en": "169848e39f",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.title": {
+      "en": "66861a7456",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.description": {
+      "en": "ee43cfef8b",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.standfirst": {
+      "en": "71915709b0",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.cta": {
+      "en": "78f6c84cd5",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.find.p1": {
+      "en": "ef47b552b2",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.find.p2": {
+      "en": "212cfb75ee",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.find.p3": {
+      "en": "dde69035a2",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.why.body": {
+      "en": "1f795c01df",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.arrive.step1": {
+      "en": "0160f78b76",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.arrive.step2": {
+      "en": "8cda4224b5",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.arrive.step3": {
+      "en": "0e89bd1886",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.deeper.canon.body": {
+      "en": "a2edfe975c",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.deeper.schools.body": {
+      "en": "4d9894a4a8",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.deeper.people.body": {
+      "en": "5942ab303c",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.deeper.formats.body": {
+      "en": "84c1dcbe69",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.reading.intro": {
+      "en": "3141ae605a",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.reading.medical.body": {
+      "en": "6d3d602e09",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.reading.bon.body": {
+      "en": "3159b3fe17",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.reading.women.body": {
+      "en": "638f51e442",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.reading.mongolia.title": {
+      "en": "b0cb6892f1",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.reading.mongolia.body": {
+      "en": "e1bb4af8b0",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.reading.matho.body": {
+      "en": "8d6f56a8d3",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.reading.martin.body": {
+      "en": "936d595a65",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.title": {
+      "en": "8ee3ec8bde",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.description": {
+      "en": "b9e09c9b4d",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.standfirst": {
+      "en": "a7af46045d",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.cta": {
+      "en": "c77340d923",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.find.p1": {
+      "en": "82310984eb",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.find.p2": {
+      "en": "8e4e68397a",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.why.body": {
+      "en": "52c3e9b93f",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.arrive.step1": {
+      "en": "0118b0c334",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.arrive.step2": {
+      "en": "bc216c25d4",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.arrive.step3": {
+      "en": "a3759741ec",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.deeper.collections.body": {
+      "en": "a204dd6f60",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.deeper.recent.body": {
+      "en": "5544e860f8",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.deeper.formats.body": {
+      "en": "32c94fac40",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.reading.intro": {
+      "en": "fe1c29d93f",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.reading.thailand.body": {
+      "en": "bba00f34c9",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.reading.gilt.body": {
+      "en": "380d0a9864",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.reading.cambodia.body": {
+      "en": "18300528e3",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.reading.caseStudy.title": {
+      "en": "deacd7fab6",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.reading.caseStudy.body": {
+      "en": "e196b42a78",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.reading.fpl.title": {
+      "en": "2e5fa81852",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.reading.fpl.body": {
+      "en": "10388fd1e3",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.reading.khmer.title": {
+      "en": "945c5ef569",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.reading.khmer.body": {
+      "en": "6e82fb5a17",
+      "auto": true
+    },
+    "gettingStarted:traditionSanskrit.title": {
+      "en": "da4c8d12e9",
+      "auto": true
+    },
+    "gettingStarted:traditionSanskrit.description": {
+      "en": "dd240f7ecc",
+      "auto": true
+    },
+    "gettingStarted:traditionSanskrit.standfirst": {
+      "en": "0f81b2ec1b",
+      "auto": true
+    },
+    "gettingStarted:traditionSanskrit.cta": {
+      "en": "c23827e6fc",
+      "auto": true
+    },
+    "gettingStarted:traditionSanskrit.find.p1": {
+      "en": "486382069e",
+      "auto": true
+    },
+    "gettingStarted:traditionSanskrit.find.p2": {
+      "en": "f6c91287c1",
+      "auto": true
+    },
+    "gettingStarted:traditionSanskrit.why.body": {
+      "en": "3b0b607bad",
+      "auto": true
+    },
+    "gettingStarted:traditionSanskrit.arrive.step1": {
+      "en": "bd38f1072c",
+      "auto": true
+    },
+    "gettingStarted:traditionSanskrit.arrive.step2": {
+      "en": "2c3bf978dd",
+      "auto": true
+    },
+    "gettingStarted:traditionSanskrit.arrive.step3": {
+      "en": "ceef03e3be",
+      "auto": true
+    },
+    "gettingStarted:traditionSanskrit.deeper.tibetan.body": {
+      "en": "c2ba5e6182",
+      "auto": true
+    },
+    "gettingStarted:traditionSanskrit.deeper.canon.body": {
+      "en": "d8e3a27bcc",
+      "auto": true
+    },
+    "gettingStarted:traditionSanskrit.deeper.search.body": {
+      "en": "7045c0f179",
+      "auto": true
+    },
+    "gettingStarted:traditionSanskrit.reading.intro": {
+      "en": "e6edbcd12f",
+      "auto": true
+    },
+    "gettingStarted:traditionSanskrit.reading.nepal.title": {
+      "en": "54ff53d902",
+      "auto": true
+    },
+    "gettingStarted:traditionSanskrit.reading.nepal.body": {
+      "en": "566f3ee288",
+      "auto": true
+    },
+    "gettingStarted:traditionSanskrit.reading.dispatch.title": {
+      "en": "aa03694ad8",
+      "auto": true
+    },
+    "gettingStarted:traditionSanskrit.reading.dispatch.body": {
+      "en": "09c9837a5c",
+      "auto": true
+    },
+    "gettingStarted:traditionSanskrit.reading.matho.body": {
+      "en": "fbd17d4e8f",
+      "auto": true
+    },
+    "gettingStarted:traditionChinese.title": {
+      "en": "f142067245",
+      "auto": true
+    },
+    "gettingStarted:traditionChinese.description": {
+      "en": "c696e2fd68",
+      "auto": true
+    },
+    "gettingStarted:traditionChinese.standfirst": {
+      "en": "00905cd979",
+      "auto": true
+    },
+    "gettingStarted:traditionChinese.cta": {
+      "en": "edbae1aa31",
+      "auto": true
+    },
+    "gettingStarted:traditionChinese.find.p1": {
+      "en": "837d9529cb",
+      "auto": true
+    },
+    "gettingStarted:traditionChinese.find.p2": {
+      "en": "059ef9916a",
+      "auto": true
+    },
+    "gettingStarted:traditionChinese.why.body": {
+      "en": "30ab00400a",
+      "auto": true
+    },
+    "gettingStarted:traditionChinese.arrive.step1": {
+      "en": "97b22eba36",
+      "auto": true
+    },
+    "gettingStarted:traditionChinese.arrive.step2": {
+      "en": "33d7cdc1b3",
+      "auto": true
+    },
+    "gettingStarted:traditionChinese.arrive.step3": {
+      "en": "a4aa9deaa9",
+      "auto": true
+    },
+    "gettingStarted:traditionChinese.deeper.canon.body": {
+      "en": "2f4957122d",
+      "auto": true
+    },
+    "gettingStarted:traditionChinese.deeper.search.body": {
+      "en": "424e966b62",
+      "auto": true
+    },
+    "gettingStarted:traditionChinese.reading.intro": {
+      "en": "a9bfa1b616",
+      "auto": true
+    },
+    "gettingStarted:traditionChinese.reading.china.title": {
+      "en": "86399acdd1",
+      "auto": true
+    },
+    "gettingStarted:traditionChinese.reading.china.body": {
+      "en": "82da6433b8",
+      "auto": true
+    },
+    "gettingStarted:traditionChinese.reading.programs.body": {
+      "en": "dde01da9d6",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.title": {
+      "en": "7d39becbd7",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.description": {
+      "en": "e9e8e7e694",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.standfirst": {
+      "en": "11c8aa2d12",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.ctaKangyur": {
+      "en": "5180bff831",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.ctaTengyur": {
+      "en": "1393f9199b",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.find.p1": {
+      "en": "7e15e8bae3",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.find.p2": {
+      "en": "0d7aca4844",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.why.body": {
+      "en": "b020643757",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.arrive.step1": {
+      "en": "5111e2be20",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.arrive.step2": {
+      "en": "ac33767f0d",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.arrive.step3": {
+      "en": "97ebc7895b",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.deeper.derge.title": {
+      "en": "0ad02ea91f",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.deeper.derge.body": {
+      "en": "66e2dc7e07",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.deeper.schools.body": {
+      "en": "27dd71d6a4",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.deeper.formats.body": {
+      "en": "289b03ad4c",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.reading.intro": {
+      "en": "8063b27b28",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.reading.ragya.title": {
+      "en": "71f97619dd",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.reading.ragya.body": {
+      "en": "e4fab6fad0",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.reading.woodblock.body": {
+      "en": "13505af9d8",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.reading.rockhill.title": {
+      "en": "bd6b5f3111",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.reading.rockhill.body": {
+      "en": "2cdce62666",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.reading.ablaikit.title": {
+      "en": "eab9db2a04",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.reading.ablaikit.body": {
+      "en": "6b616bb643",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.reading.vienna.title": {
+      "en": "58091c6dd1",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.reading.vienna.body": {
+      "en": "69bfc5f038",
+      "auto": true
+    },
+    "gettingStarted:schools.title": {
+      "en": "2152090b06",
+      "auto": true
+    },
+    "gettingStarted:schools.description": {
+      "en": "4798baa022",
+      "auto": true
+    },
+    "gettingStarted:schools.standfirst": {
+      "en": "652eb8a08d",
+      "auto": true
+    },
+    "gettingStarted:schools.selected.title": {
+      "en": "a4e08d0605",
+      "auto": true
+    },
+    "gettingStarted:schools.selected.body": {
+      "en": "21b2d70d81",
+      "auto": true
+    },
+    "gettingStarted:schools.arriveSelected.title": {
+      "en": "9879eba3a9",
+      "auto": true
+    },
+    "gettingStarted:schools.arriveSelected.step1": {
+      "en": "9826b79c30",
+      "auto": true
+    },
+    "gettingStarted:schools.arriveSelected.step2": {
+      "en": "139193aee2",
+      "auto": true
+    },
+    "gettingStarted:schools.arriveSelected.step3": {
+      "en": "4e818f7353",
+      "auto": true
+    },
+    "gettingStarted:schools.choose.title": {
+      "en": "5ba202f3cd",
+      "auto": true
+    },
+    "gettingStarted:schools.choose.intro": {
+      "en": "9f9d315b3d",
+      "auto": true
+    },
+    "gettingStarted:schools.choose.bon.title": {
+      "en": "b609fa1cf2",
+      "auto": true
+    },
+    "gettingStarted:schools.choose.bon.body": {
+      "en": "fafbd9fcd3",
+      "auto": true
+    },
+    "gettingStarted:schools.choose.nyingma.body": {
+      "en": "7e723212a4",
+      "auto": true
+    },
+    "gettingStarted:schools.choose.geluk.body": {
+      "en": "881d7bbe5a",
+      "auto": true
+    },
+    "gettingStarted:schools.choose.kagyu.body": {
+      "en": "3978efd245",
+      "auto": true
+    },
+    "gettingStarted:schools.choose.sakya.body": {
+      "en": "fb9c60314b",
+      "auto": true
+    },
+    "gettingStarted:schools.choose.jonang.body": {
+      "en": "a96cefff77",
+      "auto": true
+    },
+    "gettingStarted:schools.choose.rime.title": {
+      "en": "09fa581236",
+      "auto": true
+    },
+    "gettingStarted:schools.choose.rime.body": {
+      "en": "514fe6eb75",
+      "auto": true
+    },
+    "gettingStarted:schools.choose.kadam.body": {
+      "en": "f5cf25bef0",
+      "auto": true
+    },
+    "gettingStarted:schools.choose.shije.body": {
+      "en": "fc527fc00f",
+      "auto": true
+    },
+    "gettingStarted:schools.choose.poetry.body": {
+      "en": "4899e5aa8c",
+      "auto": true
+    },
+    "gettingStarted:schools.choose.history.body": {
+      "en": "0be1f4f376",
+      "auto": true
+    },
+    "gettingStarted:schools.choose.karchak.body": {
+      "en": "789f24d565",
+      "auto": true
+    },
+    "gettingStarted:schools.arrive.step1": {
+      "en": "b265f3d335",
+      "auto": true
+    },
+    "gettingStarted:schools.arrive.step2": {
+      "en": "0104d3649c",
+      "auto": true
+    },
+    "gettingStarted:schools.arrive.step3": {
+      "en": "41e824096c",
+      "auto": true
+    },
+    "gettingStarted:schools.deeper.canon.body": {
+      "en": "6183be3602",
+      "auto": true
+    },
+    "gettingStarted:schools.deeper.people.body": {
+      "en": "916e321eec",
+      "auto": true
+    },
+    "gettingStarted:schools.reading.intro": {
+      "en": "973a7dcc35",
+      "auto": true
+    },
+    "gettingStarted:schools.reading.nyingma.title": {
+      "en": "bb1ae501e9",
+      "auto": true
+    },
+    "gettingStarted:schools.reading.nyingma.body": {
+      "en": "4cf30ad56a",
+      "auto": true
+    },
+    "gettingStarted:schools.reading.kama.title": {
+      "en": "70a0b47048",
+      "auto": true
+    },
+    "gettingStarted:schools.reading.kama.body": {
+      "en": "3f309380ea",
+      "auto": true
+    },
+    "gettingStarted:schools.reading.kagyu.title": {
+      "en": "48b088b2ea",
+      "auto": true
+    },
+    "gettingStarted:schools.reading.kagyu.body": {
+      "en": "e25f307b31",
+      "auto": true
+    },
+    "gettingStarted:schools.reading.karmaPakshi.title": {
+      "en": "2cd9baddb7",
+      "auto": true
+    },
+    "gettingStarted:schools.reading.karmaPakshi.body": {
+      "en": "9d94f436bc",
+      "auto": true
+    },
+    "gettingStarted:schools.reading.bon.body": {
+      "en": "c6cff4745c",
+      "auto": true
+    },
+    "gettingStarted:schools.reading.tulku.body": {
+      "en": "6169a10bdc",
+      "auto": true
+    },
+    "gettingStarted:collections.title": {
+      "en": "4bbb632f02",
+      "auto": true
+    },
+    "gettingStarted:collections.description": {
+      "en": "f95e807dc6",
+      "auto": true
+    },
+    "gettingStarted:collections.standfirst": {
+      "en": "90c5259158",
+      "auto": true
+    },
+    "gettingStarted:collections.cta": {
+      "en": "14bb821503",
+      "auto": true
+    },
+    "gettingStarted:collections.find.p1": {
+      "en": "2a483c2029",
+      "auto": true
+    },
+    "gettingStarted:collections.find.p2": {
+      "en": "72a3f97c82",
+      "auto": true
+    },
+    "gettingStarted:collections.why.body": {
+      "en": "c1cc604b7c",
+      "auto": true
+    },
+    "gettingStarted:collections.arrive.step1": {
+      "en": "b363559bf8",
+      "auto": true
+    },
+    "gettingStarted:collections.arrive.step2": {
+      "en": "7ff19f7285",
+      "auto": true
+    },
+    "gettingStarted:collections.arrive.step3": {
+      "en": "25ea3eb79b",
+      "auto": true
+    },
+    "gettingStarted:collections.deeper.pl480.body": {
+      "en": "5380b560ea",
+      "auto": true
+    },
+    "gettingStarted:collections.deeper.recent.body": {
+      "en": "a28ac3ba6a",
+      "auto": true
+    },
+    "gettingStarted:collections.deeper.places.body": {
+      "en": "e50214061f",
+      "auto": true
+    },
+    "gettingStarted:collections.reading.intro": {
+      "en": "5e24ef0e56",
+      "auto": true
+    },
+    "gettingStarted:collections.reading.dharmaJewels.title": {
+      "en": "0f5b4296ad",
+      "auto": true
+    },
+    "gettingStarted:collections.reading.dharmaJewels.body": {
+      "en": "48c42fea6f",
+      "auto": true
+    },
+    "gettingStarted:collections.reading.india.title": {
+      "en": "35a6e4c6db",
+      "auto": true
+    },
+    "gettingStarted:collections.reading.india.body": {
+      "en": "a5c4fea534",
+      "auto": true
+    },
+    "gettingStarted:collections.reading.mongolia.title": {
+      "en": "5f80278f71",
+      "auto": true
+    },
+    "gettingStarted:collections.reading.mongolia.body": {
+      "en": "26e75d340b",
+      "auto": true
+    },
+    "gettingStarted:collections.reading.thailand.body": {
+      "en": "9257d2ca85",
+      "auto": true
+    },
+    "gettingStarted:collections.reading.discovery.body": {
+      "en": "09acf1a31d",
+      "auto": true
+    },
+    "gettingStarted:collections.reading.programs.body": {
+      "en": "408b63b121",
+      "auto": true
+    },
+    "gettingStarted:pl480.title": {
+      "en": "4bda3417db",
+      "auto": true
+    },
+    "gettingStarted:pl480.description": {
+      "en": "34c23ef9d5",
+      "auto": true
+    },
+    "gettingStarted:pl480.standfirst": {
+      "en": "380200b3b1",
+      "auto": true
+    },
+    "gettingStarted:pl480.cta": {
+      "en": "9a7c4b0c7c",
+      "auto": true
+    },
+    "gettingStarted:pl480.find.p1": {
+      "en": "57bf15eecd",
+      "auto": true
+    },
+    "gettingStarted:pl480.find.p2": {
+      "en": "02ddcb94ee",
+      "auto": true
+    },
+    "gettingStarted:pl480.find.p3": {
+      "en": "01efc6e328",
+      "auto": true
+    },
+    "gettingStarted:pl480.find.p4": {
+      "en": "5e9518859f",
+      "auto": true
+    },
+    "gettingStarted:pl480.why.body": {
+      "en": "0d80919a5b",
+      "auto": true
+    },
+    "gettingStarted:pl480.arrive.step1": {
+      "en": "52062f8738",
+      "auto": true
+    },
+    "gettingStarted:pl480.arrive.step2": {
+      "en": "040fbc391f",
+      "auto": true
+    },
+    "gettingStarted:pl480.arrive.step3": {
+      "en": "a6ce516a17",
+      "auto": true
+    },
+    "gettingStarted:pl480.deeper.trust.title": {
+      "en": "a6e4ab6be4",
+      "auto": true
+    },
+    "gettingStarted:pl480.deeper.trust.body": {
+      "en": "67da760e46",
+      "auto": true
+    },
+    "gettingStarted:pl480.deeper.collections.title": {
+      "en": "8bde9cd47b",
+      "auto": true
+    },
+    "gettingStarted:pl480.deeper.collections.body": {
+      "en": "37cd6a04dd",
+      "auto": true
+    },
+    "gettingStarted:pl480.deeper.tibetan.body": {
+      "en": "29bb6d9b9e",
+      "auto": true
+    },
+    "gettingStarted:pl480.gene.title": {
+      "en": "d4a06d3f5f",
+      "auto": true
+    },
+    "gettingStarted:pl480.gene.intro": {
+      "en": "1267b6e2e4",
+      "auto": true
+    },
+    "gettingStarted:pl480.gene.smith.title": {
+      "en": "8d90559cca",
+      "auto": true
+    },
+    "gettingStarted:pl480.gene.smith.body": {
+      "en": "e825759a7f",
+      "auto": true
+    },
+    "gettingStarted:pl480.gene.remembering.title": {
+      "en": "c6def1fa64",
+      "auto": true
+    },
+    "gettingStarted:pl480.gene.remembering.body": {
+      "en": "4fc51b604d",
+      "auto": true
+    },
+    "gettingStarted:pl480.gene.deshung.title": {
+      "en": "7c37990d28",
+      "auto": true
+    },
+    "gettingStarted:pl480.gene.deshung.body": {
+      "en": "0c68e8146d",
+      "auto": true
+    },
+    "gettingStarted:pl480.gene.lotus.title": {
+      "en": "9bce8cb84f",
+      "auto": true
+    },
+    "gettingStarted:pl480.gene.lotus.body": {
+      "en": "76d9fa5aa3",
+      "auto": true
+    },
+    "gettingStarted:pl480.gene.personal.title": {
+      "en": "29dace9681",
+      "auto": true
+    },
+    "gettingStarted:pl480.gene.personal.body": {
+      "en": "ce8855459e",
+      "auto": true
+    },
+    "gettingStarted:pl480.gene.access.body": {
+      "en": "bb8de43bf3",
+      "auto": true
+    },
+    "gettingStarted:people.title": {
+      "en": "b37554f695",
+      "auto": true
+    },
+    "gettingStarted:people.description": {
+      "en": "a16610ac5c",
+      "auto": true
+    },
+    "gettingStarted:people.standfirst": {
+      "en": "7b49d62110",
+      "auto": true
+    },
+    "gettingStarted:people.cta": {
+      "en": "c265687925",
+      "auto": true
+    },
+    "gettingStarted:people.find.p1": {
+      "en": "7099048182",
+      "auto": true
+    },
+    "gettingStarted:people.find.p2": {
+      "en": "4324e42780",
+      "auto": true
+    },
+    "gettingStarted:people.why.body": {
+      "en": "577b6b54ae",
+      "auto": true
+    },
+    "gettingStarted:people.arrive.step1": {
+      "en": "15716a118e",
+      "auto": true
+    },
+    "gettingStarted:people.arrive.step2": {
+      "en": "b726c31d6c",
+      "auto": true
+    },
+    "gettingStarted:people.arrive.step3": {
+      "en": "8e0330fee8",
+      "auto": true
+    },
+    "gettingStarted:people.deeper.tsongkhapa.title": {
+      "en": "0b537915c0",
+      "auto": true
+    },
+    "gettingStarted:people.deeper.tsongkhapa.body": {
+      "en": "9a1ad592fc",
+      "auto": true
+    },
+    "gettingStarted:people.deeper.schools.title": {
+      "en": "c810436c90",
+      "auto": true
+    },
+    "gettingStarted:people.deeper.schools.body": {
+      "en": "74bed35761",
+      "auto": true
+    },
+    "gettingStarted:people.deeper.search.body": {
+      "en": "65b965468b",
+      "auto": true
+    },
+    "gettingStarted:people.reading.intro": {
+      "en": "24573dfd97",
+      "auto": true
+    },
+    "gettingStarted:people.reading.lotsawa.title": {
+      "en": "1d4cb1e9d9",
+      "auto": true
+    },
+    "gettingStarted:people.reading.lotsawa.body": {
+      "en": "c88b89d1ef",
+      "auto": true
+    },
+    "gettingStarted:people.reading.authors.title": {
+      "en": "d70c578775",
+      "auto": true
+    },
+    "gettingStarted:people.reading.authors.body": {
+      "en": "c77605f67a",
+      "auto": true
+    },
+    "gettingStarted:people.reading.tulku.body": {
+      "en": "38bb1e184c",
+      "auto": true
+    },
+    "gettingStarted:people.reading.women.title": {
+      "en": "1b935ed3a8",
+      "auto": true
+    },
+    "gettingStarted:people.reading.women.body": {
+      "en": "98ad8318a5",
+      "auto": true
+    },
+    "gettingStarted:people.reading.bodKhepa.title": {
+      "en": "70ffa60062",
+      "auto": true
+    },
+    "gettingStarted:people.reading.bodKhepa.body": {
+      "en": "c4731f304c",
+      "auto": true
+    },
+    "gettingStarted:places.title": {
+      "en": "0cd3597453",
+      "auto": true
+    },
+    "gettingStarted:places.description": {
+      "en": "816cf6561a",
+      "auto": true
+    },
+    "gettingStarted:places.standfirst": {
+      "en": "a469cf054f",
+      "auto": true
+    },
+    "gettingStarted:places.cta": {
+      "en": "d70e985282",
+      "auto": true
+    },
+    "gettingStarted:places.find.p1": {
+      "en": "1f0575e42f",
+      "auto": true
+    },
+    "gettingStarted:places.find.p2": {
+      "en": "d6b0f0ec5b",
+      "auto": true
+    },
+    "gettingStarted:places.why.body": {
+      "en": "08967200e6",
+      "auto": true
+    },
+    "gettingStarted:places.arrive.step1": {
+      "en": "b8cfc17895",
+      "auto": true
+    },
+    "gettingStarted:places.arrive.step2": {
+      "en": "c259050eca",
+      "auto": true
+    },
+    "gettingStarted:places.arrive.step3": {
+      "en": "07f9ee6e25",
+      "auto": true
+    },
+    "gettingStarted:places.deeper.formats.body": {
+      "en": "a45fa89318",
+      "auto": true
+    },
+    "gettingStarted:places.deeper.collections.body": {
+      "en": "9235f5fce8",
+      "auto": true
+    },
+    "gettingStarted:places.deeper.people.body": {
+      "en": "1e192b061a",
+      "auto": true
+    },
+    "gettingStarted:places.reading.intro": {
+      "en": "1ac6ca677a",
+      "auto": true
+    },
+    "gettingStarted:places.reading.inner.title": {
+      "en": "23a025923e",
+      "auto": true
+    },
+    "gettingStarted:places.reading.inner.body": {
+      "en": "3fdd3d2bd6",
+      "auto": true
+    },
+    "gettingStarted:places.reading.derge.body": {
+      "en": "84acfa6a1e",
+      "auto": true
+    },
+    "gettingStarted:places.reading.lamyig.body": {
+      "en": "e2ba82fc5c",
+      "auto": true
+    },
+    "gettingStarted:places.reading.cambodia.body": {
+      "en": "9eb4b08031",
+      "auto": true
+    },
+    "gettingStarted:topics.title": {
+      "en": "07e4f9c278",
+      "auto": true
+    },
+    "gettingStarted:topics.description": {
+      "en": "4a679b38fa",
+      "auto": true
+    },
+    "gettingStarted:topics.standfirst": {
+      "en": "2935433fda",
+      "auto": true
+    },
+    "gettingStarted:topics.cta": {
+      "en": "773abd9cbd",
+      "auto": true
+    },
+    "gettingStarted:topics.find.p1": {
+      "en": "bffd9a2b7c",
+      "auto": true
+    },
+    "gettingStarted:topics.find.p2": {
+      "en": "7f7625fcb0",
+      "auto": true
+    },
+    "gettingStarted:topics.why.body": {
+      "en": "23f5d57d1e",
+      "auto": true
+    },
+    "gettingStarted:topics.arrive.step1": {
+      "en": "8f00f9206b",
+      "auto": true
+    },
+    "gettingStarted:topics.arrive.step2": {
+      "en": "14f61b0ff2",
+      "auto": true
+    },
+    "gettingStarted:topics.arrive.step3": {
+      "en": "df2602f703",
+      "auto": true
+    },
+    "gettingStarted:topics.deeper.search.body": {
+      "en": "d15936c390",
+      "auto": true
+    },
+    "gettingStarted:topics.deeper.schools.body": {
+      "en": "6003a532c8",
+      "auto": true
+    },
+    "gettingStarted:topics.further.intro": {
+      "en": "850a1283a7",
+      "auto": true
+    },
+    "gettingStarted:topics.further.medical.body": {
+      "en": "c93c1f8578",
+      "auto": true
+    },
+    "gettingStarted:topics.further.lamyig.body": {
+      "en": "da9c17268f",
+      "auto": true
+    },
+    "gettingStarted:topics.further.histories.body": {
+      "en": "cb231f53f2",
+      "auto": true
+    },
+    "gettingStarted:topics.further.women.body": {
+      "en": "b61d6a6bab",
+      "auto": true
+    },
+    "gettingStarted:topics.further.poetry.title": {
+      "en": "ac1417cddd",
+      "auto": true
+    },
+    "gettingStarted:topics.further.poetry.body": {
+      "en": "b45fc5edfb",
+      "auto": true
+    },
+    "gettingStarted:formats.title": {
+      "en": "3d45ff75f3",
+      "auto": true
+    },
+    "gettingStarted:formats.description": {
+      "en": "a94110ac75",
+      "auto": true
+    },
+    "gettingStarted:formats.standfirst": {
+      "en": "eaba9d4d24",
+      "auto": true
+    },
+    "gettingStarted:formats.cta": {
+      "en": "866290b301",
+      "auto": true
+    },
+    "gettingStarted:formats.find.p1": {
+      "en": "f7ae8e479e",
+      "auto": true
+    },
+    "gettingStarted:formats.find.manuscripts.title": {
+      "en": "975ac656c6",
+      "auto": true
+    },
+    "gettingStarted:formats.find.manuscripts.body": {
+      "en": "516f3796c7",
+      "auto": true
+    },
+    "gettingStarted:formats.find.manuscripts.cta": {
+      "en": "cc5ae7e025",
+      "auto": true
+    },
+    "gettingStarted:formats.find.woodblock.title": {
+      "en": "c7399b1376",
+      "auto": true
+    },
+    "gettingStarted:formats.find.woodblock.body": {
+      "en": "a319b0ef9e",
+      "auto": true
+    },
+    "gettingStarted:formats.find.woodblock.cta": {
+      "en": "81c4725f02",
+      "auto": true
+    },
+    "gettingStarted:formats.find.modern.title": {
+      "en": "0576f09d2f",
+      "auto": true
+    },
+    "gettingStarted:formats.find.modern.body": {
+      "en": "b6324d4d4d",
+      "auto": true
+    },
+    "gettingStarted:formats.find.modern.cta": {
+      "en": "2078e026fe",
+      "auto": true
+    },
+    "gettingStarted:formats.why.body": {
+      "en": "bc72d73012",
+      "auto": true
+    },
+    "gettingStarted:formats.arrive.step1": {
+      "en": "bbc9b13c10",
+      "auto": true
+    },
+    "gettingStarted:formats.arrive.step2": {
+      "en": "c885cf7dbb",
+      "auto": true
+    },
+    "gettingStarted:formats.arrive.step3": {
+      "en": "7b91063ce1",
+      "auto": true
+    },
+    "gettingStarted:formats.deeper.places.body": {
+      "en": "4152d88707",
+      "auto": true
+    },
+    "gettingStarted:formats.deeper.canon.body": {
+      "en": "250285da2c",
+      "auto": true
+    },
+    "gettingStarted:formats.deeper.pl480.body": {
+      "en": "0177c238c2",
+      "auto": true
+    },
+    "gettingStarted:formats.further.intro": {
+      "en": "1b576707f4",
+      "auto": true
+    },
+    "gettingStarted:formats.further.gilt.body": {
+      "en": "ab1289c7cc",
+      "auto": true
+    },
+    "gettingStarted:formats.further.woodblock.body": {
+      "en": "236ee6868f",
+      "auto": true
+    },
+    "gettingStarted:formats.further.derge.body": {
+      "en": "c947a6da0b",
+      "auto": true
+    },
+    "gettingStarted:formats.further.matho.body": {
+      "en": "9382a69a4f",
+      "auto": true
+    },
+    "gettingStarted:formats.further.typewriter.title": {
+      "en": "b63eadd27a",
+      "auto": true
+    },
+    "gettingStarted:formats.further.typewriter.body": {
+      "en": "901d3f47ee",
+      "auto": true
+    },
+    "gettingStarted:etexts.title": {
+      "en": "d6975ab32e",
+      "auto": true
+    },
+    "gettingStarted:etexts.description": {
+      "en": "86b93fd394",
+      "auto": true
+    },
+    "gettingStarted:etexts.standfirst": {
+      "en": "fcaed8368d",
+      "auto": true
+    },
+    "gettingStarted:etexts.cta": {
+      "en": "e15684595d",
+      "auto": true
+    },
+    "gettingStarted:etexts.find.p1": {
+      "en": "1e283c6147",
+      "auto": true
+    },
+    "gettingStarted:etexts.find.p2": {
+      "en": "ec64ebfd78",
+      "auto": true
+    },
+    "gettingStarted:etexts.find.p3": {
+      "en": "aa64f256e5",
+      "auto": true
+    },
+    "gettingStarted:etexts.why.body": {
+      "en": "440bf0af40",
+      "auto": true
+    },
+    "gettingStarted:etexts.arrive.step1": {
+      "en": "ac4888d907",
+      "auto": true
+    },
+    "gettingStarted:etexts.arrive.step2": {
+      "en": "e4e445b911",
+      "auto": true
+    },
+    "gettingStarted:etexts.arrive.step3": {
+      "en": "b1d6a85b43",
+      "auto": true
+    },
+    "gettingStarted:etexts.deeper.search.body": {
+      "en": "402be783cb",
+      "auto": true
+    },
+    "gettingStarted:etexts.deeper.viewer.body": {
+      "en": "1063bae61c",
+      "auto": true
+    },
+    "gettingStarted:etexts.further.intro": {
+      "en": "5e3d7c6909",
+      "auto": true
+    },
+    "gettingStarted:etexts.further.ocr.title": {
+      "en": "b8f2fbae2b",
+      "auto": true
+    },
+    "gettingStarted:etexts.further.ocr.body": {
+      "en": "6a5a7146ba",
+      "auto": true
+    },
+    "gettingStarted:etexts.further.app.title": {
+      "en": "5400a924b6",
+      "auto": true
+    },
+    "gettingStarted:etexts.further.app.body": {
+      "en": "5dafb0be93",
+      "auto": true
+    },
+    "gettingStarted:etexts.further.ai.title": {
+      "en": "f1ba7f3bcc",
+      "auto": true
+    },
+    "gettingStarted:etexts.further.ai.body": {
+      "en": "f6da342f97",
+      "auto": true
+    },
+    "exhibition:common.documentTitle": {
+      "en": "bf0639f4fc",
+      "auto": true
+    },
+    "exhibition:common.image": {
+      "en": "a112e28870",
+      "auto": true
+    },
+    "exhibition:common.allImages": {
+      "en": "e43d9a848c",
+      "auto": true
+    },
+    "exhibition:common.next": {
+      "en": "edde0c3c9c",
+      "auto": true
+    },
+    "exhibition:common.previous": {
+      "en": "6e0acd0f3b",
+      "auto": true
+    },
+    "exhibition:common.chapter3": {
+      "en": "0880014314",
+      "auto": true
+    },
+    "exhibition:common.chapter4": {
+      "en": "6deec8afaa",
+      "auto": true
+    },
+    "exhibition:common.enterChapter3": {
+      "en": "7bcc3afe1c",
+      "auto": true
+    },
+    "exhibition:common.enterChapter4": {
+      "en": "6985c66701",
+      "auto": true
+    },
+    "exhibition:common.photo2017": {
+      "en": "ef6431424e",
+      "auto": true
+    },
+    "exhibition:common.photo2018": {
+      "en": "0bc5d571ea",
+      "auto": true
+    },
+    "exhibition:common.teamAlt": {
+      "en": "b6e572f0b9",
+      "auto": true
+    },
+    "exhibition:common.scanningStationAlt": {
+      "en": "302d02f3a3",
+      "auto": true
+    },
+    "exhibition:entry.hero.alt": {
+      "en": "602a53acab",
+      "auto": true
+    },
+    "exhibition:entry.hero.kicker": {
+      "en": "ccd67a190f",
+      "auto": true
+    },
+    "exhibition:entry.hero.standfirst": {
+      "en": "d86f9a3e98",
+      "auto": true
+    },
+    "exhibition:entry.facts.online.value": {
+      "en": "6863ded0ff",
+      "auto": true
+    },
+    "exhibition:entry.facts.online.label": {
+      "en": "49bb85a03e",
+      "auto": true
+    },
+    "exhibition:entry.facts.library.value": {
+      "en": "5143e3a5c8",
+      "auto": true
+    },
+    "exhibition:entry.facts.library.label": {
+      "en": "23947a5a9c",
+      "auto": true
+    },
+    "exhibition:entry.facts.period.value": {
+      "en": "50c227f357",
+      "auto": true
+    },
+    "exhibition:entry.facts.period.label": {
+      "en": "0901a9b733",
+      "auto": true
+    },
+    "exhibition:entry.facts.held.value": {
+      "en": "c3af403256",
+      "auto": true
+    },
+    "exhibition:entry.facts.held.label": {
+      "en": "6a494b98cd",
+      "auto": true
+    },
+    "exhibition:entry.sequence.img1.alt": {
+      "en": "e2cc14e0ee",
+      "auto": true
+    },
+    "exhibition:entry.sequence.img1.caption": {
+      "en": "7d2aa3d8d6",
+      "auto": true
+    },
+    "exhibition:entry.sequence.img2.alt": {
+      "en": "1c34bbcb52",
+      "auto": true
+    },
+    "exhibition:entry.sequence.img2.caption": {
+      "en": "11da38bd0b",
+      "auto": true
+    },
+    "exhibition:entry.sequence.img3.alt": {
+      "en": "1cc0d86e4e",
+      "auto": true
+    },
+    "exhibition:entry.sequence.img3.caption": {
+      "en": "9fd72b1826",
+      "auto": true
+    },
+    "exhibition:entry.sequence.img4.alt": {
+      "en": "685a5efc66",
+      "auto": true
+    },
+    "exhibition:entry.sequence.img4.caption": {
+      "en": "fcc9ca6af6",
+      "auto": true
+    },
+    "exhibition:entry.note.eyebrow": {
+      "en": "cc3af43d9f",
+      "auto": true
+    },
+    "exhibition:entry.note.lede": {
+      "en": "a6a0e1c27a",
+      "auto": true
+    },
+    "exhibition:entry.note.p1": {
+      "en": "8f42d90a0a",
+      "auto": true
+    },
+    "exhibition:entry.note.p2": {
+      "en": "4abf1e8861",
+      "auto": true
+    },
+    "exhibition:entry.note.p3": {
+      "en": "7389adee38",
+      "auto": true
+    },
+    "exhibition:entry.note.p4": {
+      "en": "fca05f5c29",
+      "auto": true
+    },
+    "exhibition:entry.credits.collection.label": {
+      "en": "30c54a96f8",
+      "auto": true
+    },
+    "exhibition:entry.credits.collection.value": {
+      "en": "2603132e7b",
+      "auto": true
+    },
+    "exhibition:entry.credits.digitization.label": {
+      "en": "a462320120",
+      "auto": true
+    },
+    "exhibition:entry.credits.digitization.value": {
+      "en": "339289e432",
+      "auto": true
+    },
+    "exhibition:entry.credits.funding.label": {
+      "en": "6ff171c667",
+      "auto": true
+    },
+    "exhibition:entry.credits.funding.value": {
+      "en": "b7bc8dfb56",
+      "auto": true
+    },
+    "exhibition:entry.credits.objects.label": {
+      "en": "c7488c7d9e",
+      "auto": true
+    },
+    "exhibition:entry.credits.objects.value": {
+      "en": "6359bb4867",
+      "auto": true
+    },
+    "exhibition:entry.credits.footnote": {
+      "en": "7aded753e8",
+      "auto": true
+    },
+    "exhibition:entry.chapters.making.title": {
+      "en": "3ff187e441",
+      "auto": true
+    },
+    "exhibition:entry.chapters.making.blurb": {
+      "en": "76d23c6e8a",
+      "auto": true
+    },
+    "exhibition:entry.chapters.plates.title": {
+      "en": "41dd1acb5f",
+      "auto": true
+    },
+    "exhibition:entry.chapters.plates.blurb": {
+      "en": "fd8b8640a7",
+      "auto": true
+    },
+    "exhibition:entry.chapters.pali.title": {
+      "en": "a452059e3a",
+      "auto": true
+    },
+    "exhibition:entry.chapters.pali.blurb": {
+      "en": "397a2e64fa",
+      "auto": true
+    },
+    "exhibition:entry.chapters.skilling.title": {
+      "en": "b2be77c8d4",
+      "auto": true
+    },
+    "exhibition:entry.chapters.skilling.blurb": {
+      "en": "d08ec9a2c3",
+      "auto": true
+    },
+    "exhibition:entry.making.eyebrow": {
+      "en": "6aa70dea7c",
+      "auto": true
+    },
+    "exhibition:entry.making.title": {
+      "en": "3ff187e441",
+      "auto": true
+    },
+    "exhibition:entry.making.p1": {
+      "en": "9a8cecd80d",
+      "auto": true
+    },
+    "exhibition:entry.making.p2": {
+      "en": "98bc2ad0b2",
+      "auto": true
+    },
+    "exhibition:entry.making.materials.gilded": {
+      "en": "260f964d10",
+      "auto": true
+    },
+    "exhibition:entry.making.materials.redLacquer": {
+      "en": "e5ccbf5348",
+      "auto": true
+    },
+    "exhibition:entry.making.materials.vermilion": {
+      "en": "62a6959d44",
+      "auto": true
+    },
+    "exhibition:entry.making.materials.teak": {
+      "en": "d0f72aea87",
+      "auto": true
+    },
+    "exhibition:entry.making.materials.printedCotton": {
+      "en": "84b95b207e",
+      "auto": true
+    },
+    "exhibition:entry.making.materials.cottonRibbon": {
+      "en": "3fbe366a4b",
+      "auto": true
+    },
+    "exhibition:entry.making.materials.silkRibbon": {
+      "en": "4efc1769aa",
+      "auto": true
+    },
+    "exhibition:entry.making.materials.thayo": {
+      "en": "c00b811615",
+      "auto": true
+    },
+    "exhibition:entry.making.figure.alt": {
+      "en": "6511f1e3e0",
+      "auto": true
+    },
+    "exhibition:entry.making.figure.caption": {
+      "en": "99148055d8",
+      "auto": true
+    },
+    "exhibition:entry.quote.text": {
+      "en": "4e76df5cbe",
+      "auto": true
+    },
+    "exhibition:entry.quote.source": {
+      "en": "8892d3f091",
+      "auto": true
+    },
+    "exhibition:entry.closer.eyebrow": {
+      "en": "aa5e2252ea",
+      "auto": true
+    },
+    "exhibition:entry.closer.title": {
+      "en": "25178e1b07",
+      "auto": true
+    },
+    "exhibition:entry.closer.object": {
+      "en": "04da5fdb4a",
+      "auto": true
+    },
+    "exhibition:entry.closer.alt": {
+      "en": "8d3e4b6974",
+      "auto": true
+    },
+    "exhibition:entry.closer.hotspots.stringHole.title": {
+      "en": "d860df5cce",
+      "auto": true
+    },
+    "exhibition:entry.closer.hotspots.stringHole.text": {
+      "en": "5037aef116",
+      "auto": true
+    },
+    "exhibition:entry.closer.hotspots.script.title": {
+      "en": "01fb5de587",
+      "auto": true
+    },
+    "exhibition:entry.closer.hotspots.script.text": {
+      "en": "201cfc09e2",
+      "auto": true
+    },
+    "exhibition:entry.closer.hotspots.unwrittenEnd.title": {
+      "en": "2aee2d8b11",
+      "auto": true
+    },
+    "exhibition:entry.closer.hotspots.unwrittenEnd.text": {
+      "en": "850e731b5d",
+      "auto": true
+    },
+    "exhibition:entry.closer.hotspots.edge.title": {
+      "en": "f91168a124",
+      "auto": true
+    },
+    "exhibition:entry.closer.hotspots.edge.text": {
+      "en": "a7de7cd2ba",
+      "auto": true
+    },
+    "exhibition:entry.closer.button": {
+      "en": "e81f4ba13a",
+      "auto": true
+    },
+    "exhibition:entry.plates.kicker": {
+      "en": "7703ee51b1",
+      "auto": true
+    },
+    "exhibition:entry.plates.title": {
+      "en": "8ec411d923",
+      "auto": true
+    },
+    "exhibition:entry.plates.browse": {
+      "en": "82a6a3c005",
+      "auto": true
+    },
+    "exhibition:entry.plates.team": {
+      "en": "d728bd61b1",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate1.alt": {
+      "en": "7b3380fe8a",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate1.caption": {
+      "en": "4f8c96e6cb",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate2.alt": {
+      "en": "ad7ca52ee8",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate2.caption": {
+      "en": "253721c88a",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate3.alt": {
+      "en": "9e4ae540ff",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate3.caption": {
+      "en": "363ebb798e",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate4.alt": {
+      "en": "38c3dbfa74",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate4.caption": {
+      "en": "ec90f5570c",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate5.alt": {
+      "en": "924247f99b",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate5.caption": {
+      "en": "71529e494a",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate6.alt": {
+      "en": "dffea924b6",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate6.caption": {
+      "en": "2f4ed5177f",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate7.alt": {
+      "en": "9bd74f04a4",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate7.caption": {
+      "en": "35d7f696c0",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate8.alt": {
+      "en": "a76a8f7369",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate8.caption": {
+      "en": "087d9d4c6b",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate9.alt": {
+      "en": "261a014dca",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate9.caption": {
+      "en": "6843bb3200",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate10.alt": {
+      "en": "5d15fd150d",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate10.caption": {
+      "en": "cab13f6e1c",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate11.alt": {
+      "en": "a303c63d92",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate11.caption": {
+      "en": "06d680d38a",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate12.alt": {
+      "en": "76b962a65f",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate12.caption": {
+      "en": "330b5f4087",
+      "auto": true
+    },
+    "exhibition:entry.doors.kicker": {
+      "en": "2e02623966",
+      "auto": true
+    },
+    "exhibition:entry.doors.paliAlt": {
+      "en": "e48cbf4a29",
+      "auto": true
+    },
+    "exhibition:entry.doors.paliBlurb": {
+      "en": "53bf27d672",
+      "auto": true
+    },
+    "exhibition:entry.doors.skillingBlurb": {
+      "en": "12a64acec6",
+      "auto": true
+    },
+    "exhibition:pali.hero.alt": {
+      "en": "135f574a7e",
+      "auto": true
+    },
+    "exhibition:pali.hero.standfirst": {
+      "en": "af1090e4ed",
+      "auto": true
+    },
+    "exhibition:pali.meta.objects.label": {
+      "en": "993889f355",
+      "auto": true
+    },
+    "exhibition:pali.meta.objects.value": {
+      "en": "5f658569ee",
+      "auto": true
+    },
+    "exhibition:pali.meta.script.label": {
+      "en": "ee6d6afa9f",
+      "auto": true
+    },
+    "exhibition:pali.meta.script.value": {
+      "en": "2b4f52be53",
+      "auto": true
+    },
+    "exhibition:pali.meta.titles.label": {
+      "en": "a116f7255e",
+      "auto": true
+    },
+    "exhibition:pali.meta.titles.value": {
+      "en": "0d5739acff",
+      "auto": true
+    },
+    "exhibition:pali.meta.support.label": {
+      "en": "f32d5a3b17",
+      "auto": true
+    },
+    "exhibition:pali.meta.support.value": {
+      "en": "31607f5872",
+      "auto": true
+    },
+    "exhibition:pali.meta.status.label": {
+      "en": "9603121d12",
+      "auto": true
+    },
+    "exhibition:pali.meta.status.value": {
+      "en": "8c5231ff87",
+      "auto": true
+    },
+    "exhibition:pali.sequence.img1.alt": {
+      "en": "92eae824c5",
+      "auto": true
+    },
+    "exhibition:pali.sequence.img1.caption": {
+      "en": "b26ab5f0ac",
+      "auto": true
+    },
+    "exhibition:pali.sequence.img2.alt": {
+      "en": "652c1d0477",
+      "auto": true
+    },
+    "exhibition:pali.sequence.img2.caption": {
+      "en": "0d3c848861",
+      "auto": true
+    },
+    "exhibition:pali.sequence.img3.alt": {
+      "en": "cec002a9b0",
+      "auto": true
+    },
+    "exhibition:pali.sequence.img3.caption": {
+      "en": "0b977b4195",
+      "auto": true
+    },
+    "exhibition:pali.sequence.img4.alt": {
+      "en": "389e505738",
+      "auto": true
+    },
+    "exhibition:pali.sequence.img4.caption": {
+      "en": "3115ba43f9",
+      "auto": true
+    },
+    "exhibition:pali.sequence.img5.alt": {
+      "en": "6e14a3a2b5",
+      "auto": true
+    },
+    "exhibition:pali.sequence.img5.caption": {
+      "en": "213628a56f",
+      "auto": true
+    },
+    "exhibition:pali.essay.lede": {
+      "en": "510ad8ae97",
+      "auto": true
+    },
+    "exhibition:pali.essay.p1": {
+      "en": "62648464af",
+      "auto": true
+    },
+    "exhibition:pali.essay.p2": {
+      "en": "a287f09b72",
+      "auto": true
+    },
+    "exhibition:pali.essay.p3": {
+      "en": "bc73bcb4cb",
+      "auto": true
+    },
+    "exhibition:pali.essay.more": {
+      "en": "7144ed838f",
+      "auto": true
+    },
+    "exhibition:pali.essay.figure": {
+      "en": "a1acbbe631",
+      "auto": true
+    },
+    "exhibition:pali.genres.kicker": {
+      "en": "0f860a3850",
+      "auto": true
+    },
+    "exhibition:pali.genres.title": {
+      "en": "b16b06b118",
+      "auto": true
+    },
+    "exhibition:pali.genres.footnote": {
+      "en": "9d372b84f2",
+      "auto": true
+    },
+    "exhibition:pali.genres.nissaya.role": {
+      "en": "7d7e019889",
+      "auto": true
+    },
+    "exhibition:pali.genres.nissaya.count": {
+      "en": "6296af0be4",
+      "auto": true
+    },
+    "exhibition:pali.genres.nissaya.note": {
+      "en": "95702caa72",
+      "auto": true
+    },
+    "exhibition:pali.genres.path.role": {
+      "en": "e2e73f9b38",
+      "auto": true
+    },
+    "exhibition:pali.genres.path.count": {
+      "en": "d926320dde",
+      "auto": true
+    },
+    "exhibition:pali.genres.path.note": {
+      "en": "d34c05088a",
+      "auto": true
+    },
+    "exhibition:pali.genres.atthakatha.role": {
+      "en": "49214ebc61",
+      "auto": true
+    },
+    "exhibition:pali.genres.atthakatha.count": {
+      "en": "c906f93670",
+      "auto": true
+    },
+    "exhibition:pali.genres.atthakatha.note": {
+      "en": "cca87c63e0",
+      "auto": true
+    },
+    "exhibition:pali.genres.tika.role": {
+      "en": "a2ca385924",
+      "auto": true
+    },
+    "exhibition:pali.genres.tika.count": {
+      "en": "9b8c2af8f7",
+      "auto": true
+    },
+    "exhibition:pali.genres.tika.note": {
+      "en": "fd8756e8c6",
+      "auto": true
+    },
+    "exhibition:pali.genres.kaccayana.role": {
+      "en": "dd17342cb4",
+      "auto": true
+    },
+    "exhibition:pali.genres.kaccayana.count": {
+      "en": "e7dbb6702b",
+      "auto": true
+    },
+    "exhibition:pali.genres.kaccayana.note": {
+      "en": "ad2e237029",
+      "auto": true
+    },
+    "exhibition:pali.genres.kammavaca.role": {
+      "en": "754a186d1d",
+      "auto": true
+    },
+    "exhibition:pali.genres.kammavaca.count": {
+      "en": "39985df6f2",
+      "auto": true
+    },
+    "exhibition:pali.genres.kammavaca.note": {
+      "en": "d4073e2717",
+      "auto": true
+    },
+    "exhibition:pali.objects.title": {
+      "en": "8c45c2172a",
+      "auto": true
+    },
+    "exhibition:pali.objects.hint": {
+      "en": "87a6172d95",
+      "auto": true
+    },
+    "exhibition:pali.objects.patipath.alt": {
+      "en": "0bd36912e7",
+      "auto": true
+    },
+    "exhibition:pali.objects.patipath.meta": {
+      "en": "bc21fc828b",
+      "auto": true
+    },
+    "exhibition:pali.objects.sut.alt": {
+      "en": "aac22fa1f9",
+      "auto": true
+    },
+    "exhibition:pali.objects.sut.meta": {
+      "en": "d3d3642a4e",
+      "auto": true
+    },
+    "exhibition:pali.objects.kammava.alt": {
+      "en": "6327246843",
+      "auto": true
+    },
+    "exhibition:pali.objects.kammava.meta": {
+      "en": "1d0180a519",
+      "auto": true
+    },
+    "exhibition:pali.objects.vinaya.alt": {
+      "en": "1e95c358ae",
+      "auto": true
+    },
+    "exhibition:pali.objects.vinaya.meta": {
+      "en": "8951e08b7d",
+      "auto": true
+    },
+    "exhibition:pali.objects.kankha.alt": {
+      "en": "9ab5713d0c",
+      "auto": true
+    },
+    "exhibition:pali.objects.kankha.meta": {
+      "en": "89c219d541",
+      "auto": true
+    },
+    "exhibition:pali.objects.bhuridat.alt": {
+      "en": "3f14aefc5e",
+      "auto": true
+    },
+    "exhibition:pali.objects.bhuridat.meta": {
+      "en": "8f0ddc140b",
+      "auto": true
+    },
+    "exhibition:pali.door.num": {
+      "en": "65f6c919a9",
+      "auto": true
+    },
+    "exhibition:pali.door.blurb": {
+      "en": "a7203402c6",
+      "auto": true
+    },
+    "exhibition:skilling.hero.alt": {
+      "en": "f40216bf94",
+      "auto": true
+    },
+    "exhibition:skilling.hero.standfirst": {
+      "en": "f493dd0539",
+      "auto": true
+    },
+    "exhibition:skilling.facts.library.value": {
+      "en": "5143e3a5c8",
+      "auto": true
+    },
+    "exhibition:skilling.facts.library.label": {
+      "en": "1ef125facb",
+      "auto": true
+    },
+    "exhibition:skilling.facts.online.value": {
+      "en": "6863ded0ff",
+      "auto": true
+    },
+    "exhibition:skilling.facts.online.label": {
+      "en": "49bb85a03e",
+      "auto": true
+    },
+    "exhibition:skilling.facts.kept.value": {
+      "en": "c3af403256",
+      "auto": true
+    },
+    "exhibition:skilling.facts.kept.label": {
+      "en": "161ea7e37f",
+      "auto": true
+    },
+    "exhibition:skilling.facts.since.value": {
+      "en": "9cd6c45e09",
+      "auto": true
+    },
+    "exhibition:skilling.facts.since.label": {
+      "en": "7365fe5207",
+      "auto": true
+    },
+    "exhibition:skilling.sequence.img1.alt": {
+      "en": "1ae78f2783",
+      "auto": true
+    },
+    "exhibition:skilling.sequence.img1.caption": {
+      "en": "728323db64",
+      "auto": true
+    },
+    "exhibition:skilling.sequence.img2.alt": {
+      "en": "b1a577caad",
+      "auto": true
+    },
+    "exhibition:skilling.sequence.img2.caption": {
+      "en": "07fb000f43",
+      "auto": true
+    },
+    "exhibition:skilling.sequence.img3.alt": {
+      "en": "cb248f188b",
+      "auto": true
+    },
+    "exhibition:skilling.sequence.img3.caption": {
+      "en": "c1dae0cbc6",
+      "auto": true
+    },
+    "exhibition:skilling.story.lede": {
+      "en": "5993517682",
+      "auto": true
+    },
+    "exhibition:skilling.story.p1": {
+      "en": "2f4b65485e",
+      "auto": true
+    },
+    "exhibition:skilling.story.p2": {
+      "en": "835b1910d4",
+      "auto": true
+    },
+    "exhibition:skilling.story.p3": {
+      "en": "779f12b48f",
+      "auto": true
+    },
+    "exhibition:skilling.story.p4": {
+      "en": "28edbbe01b",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.kicker": {
+      "en": "2b785b0c17",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.title": {
+      "en": "b338d40ef6",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.footnote": {
+      "en": "a1d8ebad94",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.kengtung.year": {
+      "en": "4c07f912b3",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.kengtung.title": {
+      "en": "b735024ec9",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.kengtung.text": {
+      "en": "eb91940b66",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.foundation.year": {
+      "en": "3cb75b6528",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.foundation.title": {
+      "en": "126c3ca31b",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.foundation.text": {
+      "en": "b0c77768b8",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.lumbini.year": {
+      "en": "ab165cb90d",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.lumbini.title": {
+      "en": "9bec95a34a",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.lumbini.text": {
+      "en": "f5b948ca5b",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.bdrc.year": {
+      "en": "ab39c54239",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.bdrc.title": {
+      "en": "abdceedc9d",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.bdrc.text": {
+      "en": "5980afb7f4",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.committee.year": {
+      "en": "04e8696e64",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.committee.title": {
+      "en": "49486ce40e",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.committee.text": {
+      "en": "c1e6b3595c",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.today.year": {
+      "en": "24345a1437",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.today.title": {
+      "en": "54ed2c6a72",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.today.text": {
+      "en": "c252183947",
+      "auto": true
+    },
+    "exhibition:skilling.collection.teamTitle": {
+      "en": "e01ffaf7ed",
+      "auto": true
+    },
+    "exhibition:skilling.collection.teamText": {
+      "en": "86f2395681",
+      "auto": true
+    },
+    "exhibition:skilling.collection.kammavacaAlt": {
+      "en": "83b22df062",
+      "auto": true
+    },
+    "exhibition:skilling.collection.kammavacaTitle": {
+      "en": "e042404d52",
+      "auto": true
+    },
+    "exhibition:skilling.collection.foliosAlt": {
+      "en": "f5f5bcc1fc",
+      "auto": true
+    },
+    "exhibition:skilling.collection.foliosTitle": {
+      "en": "f19c0c3d25",
+      "auto": true
+    },
+    "exhibition:skilling.readOn.kicker": {
+      "en": "1de9b5aa8e",
+      "auto": true
+    },
+    "exhibition:skilling.readOn.go": {
+      "en": "3d2a82d225",
+      "auto": true
+    },
+    "exhibition:skilling.readOn.announcement.kicker": {
+      "en": "749c81313d",
+      "auto": true
+    },
+    "exhibition:skilling.readOn.announcement.title": {
+      "en": "a83f81d8cd",
+      "auto": true
+    },
+    "exhibition:skilling.readOn.announcement.blurb": {
+      "en": "fd7618d7b4",
+      "auto": true
+    },
+    "exhibition:skilling.readOn.gilt.kicker": {
+      "en": "f942203b3e",
+      "auto": true
+    },
+    "exhibition:skilling.readOn.gilt.title": {
+      "en": "4b7bad9382",
+      "auto": true
+    },
+    "exhibition:skilling.readOn.gilt.blurb": {
+      "en": "48c0edf80a",
+      "auto": true
+    },
+    "exhibition:skilling.readOn.gilt.alt": {
+      "en": "70caa34371",
+      "auto": true
+    },
+    "exhibition:skilling.readOn.scholars.kicker": {
+      "en": "8cb9ab0b90",
+      "auto": true
+    },
+    "exhibition:skilling.readOn.scholars.title": {
+      "en": "0085e19231",
+      "auto": true
+    },
+    "exhibition:skilling.readOn.scholars.blurb": {
+      "en": "77a8eac5e4",
+      "auto": true
+    },
+    "exhibition:skilling.readOn.scholars.alt": {
+      "en": "7334313ba6",
+      "auto": true
+    },
+    "exhibition:skilling.end.title": {
+      "en": "edba3197b5",
+      "auto": true
+    },
+    "exhibition:skilling.end.text": {
+      "en": "01fac24b37",
+      "auto": true
+    },
+    "exhibition:skilling.end.open": {
+      "en": "3b2d711459",
+      "auto": true
+    },
+    "exhibition:skilling.end.back": {
+      "en": "3d3418895e",
+      "auto": true
+    },
+    "translation:header.menu": {
+      "en": "57f5f5efbc",
+      "auto": true
+    },
+    "translation:header.closeMenu": {
+      "en": "6c9fc99089",
+      "auto": true
+    },
+    "translation:header.announcement": {
+      "en": "e68ba175b6",
+      "auto": true
+    },
+    "translation:header.support": {
+      "en": "694058abde",
+      "auto": true
+    },
+    "translation:header.search": {
+      "en": "bce0641417",
+      "auto": true
+    },
+    "translation:nav.home": {
+      "en": "70f8bb9a8a",
+      "auto": true
+    },
+    "translation:nav.breadcrumb": {
+      "en": "c766e66518",
+      "auto": true
+    },
+    "translation:nav.gettingStarted": {
+      "en": "76e7a3a3f9",
+      "auto": true
+    },
+    "translation:nav.collections": {
+      "en": "4bbb632f02",
+      "auto": true
+    },
+    "translation:nav.reading": {
+      "en": "fc98ed043d",
+      "auto": true
+    },
+    "translation:nav.tools": {
+      "en": "4fa8cc860c",
+      "auto": true
+    },
+    "translation:nav.programs": {
+      "en": "ab14d0a7db",
+      "auto": true
+    },
+    "translation:nav.about": {
+      "en": "6b21fb791a",
+      "auto": true
+    },
+    "translation:language.label": {
+      "en": "89b86ab0e6",
+      "auto": true
+    },
+    "translation:language.en": {
+      "en": "649df08a44",
+      "auto": true
+    },
+    "translation:language.bo": {
+      "en": "e68393e179",
+      "auto": true
+    },
+    "translation:language.zh": {
+      "en": "7be2d2d20c",
+      "auto": true
+    },
+    "translation:hero.badge": {
+      "en": "6cdec88f7d",
+      "auto": true
+    },
+    "translation:hero.title": {
+      "en": "75dffc10c7",
+      "auto": true
+    },
+    "translation:hero.searchPlaceholder": {
+      "en": "2c2d77f066",
+      "auto": true
+    },
+    "translation:hero.quickLinksLabel": {
+      "en": "14bf298a8b",
+      "auto": true
+    },
+    "translation:hero.traditions.tibetan": {
+      "en": "8b6a4f79c6",
+      "auto": true
+    },
+    "translation:hero.traditions.pali": {
+      "en": "2f82c8327d",
+      "auto": true
+    },
+    "translation:hero.traditions.sanskrit": {
+      "en": "65cb06ab4f",
+      "auto": true
+    },
+    "translation:hero.traditions.chinese": {
+      "en": "15dc188655",
+      "auto": true
+    },
+    "translation:mission.eyebrow": {
+      "en": "ac1f2b42af",
+      "auto": true
+    },
+    "translation:mission.title": {
+      "en": "e68ba175b6",
+      "auto": true
+    },
+    "translation:mission.body": {
+      "en": "1ac8c1a8de",
+      "auto": true
+    },
+    "translation:curated.eyebrow": {
+      "en": "4827ea2271",
+      "auto": true
+    },
+    "translation:curated.title": {
+      "en": "746fec7255",
+      "auto": true
+    },
+    "translation:curated.subtitle": {
+      "en": "f9c47d7d63",
+      "auto": true
+    },
+    "translation:curated.featureTitle": {
+      "en": "133ddb6fdc",
+      "auto": true
+    },
+    "translation:curated.featureSubtitle": {
+      "en": "4b268084dd",
+      "auto": true
+    },
+    "translation:curated.tibetanCanon": {
+      "en": "7d39becbd7",
+      "auto": true
+    },
+    "translation:curated.khmer": {
+      "en": "929c5af06a",
+      "auto": true
+    },
+    "translation:carousel.eyebrow": {
+      "en": "0296ef08bb",
+      "auto": true
+    },
+    "translation:carousel.title": {
+      "en": "63ab3a8b12",
+      "auto": true
+    },
+    "translation:carousel.subtitle": {
+      "en": "f0f88705c5",
+      "auto": true
+    },
+    "translation:carousel.viewAll": {
+      "en": "cf6bd9b20f",
+      "auto": true
+    },
+    "translation:carousel.prev": {
+      "en": "4b81a62441",
+      "auto": true
+    },
+    "translation:carousel.next": {
+      "en": "7aa7c4b472",
+      "auto": true
+    },
+    "translation:carousel.cards.digitalDharma.title": {
+      "en": "d36dc768d5",
+      "auto": true
+    },
+    "translation:carousel.cards.digitalDharma.subtitle": {
+      "en": "46a1871b7b",
+      "auto": true
+    },
+    "translation:carousel.cards.buda.title": {
+      "en": "133ddb6fdc",
+      "auto": true
+    },
+    "translation:carousel.cards.buda.subtitle": {
+      "en": "4b268084dd",
+      "auto": true
+    },
+    "translation:carousel.cards.reading.title": {
+      "en": "fc98ed043d",
+      "auto": true
+    },
+    "translation:carousel.cards.reading.subtitle": {
+      "en": "7ac336b9a9",
+      "auto": true
+    },
+    "translation:carousel.cards.ocr.title": {
+      "en": "ce7c412e97",
+      "auto": true
+    },
+    "translation:carousel.cards.ocr.subtitle": {
+      "en": "bbfd8be0c9",
+      "auto": true
+    },
+    "translation:carousel.cards.mobile.title": {
+      "en": "cd39eab7e2",
+      "auto": true
+    },
+    "translation:carousel.cards.mobile.subtitle": {
+      "en": "bd76aa3d6c",
+      "auto": true
+    },
+    "translation:carousel.cards.recentAcquisitions.title": {
+      "en": "f325b3abfe",
+      "auto": true
+    },
+    "translation:carousel.cards.recentAcquisitions.subtitle": {
+      "en": "5c38cb899f",
+      "auto": true
+    },
+    "translation:access.eyebrow": {
+      "en": "2f81a22de0",
+      "auto": true
+    },
+    "translation:access.title": {
+      "en": "e20d3f97ce",
+      "auto": true
+    },
+    "translation:access.subtitle": {
+      "en": "c99a1b1cc8",
+      "auto": true
+    },
+    "translation:access.facets.tradition": {
+      "en": "94cd71c046",
+      "auto": true
+    },
+    "translation:access.facets.collection": {
+      "en": "30c54a96f8",
+      "auto": true
+    },
+    "translation:access.facets.people": {
+      "en": "b37554f695",
+      "auto": true
+    },
+    "translation:access.facets.place": {
+      "en": "c32a0147f2",
+      "auto": true
+    },
+    "translation:access.facets.topic": {
+      "en": "7e13bd176f",
+      "auto": true
+    },
+    "translation:access.facets.format": {
+      "en": "041a5dec48",
+      "auto": true
+    },
+    "translation:exhibition.eyebrow": {
+      "en": "f81484ac4c",
+      "auto": true
+    },
+    "translation:exhibition.title": {
+      "en": "b05c5201fe",
+      "auto": true
+    },
+    "translation:exhibition.lead": {
+      "en": "ae74d51430",
+      "auto": true
+    },
+    "translation:exhibition.body": {
+      "en": "36e325ce3a",
+      "auto": true
+    },
+    "translation:exhibition.cta": {
+      "en": "ef9370e037",
+      "auto": true
+    },
+    "translation:exhibition.credit": {
+      "en": "0469cfb12f",
+      "auto": true
+    },
+    "translation:exhibition.paliTitle": {
+      "en": "34e5bce6a2",
+      "auto": true
+    },
+    "translation:exhibition.paliDesc": {
+      "en": "4d45c8533d",
+      "auto": true
+    },
+    "translation:exhibition.skillingTitle": {
+      "en": "b2be77c8d4",
+      "auto": true
+    },
+    "translation:exhibition.skillingDesc": {
+      "en": "4d42741381",
+      "auto": true
+    },
+    "translation:impact.eyebrow": {
+      "en": "38634555c4",
+      "auto": true
+    },
+    "translation:impact.title": {
+      "en": "c37f7c9aaf",
+      "auto": true
+    },
+    "translation:impact.subtitle": {
+      "en": "d827e8f627",
+      "auto": true
+    },
+    "translation:impact.pitch": {
+      "en": "d9bc1fcaf5",
+      "auto": true
+    },
+    "translation:impact.donate": {
+      "en": "17587965e5",
+      "auto": true
+    },
+    "translation:impact.share": {
+      "en": "09ca55ca52",
+      "auto": true
+    },
+    "translation:impact.partner": {
+      "en": "506de006b0",
+      "auto": true
+    },
+    "translation:technology.eyebrow": {
+      "en": "6980635af9",
+      "auto": true
+    },
+    "translation:technology.title": {
+      "en": "6a2d88d17c",
+      "auto": true
+    },
+    "translation:technology.subtitle": {
+      "en": "6c3840b911",
+      "auto": true
+    },
+    "translation:technology.readMore": {
+      "en": "ad086cf55b",
+      "auto": true
+    },
+    "translation:technology.error": {
+      "en": "d291ecdc7f",
+      "auto": true
+    },
+    "translation:highlights.eyebrow": {
+      "en": "8e6ec49a13",
+      "auto": true
+    },
+    "translation:highlights.title": {
+      "en": "b7d90a3699",
+      "auto": true
+    },
+    "translation:highlights.subtitle": {
+      "en": "dc7d286218",
+      "auto": true
+    },
+    "translation:highlights.viewAll": {
+      "en": "931e1a4b15",
+      "auto": true
+    },
+    "translation:highlights.readStory": {
+      "en": "9297ab4ca3",
+      "auto": true
+    },
+    "translation:highlights.error": {
+      "en": "848454827b",
+      "auto": true
+    },
+    "translation:news.eyebrow": {
+      "en": "4d8dc5fe41",
+      "auto": true
+    },
+    "translation:news.title": {
+      "en": "e2f824b2a6",
+      "auto": true
+    },
+    "translation:news.subtitle": {
+      "en": "83ab892170",
+      "auto": true
+    },
+    "translation:news.allNews": {
+      "en": "43a0ac6879",
+      "auto": true
+    },
+    "translation:news.error": {
+      "en": "e43ec356c2",
+      "auto": true
+    },
+    "translation:news.errorLink": {
+      "en": "042c76c1ea",
+      "auto": true
+    },
+    "translation:support.eyebrow": {
+      "en": "431c141a58",
+      "auto": true
+    },
+    "translation:support.title": {
+      "en": "d70e752968",
+      "auto": true
+    },
+    "translation:support.body": {
+      "en": "f4625bf94b",
+      "auto": true
+    },
+    "translation:support.donate": {
+      "en": "17587965e5",
+      "auto": true
+    },
+    "translation:support.otherWays": {
+      "en": "5ef1ecfd45",
+      "auto": true
+    },
+    "translation:support.newsletterTitle": {
+      "en": "925338de78",
+      "auto": true
+    },
+    "translation:support.newsletterDesc": {
+      "en": "4f5584fecd",
+      "auto": true
+    },
+    "translation:support.emailPlaceholder": {
+      "en": "e1b1790da9",
+      "auto": true
+    },
+    "translation:support.subscribe": {
+      "en": "d6981f7476",
+      "auto": true
+    },
+    "translation:footer.description": {
+      "en": "e22b91e697",
+      "auto": true
+    },
+    "translation:footer.shareAria": {
+      "en": "00b7051632",
+      "auto": true
+    },
+    "translation:footer.emailAria": {
+      "en": "54cbe04b36",
+      "auto": true
+    },
+    "translation:footer.columns.resources": {
+      "en": "87df60de33",
+      "auto": true
+    },
+    "translation:footer.columns.organization": {
+      "en": "519255ae1f",
+      "auto": true
+    },
+    "translation:footer.columns.legal": {
+      "en": "902c91d94e",
+      "auto": true
+    },
+    "translation:footer.links.readingRoom": {
+      "en": "fc98ed043d",
+      "auto": true
+    },
+    "translation:footer.links.apiDocs": {
+      "en": "674463a63b",
+      "auto": true
+    },
+    "translation:footer.links.librarian": {
+      "en": "1f18b397ff",
+      "auto": true
+    },
+    "translation:footer.links.etexts": {
+      "en": "d6975ab32e",
+      "auto": true
+    },
+    "translation:footer.links.ourStory": {
+      "en": "c8927cf4e8",
+      "auto": true
+    },
+    "translation:footer.links.geneSmith": {
+      "en": "4e2dcd282c",
+      "auto": true
+    },
+    "translation:footer.links.whoWeAre": {
+      "en": "cdab446359",
+      "auto": true
+    },
+    "translation:footer.links.contact": {
+      "en": "9ad0ccff7c",
+      "auto": true
+    },
+    "translation:footer.links.privacy": {
+      "en": "9db108ba6b",
+      "auto": true
+    },
+    "translation:footer.links.terms": {
+      "en": "39ca8caa3d",
+      "auto": true
+    },
+    "translation:footer.links.cookies": {
+      "en": "b93fbde17c",
+      "auto": true
+    },
+    "translation:footer.copyright": {
+      "en": "9ccd7173d4",
+      "auto": true
+    },
+    "translation:share.aria": {
+      "en": "00b7051632",
+      "auto": true
+    },
+    "translation:share.x": {
+      "en": "1ba62c15fa",
+      "auto": true
+    },
+    "translation:share.facebook": {
+      "en": "82da67b211",
+      "auto": true
+    },
+    "translation:share.linkedin": {
+      "en": "6b6390a441",
+      "auto": true
+    },
+    "translation:share.email": {
+      "en": "84add5b295",
+      "auto": true
+    },
+    "translation:share.copy": {
+      "en": "2f84eea5d4",
+      "auto": true
+    },
+    "translation:share.copied": {
+      "en": "b7c3ca0ee3",
+      "auto": true
+    },
+    "translation:consent.banner": {
+      "en": "5eadff3e90",
+      "auto": true
+    },
+    "translation:consent.manage": {
+      "en": "bf58d17e56",
+      "auto": true
+    },
+    "translation:consent.reject": {
+      "en": "2b03b59293",
+      "auto": true
+    },
+    "translation:consent.acceptAll": {
+      "en": "821d1f7909",
+      "auto": true
+    },
+    "translation:consent.title": {
+      "en": "9e0cba87ad",
+      "auto": true
+    },
+    "translation:consent.necessary": {
+      "en": "7fd078ae9a",
+      "auto": true
+    },
+    "translation:consent.necessaryDesc": {
+      "en": "782ba80c28",
+      "auto": true
+    },
+    "translation:consent.analytics": {
+      "en": "25bc962957",
+      "auto": true
+    },
+    "translation:consent.analyticsDesc": {
+      "en": "83b6c489fe",
+      "auto": true
+    },
+    "translation:consent.rejectAll": {
+      "en": "35c291a4ab",
+      "auto": true
+    },
+    "translation:consent.save": {
+      "en": "956fa7c245",
+      "auto": true
+    },
+    "translation:consent.close": {
+      "en": "bbfa773e5a",
+      "auto": true
+    },
+    "translation:construction.title": {
+      "en": "da1dee2597",
+      "auto": true
+    },
+    "translation:construction.body": {
+      "en": "0e8d9406fa",
+      "auto": true
+    },
+    "translation:construction.back": {
+      "en": "34ac37f56e",
+      "auto": true
+    },
+    "translation:versionUpdate.message": {
+      "en": "50e20fc552",
+      "auto": true
+    },
+    "translation:versionUpdate.action": {
+      "en": "56e3badc4e",
+      "auto": true
+    }
+  },
+  "zh": {
+    "gettingStarted:common.documentTitle": {
+      "en": "2eeb221793",
+      "auto": true
+    },
+    "gettingStarted:common.ctaBdrc": {
+      "en": "57981dcd5f",
+      "auto": true
+    },
+    "gettingStarted:common.ctaOrientation": {
+      "en": "f014264eb9",
+      "auto": true
+    },
+    "gettingStarted:common.ctaArchives": {
+      "en": "5c72fbcf70",
+      "auto": true
+    },
+    "gettingStarted:common.guide.sidebar": {
+      "en": "750944d17c",
+      "auto": true
+    },
+    "gettingStarted:common.guide.cards": {
+      "en": "d7e5fa8b68",
+      "auto": true
+    },
+    "gettingStarted:common.guide.badges": {
+      "en": "a1cb2622b4",
+      "auto": true
+    },
+    "gettingStarted:common.works": {
+      "en": "bb386903b8",
+      "auto": true
+    },
+    "gettingStarted:common.teachers": {
+      "en": "f2604f9b72",
+      "auto": true
+    },
+    "gettingStarted:common.schools.bon": {
+      "en": "c5fd0c5a34",
+      "auto": true
+    },
+    "gettingStarted:common.schools.nyingma": {
+      "en": "b543ef4af6",
+      "auto": true
+    },
+    "gettingStarted:common.schools.geluk": {
+      "en": "1f80b9bbcd",
+      "auto": true
+    },
+    "gettingStarted:common.schools.kagyu": {
+      "en": "26267e2cd9",
+      "auto": true
+    },
+    "gettingStarted:common.schools.sakya": {
+      "en": "7083ea9cff",
+      "auto": true
+    },
+    "gettingStarted:common.schools.jonang": {
+      "en": "d06869b152",
+      "auto": true
+    },
+    "gettingStarted:common.schools.rime": {
+      "en": "c29eb5e4eb",
+      "auto": true
+    },
+    "gettingStarted:common.schools.kadam": {
+      "en": "a628255b44",
+      "auto": true
+    },
+    "gettingStarted:common.schools.shije": {
+      "en": "30ab9028bb",
+      "auto": true
+    },
+    "gettingStarted:common.schools.poetry": {
+      "en": "4674e99add",
+      "auto": true
+    },
+    "gettingStarted:common.schools.history": {
+      "en": "90ccd64974",
+      "auto": true
+    },
+    "gettingStarted:common.schools.karchak": {
+      "en": "4ff5d62586",
+      "auto": true
+    },
+    "gettingStarted:common.read": {
+      "en": "3d83ab5c4f",
+      "auto": true
+    },
+    "gettingStarted:common.startHere": {
+      "en": "54acc2806d",
+      "auto": true
+    },
+    "gettingStarted:common.card.pali.title": {
+      "en": "10e39c7140",
+      "auto": true
+    },
+    "gettingStarted:common.card.pali.body": {
+      "en": "1c4f62f0d8",
+      "auto": true
+    },
+    "gettingStarted:common.card.faq.title": {
+      "en": "d790b402d7",
+      "auto": true
+    },
+    "gettingStarted:common.card.faq.body": {
+      "en": "acdad6c734",
+      "auto": true
+    },
+    "gettingStarted:common.card.access.title": {
+      "en": "566e23f28b",
+      "auto": true
+    },
+    "gettingStarted:common.card.guide.title": {
+      "en": "5f0f6164e9",
+      "auto": true
+    },
+    "gettingStarted:common.card.filters.title": {
+      "en": "45551ab29a",
+      "auto": true
+    },
+    "gettingStarted:common.card.workVersion.title": {
+      "en": "b79bc2f898",
+      "auto": true
+    },
+    "gettingStarted:common.card.viewer.title": {
+      "en": "761c2bfaae",
+      "auto": true
+    },
+    "gettingStarted:common.card.welcome.title": {
+      "en": "7a7ca52f5e",
+      "auto": true
+    },
+    "gettingStarted:common.card.welcome.body": {
+      "en": "5afa8e0084",
+      "auto": true
+    },
+    "gettingStarted:common.card.discovery.title": {
+      "en": "26eccb5dc9",
+      "auto": true
+    },
+    "gettingStarted:common.card.programs.title": {
+      "en": "7bfacb16af",
+      "auto": true
+    },
+    "gettingStarted:common.card.medical.title": {
+      "en": "613790fbc0",
+      "auto": true
+    },
+    "gettingStarted:common.card.bon.title": {
+      "en": "bbe5957ce7",
+      "auto": true
+    },
+    "gettingStarted:common.card.women.title": {
+      "en": "407d5ca0e6",
+      "auto": true
+    },
+    "gettingStarted:common.card.matho.title": {
+      "en": "1dfa133604",
+      "auto": true
+    },
+    "gettingStarted:common.card.martin.title": {
+      "en": "f43ac198f0",
+      "auto": true
+    },
+    "gettingStarted:common.card.thailand.title": {
+      "en": "1a058b6112",
+      "auto": true
+    },
+    "gettingStarted:common.card.gilt.title": {
+      "en": "1c439ddd91",
+      "auto": true
+    },
+    "gettingStarted:common.card.cambodia.title": {
+      "en": "06c57dc308",
+      "auto": true
+    },
+    "gettingStarted:common.card.network.title": {
+      "en": "b6f224cc9f",
+      "auto": true
+    },
+    "gettingStarted:common.card.network.body": {
+      "en": "f9d9dac671",
+      "auto": true
+    },
+    "gettingStarted:common.card.woodblock.title": {
+      "en": "dd2b8b4166",
+      "auto": true
+    },
+    "gettingStarted:common.card.tulku.title": {
+      "en": "5410be0d08",
+      "auto": true
+    },
+    "gettingStarted:common.card.derge.title": {
+      "en": "a77ffa757c",
+      "auto": true
+    },
+    "gettingStarted:common.card.lamyig.title": {
+      "en": "fba0f4165b",
+      "auto": true
+    },
+    "gettingStarted:common.eyebrow.startHere": {
+      "en": "3b43ca0190",
+      "auto": true
+    },
+    "gettingStarted:common.eyebrow.traditions": {
+      "en": "8a1f221b2f",
+      "auto": true
+    },
+    "gettingStarted:common.eyebrow.catalog": {
+      "en": "131beea31a",
+      "auto": true
+    },
+    "gettingStarted:common.section.find": {
+      "en": "98437d8d21",
+      "auto": true
+    },
+    "gettingStarted:common.section.why": {
+      "en": "e2814c0dd3",
+      "auto": true
+    },
+    "gettingStarted:common.section.deeper": {
+      "en": "eb4d3e9794",
+      "auto": true
+    },
+    "gettingStarted:common.section.arriveQuery": {
+      "en": "aa56a1fb3c",
+      "auto": true
+    },
+    "gettingStarted:common.section.reading": {
+      "en": "0e44c8b638",
+      "auto": true
+    },
+    "gettingStarted:common.openRecord": {
+      "en": "e5f53486c7",
+      "auto": true
+    },
+    "gettingStarted:index.title": {
+      "en": "cae4a88e00",
+      "auto": true
+    },
+    "gettingStarted:index.documentTitle": {
+      "en": "cd45d84b9e",
+      "auto": true
+    },
+    "gettingStarted:index.description": {
+      "en": "cec88bf52f",
+      "auto": true
+    },
+    "gettingStarted:index.eyebrow": {
+      "en": "c2b1e2ced3",
+      "auto": true
+    },
+    "gettingStarted:index.standfirst": {
+      "en": "925e203b43",
+      "auto": true
+    },
+    "gettingStarted:index.start.welcome.body": {
+      "en": "31e17a3d65",
+      "auto": true
+    },
+    "gettingStarted:index.start.search.body": {
+      "en": "047a1937bd",
+      "auto": true
+    },
+    "gettingStarted:index.start.results.title": {
+      "en": "88bab4701a",
+      "auto": true
+    },
+    "gettingStarted:index.start.results.body": {
+      "en": "aed57af210",
+      "auto": true
+    },
+    "gettingStarted:index.start.recent.body": {
+      "en": "fb5c71e77f",
+      "auto": true
+    },
+    "gettingStarted:index.traditions.title": {
+      "en": "05cc63db3d",
+      "auto": true
+    },
+    "gettingStarted:index.traditions.tibetan.title": {
+      "en": "8b6a4f79c6",
+      "auto": true
+    },
+    "gettingStarted:index.traditions.tibetan.body": {
+      "en": "f1482d0e78",
+      "auto": true
+    },
+    "gettingStarted:index.traditions.sanskrit.title": {
+      "en": "65cb06ab4f",
+      "auto": true
+    },
+    "gettingStarted:index.traditions.sanskrit.body": {
+      "en": "817c8a7eeb",
+      "auto": true
+    },
+    "gettingStarted:index.traditions.chinese.title": {
+      "en": "15dc188655",
+      "auto": true
+    },
+    "gettingStarted:index.traditions.chinese.body": {
+      "en": "cfc841feab",
+      "auto": true
+    },
+    "gettingStarted:index.catalog.title": {
+      "en": "f9d3730571",
+      "auto": true
+    },
+    "gettingStarted:index.catalog.canon.body": {
+      "en": "fbba316349",
+      "auto": true
+    },
+    "gettingStarted:index.catalog.schools.body": {
+      "en": "bb1b1e6fcb",
+      "auto": true
+    },
+    "gettingStarted:index.catalog.collections.body": {
+      "en": "e3d20c6010",
+      "auto": true
+    },
+    "gettingStarted:index.catalog.pl480.body": {
+      "en": "b60c6560bd",
+      "auto": true
+    },
+    "gettingStarted:index.catalog.people.body": {
+      "en": "073b985179",
+      "auto": true
+    },
+    "gettingStarted:index.catalog.places.body": {
+      "en": "3f549fb9e5",
+      "auto": true
+    },
+    "gettingStarted:index.catalog.topics.body": {
+      "en": "b3329c8962",
+      "auto": true
+    },
+    "gettingStarted:index.catalog.formats.body": {
+      "en": "55dfb88f4d",
+      "auto": true
+    },
+    "gettingStarted:index.catalog.etexts.body": {
+      "en": "4ed5383020",
+      "auto": true
+    },
+    "gettingStarted:welcome.title": {
+      "en": "71d4fa0ef6",
+      "auto": true
+    },
+    "gettingStarted:welcome.description": {
+      "en": "3b334b7671",
+      "auto": true
+    },
+    "gettingStarted:welcome.standfirst": {
+      "en": "c3569f7b0a",
+      "auto": true
+    },
+    "gettingStarted:welcome.cta": {
+      "en": "74b9ccba26",
+      "auto": true
+    },
+    "gettingStarted:welcome.find.p1": {
+      "en": "843c3b8e1c",
+      "auto": true
+    },
+    "gettingStarted:welcome.find.p2": {
+      "en": "5257965764",
+      "auto": true
+    },
+    "gettingStarted:welcome.why.body": {
+      "en": "668462d62f",
+      "auto": true
+    },
+    "gettingStarted:welcome.arrive.title": {
+      "en": "f799dcf5c7",
+      "auto": true
+    },
+    "gettingStarted:welcome.arrive.step1": {
+      "en": "7a632e0be0",
+      "auto": true
+    },
+    "gettingStarted:welcome.arrive.step2": {
+      "en": "88f948aafe",
+      "auto": true
+    },
+    "gettingStarted:welcome.arrive.step3": {
+      "en": "695a153080",
+      "auto": true
+    },
+    "gettingStarted:welcome.arrive.step4": {
+      "en": "0494f3f4fa",
+      "auto": true
+    },
+    "gettingStarted:welcome.arrive.guide": {
+      "en": "fd5d838c5a",
+      "auto": true
+    },
+    "gettingStarted:welcome.deeper.tibetan.body": {
+      "en": "74d208d0de",
+      "auto": true
+    },
+    "gettingStarted:welcome.deeper.chinese.body": {
+      "en": "4e2cdd5f60",
+      "auto": true
+    },
+    "gettingStarted:welcome.deeper.search.body": {
+      "en": "9ab3b348d6",
+      "auto": true
+    },
+    "gettingStarted:welcome.deeper.canon.body": {
+      "en": "f3cdc011f3",
+      "auto": true
+    },
+    "gettingStarted:welcome.deeper.recent.body": {
+      "en": "9b4d9232d7",
+      "auto": true
+    },
+    "gettingStarted:welcome.about.title": {
+      "en": "ecaa257856",
+      "auto": true
+    },
+    "gettingStarted:welcome.about.intro": {
+      "en": "c737a49d2b",
+      "auto": true
+    },
+    "gettingStarted:welcome.about.buda.title": {
+      "en": "ef26845395",
+      "auto": true
+    },
+    "gettingStarted:welcome.about.buda.body": {
+      "en": "b6ece35d8c",
+      "auto": true
+    },
+    "gettingStarted:welcome.about.access.body": {
+      "en": "6527132d59",
+      "auto": true
+    },
+    "gettingStarted:welcome.about.bdrc.title": {
+      "en": "b59a47acc5",
+      "auto": true
+    },
+    "gettingStarted:welcome.about.bdrc.body": {
+      "en": "efefee567c",
+      "auto": true
+    },
+    "gettingStarted:search.title": {
+      "en": "f16b2738b5",
+      "auto": true
+    },
+    "gettingStarted:search.description": {
+      "en": "dfcf1c3b91",
+      "auto": true
+    },
+    "gettingStarted:search.standfirst": {
+      "en": "a7cb6a0004",
+      "auto": true
+    },
+    "gettingStarted:search.cta": {
+      "en": "e03e852144",
+      "auto": true
+    },
+    "gettingStarted:search.find.p1": {
+      "en": "697903ad56",
+      "auto": true
+    },
+    "gettingStarted:search.find.p2": {
+      "en": "7688681e16",
+      "auto": true
+    },
+    "gettingStarted:search.why.body": {
+      "en": "ed2d0a46b7",
+      "auto": true
+    },
+    "gettingStarted:search.arrive.step1": {
+      "en": "c035c21539",
+      "auto": true
+    },
+    "gettingStarted:search.arrive.step2": {
+      "en": "7557bdc8a3",
+      "auto": true
+    },
+    "gettingStarted:search.arrive.step3": {
+      "en": "d301acf498",
+      "auto": true
+    },
+    "gettingStarted:search.deeper.etexts.body": {
+      "en": "7e8c46129b",
+      "auto": true
+    },
+    "gettingStarted:search.deeper.people.body": {
+      "en": "6b18d1be48",
+      "auto": true
+    },
+    "gettingStarted:search.deeper.topics.body": {
+      "en": "821c0ccd6b",
+      "auto": true
+    },
+    "gettingStarted:search.guide.intro": {
+      "en": "4ec73a5a7d",
+      "auto": true
+    },
+    "gettingStarted:search.guide.common.title": {
+      "en": "9941042deb",
+      "auto": true
+    },
+    "gettingStarted:search.guide.common.body": {
+      "en": "e162afd442",
+      "auto": true
+    },
+    "gettingStarted:search.guide.filters.body": {
+      "en": "9437b40ac6",
+      "auto": true
+    },
+    "gettingStarted:search.guide.workVersion.body": {
+      "en": "c69615b94d",
+      "auto": true
+    },
+    "gettingStarted:search.guide.tips.title": {
+      "en": "05d91e9895",
+      "auto": true
+    },
+    "gettingStarted:search.guide.tips.body": {
+      "en": "fbaa6ffa5d",
+      "auto": true
+    },
+    "gettingStarted:readingResults.title": {
+      "en": "8c9e276faf",
+      "auto": true
+    },
+    "gettingStarted:readingResults.description": {
+      "en": "878066bfb1",
+      "auto": true
+    },
+    "gettingStarted:readingResults.eyebrow": {
+      "en": "f2b3a23c24",
+      "auto": true
+    },
+    "gettingStarted:readingResults.standfirst": {
+      "en": "9379a11c6b",
+      "auto": true
+    },
+    "gettingStarted:readingResults.cta": {
+      "en": "2bbed3a485",
+      "auto": true
+    },
+    "gettingStarted:readingResults.sidebar.title": {
+      "en": "80f58230cc",
+      "auto": true
+    },
+    "gettingStarted:readingResults.sidebar.intro": {
+      "en": "e86bf3f110",
+      "auto": true
+    },
+    "gettingStarted:readingResults.sidebar.item1": {
+      "en": "df52172120",
+      "auto": true
+    },
+    "gettingStarted:readingResults.sidebar.item2": {
+      "en": "9fa005181e",
+      "auto": true
+    },
+    "gettingStarted:readingResults.sidebar.item3": {
+      "en": "8f1d8dbeab",
+      "auto": true
+    },
+    "gettingStarted:readingResults.sidebar.item4": {
+      "en": "7794e71631",
+      "auto": true
+    },
+    "gettingStarted:readingResults.sidebar.item5": {
+      "en": "849850bec5",
+      "auto": true
+    },
+    "gettingStarted:readingResults.sidebar.item6": {
+      "en": "f8c8d5c9c6",
+      "auto": true
+    },
+    "gettingStarted:readingResults.sidebar.item7": {
+      "en": "355e7c5334",
+      "auto": true
+    },
+    "gettingStarted:readingResults.card.title": {
+      "en": "a522bea2bd",
+      "auto": true
+    },
+    "gettingStarted:readingResults.card.body": {
+      "en": "dd2ca9f39f",
+      "auto": true
+    },
+    "gettingStarted:readingResults.records.title": {
+      "en": "a146be0b5c",
+      "auto": true
+    },
+    "gettingStarted:readingResults.records.intro": {
+      "en": "3d365219fa",
+      "auto": true
+    },
+    "gettingStarted:readingResults.records.headPrefix": {
+      "en": "90eceb016c",
+      "auto": true
+    },
+    "gettingStarted:readingResults.records.headWhat": {
+      "en": "d1d1644de9",
+      "auto": true
+    },
+    "gettingStarted:readingResults.records.wa": {
+      "en": "ab06032820",
+      "auto": true
+    },
+    "gettingStarted:readingResults.records.mw": {
+      "en": "5bfb0d75e2",
+      "auto": true
+    },
+    "gettingStarted:readingResults.records.w": {
+      "en": "712cd9af2d",
+      "auto": true
+    },
+    "gettingStarted:readingResults.records.ie": {
+      "en": "5ff1a9c504",
+      "auto": true
+    },
+    "gettingStarted:readingResults.records.p": {
+      "en": "05e76b8f88",
+      "auto": true
+    },
+    "gettingStarted:readingResults.records.g": {
+      "en": "9300560cd9",
+      "auto": true
+    },
+    "gettingStarted:readingResults.records.t": {
+      "en": "3831cb91d6",
+      "auto": true
+    },
+    "gettingStarted:readingResults.records.pr": {
+      "en": "a1d6bbbe1c",
+      "auto": true
+    },
+    "gettingStarted:readingResults.access.title": {
+      "en": "7f2e4b5aaa",
+      "auto": true
+    },
+    "gettingStarted:readingResults.access.body": {
+      "en": "d151c149d9",
+      "auto": true
+    },
+    "gettingStarted:readingResults.layers.title": {
+      "en": "502f5ff715",
+      "auto": true
+    },
+    "gettingStarted:readingResults.layers.body": {
+      "en": "40cf45403f",
+      "auto": true
+    },
+    "gettingStarted:readingResults.guide.intro": {
+      "en": "571661759d",
+      "auto": true
+    },
+    "gettingStarted:readingResults.guide.filters.body": {
+      "en": "a27e171da4",
+      "auto": true
+    },
+    "gettingStarted:readingResults.guide.sorting.title": {
+      "en": "0bb20fe928",
+      "auto": true
+    },
+    "gettingStarted:readingResults.guide.sorting.body": {
+      "en": "21a01cb116",
+      "auto": true
+    },
+    "gettingStarted:readingResults.guide.workVersion.body": {
+      "en": "34f69bf560",
+      "auto": true
+    },
+    "gettingStarted:readingResults.guide.viewer.body": {
+      "en": "6243cca2f8",
+      "auto": true
+    },
+    "gettingStarted:readingResults.guide.access.body": {
+      "en": "3c1f9c7b53",
+      "auto": true
+    },
+    "gettingStarted:recentAcquisitions.title": {
+      "en": "31e472814c",
+      "auto": true
+    },
+    "gettingStarted:recentAcquisitions.description": {
+      "en": "2a21275ce1",
+      "auto": true
+    },
+    "gettingStarted:recentAcquisitions.standfirst": {
+      "en": "4fa3d9c99e",
+      "auto": true
+    },
+    "gettingStarted:recentAcquisitions.cta": {
+      "en": "40940631f1",
+      "auto": true
+    },
+    "gettingStarted:recentAcquisitions.find.p1": {
+      "en": "3812c45b7e",
+      "auto": true
+    },
+    "gettingStarted:recentAcquisitions.find.p2": {
+      "en": "73e2509f4c",
+      "auto": true
+    },
+    "gettingStarted:recentAcquisitions.why.body": {
+      "en": "d01956cdf3",
+      "auto": true
+    },
+    "gettingStarted:recentAcquisitions.arrive.step1": {
+      "en": "60ff86160a",
+      "auto": true
+    },
+    "gettingStarted:recentAcquisitions.arrive.step2": {
+      "en": "781763440b",
+      "auto": true
+    },
+    "gettingStarted:recentAcquisitions.arrive.step3": {
+      "en": "759879509e",
+      "auto": true
+    },
+    "gettingStarted:recentAcquisitions.deeper.collections.body": {
+      "en": "45667e54c6",
+      "auto": true
+    },
+    "gettingStarted:recentAcquisitions.deeper.pali.body": {
+      "en": "9f21ff2a15",
+      "auto": true
+    },
+    "gettingStarted:recentAcquisitions.reading.intro": {
+      "en": "85aca1960e",
+      "auto": true
+    },
+    "gettingStarted:recentAcquisitions.reading.discovery.body": {
+      "en": "737df256a1",
+      "auto": true
+    },
+    "gettingStarted:recentAcquisitions.reading.backlog.title": {
+      "en": "89bfed0409",
+      "auto": true
+    },
+    "gettingStarted:recentAcquisitions.reading.backlog.body": {
+      "en": "4dbdaad9e8",
+      "auto": true
+    },
+    "gettingStarted:recentAcquisitions.reading.programs.body": {
+      "en": "169848e39f",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.title": {
+      "en": "66861a7456",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.description": {
+      "en": "ee43cfef8b",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.standfirst": {
+      "en": "71915709b0",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.cta": {
+      "en": "78f6c84cd5",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.find.p1": {
+      "en": "ef47b552b2",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.find.p2": {
+      "en": "212cfb75ee",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.find.p3": {
+      "en": "dde69035a2",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.why.body": {
+      "en": "1f795c01df",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.arrive.step1": {
+      "en": "0160f78b76",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.arrive.step2": {
+      "en": "8cda4224b5",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.arrive.step3": {
+      "en": "0e89bd1886",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.deeper.canon.body": {
+      "en": "a2edfe975c",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.deeper.schools.body": {
+      "en": "4d9894a4a8",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.deeper.people.body": {
+      "en": "5942ab303c",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.deeper.formats.body": {
+      "en": "84c1dcbe69",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.reading.intro": {
+      "en": "3141ae605a",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.reading.medical.body": {
+      "en": "6d3d602e09",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.reading.bon.body": {
+      "en": "3159b3fe17",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.reading.women.body": {
+      "en": "638f51e442",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.reading.mongolia.title": {
+      "en": "b0cb6892f1",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.reading.mongolia.body": {
+      "en": "e1bb4af8b0",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.reading.matho.body": {
+      "en": "8d6f56a8d3",
+      "auto": true
+    },
+    "gettingStarted:traditionTibetan.reading.martin.body": {
+      "en": "936d595a65",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.title": {
+      "en": "8ee3ec8bde",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.description": {
+      "en": "b9e09c9b4d",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.standfirst": {
+      "en": "a7af46045d",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.cta": {
+      "en": "c77340d923",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.find.p1": {
+      "en": "82310984eb",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.find.p2": {
+      "en": "8e4e68397a",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.why.body": {
+      "en": "52c3e9b93f",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.arrive.step1": {
+      "en": "0118b0c334",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.arrive.step2": {
+      "en": "bc216c25d4",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.arrive.step3": {
+      "en": "a3759741ec",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.deeper.collections.body": {
+      "en": "a204dd6f60",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.deeper.recent.body": {
+      "en": "5544e860f8",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.deeper.formats.body": {
+      "en": "32c94fac40",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.reading.intro": {
+      "en": "fe1c29d93f",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.reading.thailand.body": {
+      "en": "bba00f34c9",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.reading.gilt.body": {
+      "en": "380d0a9864",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.reading.cambodia.body": {
+      "en": "18300528e3",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.reading.caseStudy.title": {
+      "en": "deacd7fab6",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.reading.caseStudy.body": {
+      "en": "e196b42a78",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.reading.fpl.title": {
+      "en": "2e5fa81852",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.reading.fpl.body": {
+      "en": "10388fd1e3",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.reading.khmer.title": {
+      "en": "945c5ef569",
+      "auto": true
+    },
+    "gettingStarted:traditionPali.reading.khmer.body": {
+      "en": "6e82fb5a17",
+      "auto": true
+    },
+    "gettingStarted:traditionSanskrit.title": {
+      "en": "da4c8d12e9",
+      "auto": true
+    },
+    "gettingStarted:traditionSanskrit.description": {
+      "en": "dd240f7ecc",
+      "auto": true
+    },
+    "gettingStarted:traditionSanskrit.standfirst": {
+      "en": "0f81b2ec1b",
+      "auto": true
+    },
+    "gettingStarted:traditionSanskrit.cta": {
+      "en": "c23827e6fc",
+      "auto": true
+    },
+    "gettingStarted:traditionSanskrit.find.p1": {
+      "en": "486382069e",
+      "auto": true
+    },
+    "gettingStarted:traditionSanskrit.find.p2": {
+      "en": "f6c91287c1",
+      "auto": true
+    },
+    "gettingStarted:traditionSanskrit.why.body": {
+      "en": "3b0b607bad",
+      "auto": true
+    },
+    "gettingStarted:traditionSanskrit.arrive.step1": {
+      "en": "bd38f1072c",
+      "auto": true
+    },
+    "gettingStarted:traditionSanskrit.arrive.step2": {
+      "en": "2c3bf978dd",
+      "auto": true
+    },
+    "gettingStarted:traditionSanskrit.arrive.step3": {
+      "en": "ceef03e3be",
+      "auto": true
+    },
+    "gettingStarted:traditionSanskrit.deeper.tibetan.body": {
+      "en": "c2ba5e6182",
+      "auto": true
+    },
+    "gettingStarted:traditionSanskrit.deeper.canon.body": {
+      "en": "d8e3a27bcc",
+      "auto": true
+    },
+    "gettingStarted:traditionSanskrit.deeper.search.body": {
+      "en": "7045c0f179",
+      "auto": true
+    },
+    "gettingStarted:traditionSanskrit.reading.intro": {
+      "en": "e6edbcd12f",
+      "auto": true
+    },
+    "gettingStarted:traditionSanskrit.reading.nepal.title": {
+      "en": "54ff53d902",
+      "auto": true
+    },
+    "gettingStarted:traditionSanskrit.reading.nepal.body": {
+      "en": "566f3ee288",
+      "auto": true
+    },
+    "gettingStarted:traditionSanskrit.reading.dispatch.title": {
+      "en": "aa03694ad8",
+      "auto": true
+    },
+    "gettingStarted:traditionSanskrit.reading.dispatch.body": {
+      "en": "09c9837a5c",
+      "auto": true
+    },
+    "gettingStarted:traditionSanskrit.reading.matho.body": {
+      "en": "fbd17d4e8f",
+      "auto": true
+    },
+    "gettingStarted:traditionChinese.title": {
+      "en": "f142067245",
+      "auto": true
+    },
+    "gettingStarted:traditionChinese.description": {
+      "en": "c696e2fd68",
+      "auto": true
+    },
+    "gettingStarted:traditionChinese.standfirst": {
+      "en": "00905cd979",
+      "auto": true
+    },
+    "gettingStarted:traditionChinese.cta": {
+      "en": "edbae1aa31",
+      "auto": true
+    },
+    "gettingStarted:traditionChinese.find.p1": {
+      "en": "837d9529cb",
+      "auto": true
+    },
+    "gettingStarted:traditionChinese.find.p2": {
+      "en": "059ef9916a",
+      "auto": true
+    },
+    "gettingStarted:traditionChinese.why.body": {
+      "en": "30ab00400a",
+      "auto": true
+    },
+    "gettingStarted:traditionChinese.arrive.step1": {
+      "en": "97b22eba36",
+      "auto": true
+    },
+    "gettingStarted:traditionChinese.arrive.step2": {
+      "en": "33d7cdc1b3",
+      "auto": true
+    },
+    "gettingStarted:traditionChinese.arrive.step3": {
+      "en": "a4aa9deaa9",
+      "auto": true
+    },
+    "gettingStarted:traditionChinese.deeper.canon.body": {
+      "en": "2f4957122d",
+      "auto": true
+    },
+    "gettingStarted:traditionChinese.deeper.search.body": {
+      "en": "424e966b62",
+      "auto": true
+    },
+    "gettingStarted:traditionChinese.reading.intro": {
+      "en": "a9bfa1b616",
+      "auto": true
+    },
+    "gettingStarted:traditionChinese.reading.china.title": {
+      "en": "86399acdd1",
+      "auto": true
+    },
+    "gettingStarted:traditionChinese.reading.china.body": {
+      "en": "82da6433b8",
+      "auto": true
+    },
+    "gettingStarted:traditionChinese.reading.programs.body": {
+      "en": "dde01da9d6",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.title": {
+      "en": "7d39becbd7",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.description": {
+      "en": "e9e8e7e694",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.standfirst": {
+      "en": "11c8aa2d12",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.ctaKangyur": {
+      "en": "5180bff831",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.ctaTengyur": {
+      "en": "1393f9199b",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.find.p1": {
+      "en": "7e15e8bae3",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.find.p2": {
+      "en": "0d7aca4844",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.why.body": {
+      "en": "b020643757",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.arrive.step1": {
+      "en": "5111e2be20",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.arrive.step2": {
+      "en": "ac33767f0d",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.arrive.step3": {
+      "en": "97ebc7895b",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.deeper.derge.title": {
+      "en": "0ad02ea91f",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.deeper.derge.body": {
+      "en": "66e2dc7e07",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.deeper.schools.body": {
+      "en": "27dd71d6a4",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.deeper.formats.body": {
+      "en": "289b03ad4c",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.reading.intro": {
+      "en": "8063b27b28",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.reading.ragya.title": {
+      "en": "71f97619dd",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.reading.ragya.body": {
+      "en": "e4fab6fad0",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.reading.woodblock.body": {
+      "en": "13505af9d8",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.reading.rockhill.title": {
+      "en": "bd6b5f3111",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.reading.rockhill.body": {
+      "en": "2cdce62666",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.reading.ablaikit.title": {
+      "en": "eab9db2a04",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.reading.ablaikit.body": {
+      "en": "6b616bb643",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.reading.vienna.title": {
+      "en": "58091c6dd1",
+      "auto": true
+    },
+    "gettingStarted:tibetanCanon.reading.vienna.body": {
+      "en": "69bfc5f038",
+      "auto": true
+    },
+    "gettingStarted:schools.title": {
+      "en": "2152090b06",
+      "auto": true
+    },
+    "gettingStarted:schools.description": {
+      "en": "4798baa022",
+      "auto": true
+    },
+    "gettingStarted:schools.standfirst": {
+      "en": "652eb8a08d",
+      "auto": true
+    },
+    "gettingStarted:schools.selected.title": {
+      "en": "a4e08d0605",
+      "auto": true
+    },
+    "gettingStarted:schools.selected.body": {
+      "en": "21b2d70d81",
+      "auto": true
+    },
+    "gettingStarted:schools.arriveSelected.title": {
+      "en": "9879eba3a9",
+      "auto": true
+    },
+    "gettingStarted:schools.arriveSelected.step1": {
+      "en": "9826b79c30",
+      "auto": true
+    },
+    "gettingStarted:schools.arriveSelected.step2": {
+      "en": "139193aee2",
+      "auto": true
+    },
+    "gettingStarted:schools.arriveSelected.step3": {
+      "en": "4e818f7353",
+      "auto": true
+    },
+    "gettingStarted:schools.choose.title": {
+      "en": "5ba202f3cd",
+      "auto": true
+    },
+    "gettingStarted:schools.choose.intro": {
+      "en": "9f9d315b3d",
+      "auto": true
+    },
+    "gettingStarted:schools.choose.bon.title": {
+      "en": "b609fa1cf2",
+      "auto": true
+    },
+    "gettingStarted:schools.choose.bon.body": {
+      "en": "fafbd9fcd3",
+      "auto": true
+    },
+    "gettingStarted:schools.choose.nyingma.body": {
+      "en": "7e723212a4",
+      "auto": true
+    },
+    "gettingStarted:schools.choose.geluk.body": {
+      "en": "881d7bbe5a",
+      "auto": true
+    },
+    "gettingStarted:schools.choose.kagyu.body": {
+      "en": "3978efd245",
+      "auto": true
+    },
+    "gettingStarted:schools.choose.sakya.body": {
+      "en": "fb9c60314b",
+      "auto": true
+    },
+    "gettingStarted:schools.choose.jonang.body": {
+      "en": "a96cefff77",
+      "auto": true
+    },
+    "gettingStarted:schools.choose.rime.title": {
+      "en": "09fa581236",
+      "auto": true
+    },
+    "gettingStarted:schools.choose.rime.body": {
+      "en": "514fe6eb75",
+      "auto": true
+    },
+    "gettingStarted:schools.choose.kadam.body": {
+      "en": "f5cf25bef0",
+      "auto": true
+    },
+    "gettingStarted:schools.choose.shije.body": {
+      "en": "fc527fc00f",
+      "auto": true
+    },
+    "gettingStarted:schools.choose.poetry.body": {
+      "en": "4899e5aa8c",
+      "auto": true
+    },
+    "gettingStarted:schools.choose.history.body": {
+      "en": "0be1f4f376",
+      "auto": true
+    },
+    "gettingStarted:schools.choose.karchak.body": {
+      "en": "789f24d565",
+      "auto": true
+    },
+    "gettingStarted:schools.arrive.step1": {
+      "en": "b265f3d335",
+      "auto": true
+    },
+    "gettingStarted:schools.arrive.step2": {
+      "en": "0104d3649c",
+      "auto": true
+    },
+    "gettingStarted:schools.arrive.step3": {
+      "en": "41e824096c",
+      "auto": true
+    },
+    "gettingStarted:schools.deeper.canon.body": {
+      "en": "6183be3602",
+      "auto": true
+    },
+    "gettingStarted:schools.deeper.people.body": {
+      "en": "916e321eec",
+      "auto": true
+    },
+    "gettingStarted:schools.reading.intro": {
+      "en": "973a7dcc35",
+      "auto": true
+    },
+    "gettingStarted:schools.reading.nyingma.title": {
+      "en": "bb1ae501e9",
+      "auto": true
+    },
+    "gettingStarted:schools.reading.nyingma.body": {
+      "en": "4cf30ad56a",
+      "auto": true
+    },
+    "gettingStarted:schools.reading.kama.title": {
+      "en": "70a0b47048",
+      "auto": true
+    },
+    "gettingStarted:schools.reading.kama.body": {
+      "en": "3f309380ea",
+      "auto": true
+    },
+    "gettingStarted:schools.reading.kagyu.title": {
+      "en": "48b088b2ea",
+      "auto": true
+    },
+    "gettingStarted:schools.reading.kagyu.body": {
+      "en": "e25f307b31",
+      "auto": true
+    },
+    "gettingStarted:schools.reading.karmaPakshi.title": {
+      "en": "2cd9baddb7",
+      "auto": true
+    },
+    "gettingStarted:schools.reading.karmaPakshi.body": {
+      "en": "9d94f436bc",
+      "auto": true
+    },
+    "gettingStarted:schools.reading.bon.body": {
+      "en": "c6cff4745c",
+      "auto": true
+    },
+    "gettingStarted:schools.reading.tulku.body": {
+      "en": "6169a10bdc",
+      "auto": true
+    },
+    "gettingStarted:collections.title": {
+      "en": "4bbb632f02",
+      "auto": true
+    },
+    "gettingStarted:collections.description": {
+      "en": "f95e807dc6",
+      "auto": true
+    },
+    "gettingStarted:collections.standfirst": {
+      "en": "90c5259158",
+      "auto": true
+    },
+    "gettingStarted:collections.cta": {
+      "en": "14bb821503",
+      "auto": true
+    },
+    "gettingStarted:collections.find.p1": {
+      "en": "2a483c2029",
+      "auto": true
+    },
+    "gettingStarted:collections.find.p2": {
+      "en": "72a3f97c82",
+      "auto": true
+    },
+    "gettingStarted:collections.why.body": {
+      "en": "c1cc604b7c",
+      "auto": true
+    },
+    "gettingStarted:collections.arrive.step1": {
+      "en": "b363559bf8",
+      "auto": true
+    },
+    "gettingStarted:collections.arrive.step2": {
+      "en": "7ff19f7285",
+      "auto": true
+    },
+    "gettingStarted:collections.arrive.step3": {
+      "en": "25ea3eb79b",
+      "auto": true
+    },
+    "gettingStarted:collections.deeper.pl480.body": {
+      "en": "5380b560ea",
+      "auto": true
+    },
+    "gettingStarted:collections.deeper.recent.body": {
+      "en": "a28ac3ba6a",
+      "auto": true
+    },
+    "gettingStarted:collections.deeper.places.body": {
+      "en": "e50214061f",
+      "auto": true
+    },
+    "gettingStarted:collections.reading.intro": {
+      "en": "5e24ef0e56",
+      "auto": true
+    },
+    "gettingStarted:collections.reading.dharmaJewels.title": {
+      "en": "0f5b4296ad",
+      "auto": true
+    },
+    "gettingStarted:collections.reading.dharmaJewels.body": {
+      "en": "48c42fea6f",
+      "auto": true
+    },
+    "gettingStarted:collections.reading.india.title": {
+      "en": "35a6e4c6db",
+      "auto": true
+    },
+    "gettingStarted:collections.reading.india.body": {
+      "en": "a5c4fea534",
+      "auto": true
+    },
+    "gettingStarted:collections.reading.mongolia.title": {
+      "en": "5f80278f71",
+      "auto": true
+    },
+    "gettingStarted:collections.reading.mongolia.body": {
+      "en": "26e75d340b",
+      "auto": true
+    },
+    "gettingStarted:collections.reading.thailand.body": {
+      "en": "9257d2ca85",
+      "auto": true
+    },
+    "gettingStarted:collections.reading.discovery.body": {
+      "en": "09acf1a31d",
+      "auto": true
+    },
+    "gettingStarted:collections.reading.programs.body": {
+      "en": "408b63b121",
+      "auto": true
+    },
+    "gettingStarted:pl480.title": {
+      "en": "4bda3417db",
+      "auto": true
+    },
+    "gettingStarted:pl480.description": {
+      "en": "34c23ef9d5",
+      "auto": true
+    },
+    "gettingStarted:pl480.standfirst": {
+      "en": "380200b3b1",
+      "auto": true
+    },
+    "gettingStarted:pl480.cta": {
+      "en": "9a7c4b0c7c",
+      "auto": true
+    },
+    "gettingStarted:pl480.find.p1": {
+      "en": "57bf15eecd",
+      "auto": true
+    },
+    "gettingStarted:pl480.find.p2": {
+      "en": "02ddcb94ee",
+      "auto": true
+    },
+    "gettingStarted:pl480.find.p3": {
+      "en": "01efc6e328",
+      "auto": true
+    },
+    "gettingStarted:pl480.find.p4": {
+      "en": "5e9518859f",
+      "auto": true
+    },
+    "gettingStarted:pl480.why.body": {
+      "en": "0d80919a5b",
+      "auto": true
+    },
+    "gettingStarted:pl480.arrive.step1": {
+      "en": "52062f8738",
+      "auto": true
+    },
+    "gettingStarted:pl480.arrive.step2": {
+      "en": "040fbc391f",
+      "auto": true
+    },
+    "gettingStarted:pl480.arrive.step3": {
+      "en": "a6ce516a17",
+      "auto": true
+    },
+    "gettingStarted:pl480.deeper.trust.title": {
+      "en": "a6e4ab6be4",
+      "auto": true
+    },
+    "gettingStarted:pl480.deeper.trust.body": {
+      "en": "67da760e46",
+      "auto": true
+    },
+    "gettingStarted:pl480.deeper.collections.title": {
+      "en": "8bde9cd47b",
+      "auto": true
+    },
+    "gettingStarted:pl480.deeper.collections.body": {
+      "en": "37cd6a04dd",
+      "auto": true
+    },
+    "gettingStarted:pl480.deeper.tibetan.body": {
+      "en": "29bb6d9b9e",
+      "auto": true
+    },
+    "gettingStarted:pl480.gene.title": {
+      "en": "d4a06d3f5f",
+      "auto": true
+    },
+    "gettingStarted:pl480.gene.intro": {
+      "en": "1267b6e2e4",
+      "auto": true
+    },
+    "gettingStarted:pl480.gene.smith.title": {
+      "en": "8d90559cca",
+      "auto": true
+    },
+    "gettingStarted:pl480.gene.smith.body": {
+      "en": "e825759a7f",
+      "auto": true
+    },
+    "gettingStarted:pl480.gene.remembering.title": {
+      "en": "c6def1fa64",
+      "auto": true
+    },
+    "gettingStarted:pl480.gene.remembering.body": {
+      "en": "4fc51b604d",
+      "auto": true
+    },
+    "gettingStarted:pl480.gene.deshung.title": {
+      "en": "7c37990d28",
+      "auto": true
+    },
+    "gettingStarted:pl480.gene.deshung.body": {
+      "en": "0c68e8146d",
+      "auto": true
+    },
+    "gettingStarted:pl480.gene.lotus.title": {
+      "en": "9bce8cb84f",
+      "auto": true
+    },
+    "gettingStarted:pl480.gene.lotus.body": {
+      "en": "76d9fa5aa3",
+      "auto": true
+    },
+    "gettingStarted:pl480.gene.personal.title": {
+      "en": "29dace9681",
+      "auto": true
+    },
+    "gettingStarted:pl480.gene.personal.body": {
+      "en": "ce8855459e",
+      "auto": true
+    },
+    "gettingStarted:pl480.gene.access.body": {
+      "en": "bb8de43bf3",
+      "auto": true
+    },
+    "gettingStarted:people.title": {
+      "en": "b37554f695",
+      "auto": true
+    },
+    "gettingStarted:people.description": {
+      "en": "a16610ac5c",
+      "auto": true
+    },
+    "gettingStarted:people.standfirst": {
+      "en": "7b49d62110",
+      "auto": true
+    },
+    "gettingStarted:people.cta": {
+      "en": "c265687925",
+      "auto": true
+    },
+    "gettingStarted:people.find.p1": {
+      "en": "7099048182",
+      "auto": true
+    },
+    "gettingStarted:people.find.p2": {
+      "en": "4324e42780",
+      "auto": true
+    },
+    "gettingStarted:people.why.body": {
+      "en": "577b6b54ae",
+      "auto": true
+    },
+    "gettingStarted:people.arrive.step1": {
+      "en": "15716a118e",
+      "auto": true
+    },
+    "gettingStarted:people.arrive.step2": {
+      "en": "b726c31d6c",
+      "auto": true
+    },
+    "gettingStarted:people.arrive.step3": {
+      "en": "8e0330fee8",
+      "auto": true
+    },
+    "gettingStarted:people.deeper.tsongkhapa.title": {
+      "en": "0b537915c0",
+      "auto": true
+    },
+    "gettingStarted:people.deeper.tsongkhapa.body": {
+      "en": "9a1ad592fc",
+      "auto": true
+    },
+    "gettingStarted:people.deeper.schools.title": {
+      "en": "c810436c90",
+      "auto": true
+    },
+    "gettingStarted:people.deeper.schools.body": {
+      "en": "74bed35761",
+      "auto": true
+    },
+    "gettingStarted:people.deeper.search.body": {
+      "en": "65b965468b",
+      "auto": true
+    },
+    "gettingStarted:people.reading.intro": {
+      "en": "24573dfd97",
+      "auto": true
+    },
+    "gettingStarted:people.reading.lotsawa.title": {
+      "en": "1d4cb1e9d9",
+      "auto": true
+    },
+    "gettingStarted:people.reading.lotsawa.body": {
+      "en": "c88b89d1ef",
+      "auto": true
+    },
+    "gettingStarted:people.reading.authors.title": {
+      "en": "d70c578775",
+      "auto": true
+    },
+    "gettingStarted:people.reading.authors.body": {
+      "en": "c77605f67a",
+      "auto": true
+    },
+    "gettingStarted:people.reading.tulku.body": {
+      "en": "38bb1e184c",
+      "auto": true
+    },
+    "gettingStarted:people.reading.women.title": {
+      "en": "1b935ed3a8",
+      "auto": true
+    },
+    "gettingStarted:people.reading.women.body": {
+      "en": "98ad8318a5",
+      "auto": true
+    },
+    "gettingStarted:people.reading.bodKhepa.title": {
+      "en": "70ffa60062",
+      "auto": true
+    },
+    "gettingStarted:people.reading.bodKhepa.body": {
+      "en": "c4731f304c",
+      "auto": true
+    },
+    "gettingStarted:places.title": {
+      "en": "0cd3597453",
+      "auto": true
+    },
+    "gettingStarted:places.description": {
+      "en": "816cf6561a",
+      "auto": true
+    },
+    "gettingStarted:places.standfirst": {
+      "en": "a469cf054f",
+      "auto": true
+    },
+    "gettingStarted:places.cta": {
+      "en": "d70e985282",
+      "auto": true
+    },
+    "gettingStarted:places.find.p1": {
+      "en": "1f0575e42f",
+      "auto": true
+    },
+    "gettingStarted:places.find.p2": {
+      "en": "d6b0f0ec5b",
+      "auto": true
+    },
+    "gettingStarted:places.why.body": {
+      "en": "08967200e6",
+      "auto": true
+    },
+    "gettingStarted:places.arrive.step1": {
+      "en": "b8cfc17895",
+      "auto": true
+    },
+    "gettingStarted:places.arrive.step2": {
+      "en": "c259050eca",
+      "auto": true
+    },
+    "gettingStarted:places.arrive.step3": {
+      "en": "07f9ee6e25",
+      "auto": true
+    },
+    "gettingStarted:places.deeper.formats.body": {
+      "en": "a45fa89318",
+      "auto": true
+    },
+    "gettingStarted:places.deeper.collections.body": {
+      "en": "9235f5fce8",
+      "auto": true
+    },
+    "gettingStarted:places.deeper.people.body": {
+      "en": "1e192b061a",
+      "auto": true
+    },
+    "gettingStarted:places.reading.intro": {
+      "en": "1ac6ca677a",
+      "auto": true
+    },
+    "gettingStarted:places.reading.inner.title": {
+      "en": "23a025923e",
+      "auto": true
+    },
+    "gettingStarted:places.reading.inner.body": {
+      "en": "3fdd3d2bd6",
+      "auto": true
+    },
+    "gettingStarted:places.reading.derge.body": {
+      "en": "84acfa6a1e",
+      "auto": true
+    },
+    "gettingStarted:places.reading.lamyig.body": {
+      "en": "e2ba82fc5c",
+      "auto": true
+    },
+    "gettingStarted:places.reading.cambodia.body": {
+      "en": "9eb4b08031",
+      "auto": true
+    },
+    "gettingStarted:topics.title": {
+      "en": "07e4f9c278",
+      "auto": true
+    },
+    "gettingStarted:topics.description": {
+      "en": "4a679b38fa",
+      "auto": true
+    },
+    "gettingStarted:topics.standfirst": {
+      "en": "2935433fda",
+      "auto": true
+    },
+    "gettingStarted:topics.cta": {
+      "en": "773abd9cbd",
+      "auto": true
+    },
+    "gettingStarted:topics.find.p1": {
+      "en": "bffd9a2b7c",
+      "auto": true
+    },
+    "gettingStarted:topics.find.p2": {
+      "en": "7f7625fcb0",
+      "auto": true
+    },
+    "gettingStarted:topics.why.body": {
+      "en": "23f5d57d1e",
+      "auto": true
+    },
+    "gettingStarted:topics.arrive.step1": {
+      "en": "8f00f9206b",
+      "auto": true
+    },
+    "gettingStarted:topics.arrive.step2": {
+      "en": "14f61b0ff2",
+      "auto": true
+    },
+    "gettingStarted:topics.arrive.step3": {
+      "en": "df2602f703",
+      "auto": true
+    },
+    "gettingStarted:topics.deeper.search.body": {
+      "en": "d15936c390",
+      "auto": true
+    },
+    "gettingStarted:topics.deeper.schools.body": {
+      "en": "6003a532c8",
+      "auto": true
+    },
+    "gettingStarted:topics.further.intro": {
+      "en": "850a1283a7",
+      "auto": true
+    },
+    "gettingStarted:topics.further.medical.body": {
+      "en": "c93c1f8578",
+      "auto": true
+    },
+    "gettingStarted:topics.further.lamyig.body": {
+      "en": "da9c17268f",
+      "auto": true
+    },
+    "gettingStarted:topics.further.histories.body": {
+      "en": "cb231f53f2",
+      "auto": true
+    },
+    "gettingStarted:topics.further.women.body": {
+      "en": "b61d6a6bab",
+      "auto": true
+    },
+    "gettingStarted:topics.further.poetry.title": {
+      "en": "ac1417cddd",
+      "auto": true
+    },
+    "gettingStarted:topics.further.poetry.body": {
+      "en": "b45fc5edfb",
+      "auto": true
+    },
+    "gettingStarted:formats.title": {
+      "en": "3d45ff75f3",
+      "auto": true
+    },
+    "gettingStarted:formats.description": {
+      "en": "a94110ac75",
+      "auto": true
+    },
+    "gettingStarted:formats.standfirst": {
+      "en": "eaba9d4d24",
+      "auto": true
+    },
+    "gettingStarted:formats.cta": {
+      "en": "866290b301",
+      "auto": true
+    },
+    "gettingStarted:formats.find.p1": {
+      "en": "f7ae8e479e",
+      "auto": true
+    },
+    "gettingStarted:formats.find.manuscripts.title": {
+      "en": "975ac656c6",
+      "auto": true
+    },
+    "gettingStarted:formats.find.manuscripts.body": {
+      "en": "516f3796c7",
+      "auto": true
+    },
+    "gettingStarted:formats.find.manuscripts.cta": {
+      "en": "cc5ae7e025",
+      "auto": true
+    },
+    "gettingStarted:formats.find.woodblock.title": {
+      "en": "c7399b1376",
+      "auto": true
+    },
+    "gettingStarted:formats.find.woodblock.body": {
+      "en": "a319b0ef9e",
+      "auto": true
+    },
+    "gettingStarted:formats.find.woodblock.cta": {
+      "en": "81c4725f02",
+      "auto": true
+    },
+    "gettingStarted:formats.find.modern.title": {
+      "en": "0576f09d2f",
+      "auto": true
+    },
+    "gettingStarted:formats.find.modern.body": {
+      "en": "b6324d4d4d",
+      "auto": true
+    },
+    "gettingStarted:formats.find.modern.cta": {
+      "en": "2078e026fe",
+      "auto": true
+    },
+    "gettingStarted:formats.why.body": {
+      "en": "bc72d73012",
+      "auto": true
+    },
+    "gettingStarted:formats.arrive.step1": {
+      "en": "bbc9b13c10",
+      "auto": true
+    },
+    "gettingStarted:formats.arrive.step2": {
+      "en": "c885cf7dbb",
+      "auto": true
+    },
+    "gettingStarted:formats.arrive.step3": {
+      "en": "7b91063ce1",
+      "auto": true
+    },
+    "gettingStarted:formats.deeper.places.body": {
+      "en": "4152d88707",
+      "auto": true
+    },
+    "gettingStarted:formats.deeper.canon.body": {
+      "en": "250285da2c",
+      "auto": true
+    },
+    "gettingStarted:formats.deeper.pl480.body": {
+      "en": "0177c238c2",
+      "auto": true
+    },
+    "gettingStarted:formats.further.intro": {
+      "en": "1b576707f4",
+      "auto": true
+    },
+    "gettingStarted:formats.further.gilt.body": {
+      "en": "ab1289c7cc",
+      "auto": true
+    },
+    "gettingStarted:formats.further.woodblock.body": {
+      "en": "236ee6868f",
+      "auto": true
+    },
+    "gettingStarted:formats.further.derge.body": {
+      "en": "c947a6da0b",
+      "auto": true
+    },
+    "gettingStarted:formats.further.matho.body": {
+      "en": "9382a69a4f",
+      "auto": true
+    },
+    "gettingStarted:formats.further.typewriter.title": {
+      "en": "b63eadd27a",
+      "auto": true
+    },
+    "gettingStarted:formats.further.typewriter.body": {
+      "en": "901d3f47ee",
+      "auto": true
+    },
+    "gettingStarted:etexts.title": {
+      "en": "d6975ab32e",
+      "auto": true
+    },
+    "gettingStarted:etexts.description": {
+      "en": "86b93fd394",
+      "auto": true
+    },
+    "gettingStarted:etexts.standfirst": {
+      "en": "fcaed8368d",
+      "auto": true
+    },
+    "gettingStarted:etexts.cta": {
+      "en": "e15684595d",
+      "auto": true
+    },
+    "gettingStarted:etexts.find.p1": {
+      "en": "1e283c6147",
+      "auto": true
+    },
+    "gettingStarted:etexts.find.p2": {
+      "en": "ec64ebfd78",
+      "auto": true
+    },
+    "gettingStarted:etexts.find.p3": {
+      "en": "aa64f256e5",
+      "auto": true
+    },
+    "gettingStarted:etexts.why.body": {
+      "en": "440bf0af40",
+      "auto": true
+    },
+    "gettingStarted:etexts.arrive.step1": {
+      "en": "ac4888d907",
+      "auto": true
+    },
+    "gettingStarted:etexts.arrive.step2": {
+      "en": "e4e445b911",
+      "auto": true
+    },
+    "gettingStarted:etexts.arrive.step3": {
+      "en": "b1d6a85b43",
+      "auto": true
+    },
+    "gettingStarted:etexts.deeper.search.body": {
+      "en": "402be783cb",
+      "auto": true
+    },
+    "gettingStarted:etexts.deeper.viewer.body": {
+      "en": "1063bae61c",
+      "auto": true
+    },
+    "gettingStarted:etexts.further.intro": {
+      "en": "5e3d7c6909",
+      "auto": true
+    },
+    "gettingStarted:etexts.further.ocr.title": {
+      "en": "b8f2fbae2b",
+      "auto": true
+    },
+    "gettingStarted:etexts.further.ocr.body": {
+      "en": "6a5a7146ba",
+      "auto": true
+    },
+    "gettingStarted:etexts.further.app.title": {
+      "en": "5400a924b6",
+      "auto": true
+    },
+    "gettingStarted:etexts.further.app.body": {
+      "en": "5dafb0be93",
+      "auto": true
+    },
+    "gettingStarted:etexts.further.ai.title": {
+      "en": "f1ba7f3bcc",
+      "auto": true
+    },
+    "gettingStarted:etexts.further.ai.body": {
+      "en": "f6da342f97",
+      "auto": true
+    },
+    "exhibition:common.documentTitle": {
+      "en": "bf0639f4fc",
+      "auto": true
+    },
+    "exhibition:common.image": {
+      "en": "a112e28870",
+      "auto": true
+    },
+    "exhibition:common.allImages": {
+      "en": "e43d9a848c",
+      "auto": true
+    },
+    "exhibition:common.next": {
+      "en": "edde0c3c9c",
+      "auto": true
+    },
+    "exhibition:common.previous": {
+      "en": "6e0acd0f3b",
+      "auto": true
+    },
+    "exhibition:common.chapter3": {
+      "en": "0880014314",
+      "auto": true
+    },
+    "exhibition:common.chapter4": {
+      "en": "6deec8afaa",
+      "auto": true
+    },
+    "exhibition:common.enterChapter3": {
+      "en": "7bcc3afe1c",
+      "auto": true
+    },
+    "exhibition:common.enterChapter4": {
+      "en": "6985c66701",
+      "auto": true
+    },
+    "exhibition:common.photo2017": {
+      "en": "ef6431424e",
+      "auto": true
+    },
+    "exhibition:common.photo2018": {
+      "en": "0bc5d571ea",
+      "auto": true
+    },
+    "exhibition:common.teamAlt": {
+      "en": "b6e572f0b9",
+      "auto": true
+    },
+    "exhibition:common.scanningStationAlt": {
+      "en": "302d02f3a3",
+      "auto": true
+    },
+    "exhibition:entry.hero.alt": {
+      "en": "602a53acab",
+      "auto": true
+    },
+    "exhibition:entry.hero.kicker": {
+      "en": "ccd67a190f",
+      "auto": true
+    },
+    "exhibition:entry.hero.standfirst": {
+      "en": "d86f9a3e98",
+      "auto": true
+    },
+    "exhibition:entry.facts.online.value": {
+      "en": "6863ded0ff",
+      "auto": true
+    },
+    "exhibition:entry.facts.online.label": {
+      "en": "49bb85a03e",
+      "auto": true
+    },
+    "exhibition:entry.facts.library.value": {
+      "en": "5143e3a5c8",
+      "auto": true
+    },
+    "exhibition:entry.facts.library.label": {
+      "en": "23947a5a9c",
+      "auto": true
+    },
+    "exhibition:entry.facts.period.value": {
+      "en": "50c227f357",
+      "auto": true
+    },
+    "exhibition:entry.facts.period.label": {
+      "en": "0901a9b733",
+      "auto": true
+    },
+    "exhibition:entry.facts.held.value": {
+      "en": "c3af403256",
+      "auto": true
+    },
+    "exhibition:entry.facts.held.label": {
+      "en": "6a494b98cd",
+      "auto": true
+    },
+    "exhibition:entry.sequence.img1.alt": {
+      "en": "e2cc14e0ee",
+      "auto": true
+    },
+    "exhibition:entry.sequence.img1.caption": {
+      "en": "7d2aa3d8d6",
+      "auto": true
+    },
+    "exhibition:entry.sequence.img2.alt": {
+      "en": "1c34bbcb52",
+      "auto": true
+    },
+    "exhibition:entry.sequence.img2.caption": {
+      "en": "11da38bd0b",
+      "auto": true
+    },
+    "exhibition:entry.sequence.img3.alt": {
+      "en": "1cc0d86e4e",
+      "auto": true
+    },
+    "exhibition:entry.sequence.img3.caption": {
+      "en": "9fd72b1826",
+      "auto": true
+    },
+    "exhibition:entry.sequence.img4.alt": {
+      "en": "685a5efc66",
+      "auto": true
+    },
+    "exhibition:entry.sequence.img4.caption": {
+      "en": "fcc9ca6af6",
+      "auto": true
+    },
+    "exhibition:entry.note.eyebrow": {
+      "en": "cc3af43d9f",
+      "auto": true
+    },
+    "exhibition:entry.note.lede": {
+      "en": "a6a0e1c27a",
+      "auto": true
+    },
+    "exhibition:entry.note.p1": {
+      "en": "8f42d90a0a",
+      "auto": true
+    },
+    "exhibition:entry.note.p2": {
+      "en": "4abf1e8861",
+      "auto": true
+    },
+    "exhibition:entry.note.p3": {
+      "en": "7389adee38",
+      "auto": true
+    },
+    "exhibition:entry.note.p4": {
+      "en": "fca05f5c29",
+      "auto": true
+    },
+    "exhibition:entry.credits.collection.label": {
+      "en": "30c54a96f8",
+      "auto": true
+    },
+    "exhibition:entry.credits.collection.value": {
+      "en": "2603132e7b",
+      "auto": true
+    },
+    "exhibition:entry.credits.digitization.label": {
+      "en": "a462320120",
+      "auto": true
+    },
+    "exhibition:entry.credits.digitization.value": {
+      "en": "339289e432",
+      "auto": true
+    },
+    "exhibition:entry.credits.funding.label": {
+      "en": "6ff171c667",
+      "auto": true
+    },
+    "exhibition:entry.credits.funding.value": {
+      "en": "b7bc8dfb56",
+      "auto": true
+    },
+    "exhibition:entry.credits.objects.label": {
+      "en": "c7488c7d9e",
+      "auto": true
+    },
+    "exhibition:entry.credits.objects.value": {
+      "en": "6359bb4867",
+      "auto": true
+    },
+    "exhibition:entry.credits.footnote": {
+      "en": "7aded753e8",
+      "auto": true
+    },
+    "exhibition:entry.chapters.making.title": {
+      "en": "3ff187e441",
+      "auto": true
+    },
+    "exhibition:entry.chapters.making.blurb": {
+      "en": "76d23c6e8a",
+      "auto": true
+    },
+    "exhibition:entry.chapters.plates.title": {
+      "en": "41dd1acb5f",
+      "auto": true
+    },
+    "exhibition:entry.chapters.plates.blurb": {
+      "en": "fd8b8640a7",
+      "auto": true
+    },
+    "exhibition:entry.chapters.pali.title": {
+      "en": "a452059e3a",
+      "auto": true
+    },
+    "exhibition:entry.chapters.pali.blurb": {
+      "en": "397a2e64fa",
+      "auto": true
+    },
+    "exhibition:entry.chapters.skilling.title": {
+      "en": "b2be77c8d4",
+      "auto": true
+    },
+    "exhibition:entry.chapters.skilling.blurb": {
+      "en": "d08ec9a2c3",
+      "auto": true
+    },
+    "exhibition:entry.making.eyebrow": {
+      "en": "6aa70dea7c",
+      "auto": true
+    },
+    "exhibition:entry.making.title": {
+      "en": "3ff187e441",
+      "auto": true
+    },
+    "exhibition:entry.making.p1": {
+      "en": "9a8cecd80d",
+      "auto": true
+    },
+    "exhibition:entry.making.p2": {
+      "en": "98bc2ad0b2",
+      "auto": true
+    },
+    "exhibition:entry.making.materials.gilded": {
+      "en": "260f964d10",
+      "auto": true
+    },
+    "exhibition:entry.making.materials.redLacquer": {
+      "en": "e5ccbf5348",
+      "auto": true
+    },
+    "exhibition:entry.making.materials.vermilion": {
+      "en": "62a6959d44",
+      "auto": true
+    },
+    "exhibition:entry.making.materials.teak": {
+      "en": "d0f72aea87",
+      "auto": true
+    },
+    "exhibition:entry.making.materials.printedCotton": {
+      "en": "84b95b207e",
+      "auto": true
+    },
+    "exhibition:entry.making.materials.cottonRibbon": {
+      "en": "3fbe366a4b",
+      "auto": true
+    },
+    "exhibition:entry.making.materials.silkRibbon": {
+      "en": "4efc1769aa",
+      "auto": true
+    },
+    "exhibition:entry.making.materials.thayo": {
+      "en": "c00b811615",
+      "auto": true
+    },
+    "exhibition:entry.making.figure.alt": {
+      "en": "6511f1e3e0",
+      "auto": true
+    },
+    "exhibition:entry.making.figure.caption": {
+      "en": "99148055d8",
+      "auto": true
+    },
+    "exhibition:entry.quote.text": {
+      "en": "4e76df5cbe",
+      "auto": true
+    },
+    "exhibition:entry.quote.source": {
+      "en": "8892d3f091",
+      "auto": true
+    },
+    "exhibition:entry.closer.eyebrow": {
+      "en": "aa5e2252ea",
+      "auto": true
+    },
+    "exhibition:entry.closer.title": {
+      "en": "25178e1b07",
+      "auto": true
+    },
+    "exhibition:entry.closer.object": {
+      "en": "04da5fdb4a",
+      "auto": true
+    },
+    "exhibition:entry.closer.alt": {
+      "en": "8d3e4b6974",
+      "auto": true
+    },
+    "exhibition:entry.closer.hotspots.stringHole.title": {
+      "en": "d860df5cce",
+      "auto": true
+    },
+    "exhibition:entry.closer.hotspots.stringHole.text": {
+      "en": "5037aef116",
+      "auto": true
+    },
+    "exhibition:entry.closer.hotspots.script.title": {
+      "en": "01fb5de587",
+      "auto": true
+    },
+    "exhibition:entry.closer.hotspots.script.text": {
+      "en": "201cfc09e2",
+      "auto": true
+    },
+    "exhibition:entry.closer.hotspots.unwrittenEnd.title": {
+      "en": "2aee2d8b11",
+      "auto": true
+    },
+    "exhibition:entry.closer.hotspots.unwrittenEnd.text": {
+      "en": "850e731b5d",
+      "auto": true
+    },
+    "exhibition:entry.closer.hotspots.edge.title": {
+      "en": "f91168a124",
+      "auto": true
+    },
+    "exhibition:entry.closer.hotspots.edge.text": {
+      "en": "a7de7cd2ba",
+      "auto": true
+    },
+    "exhibition:entry.closer.button": {
+      "en": "e81f4ba13a",
+      "auto": true
+    },
+    "exhibition:entry.plates.kicker": {
+      "en": "7703ee51b1",
+      "auto": true
+    },
+    "exhibition:entry.plates.title": {
+      "en": "8ec411d923",
+      "auto": true
+    },
+    "exhibition:entry.plates.browse": {
+      "en": "82a6a3c005",
+      "auto": true
+    },
+    "exhibition:entry.plates.team": {
+      "en": "d728bd61b1",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate1.alt": {
+      "en": "7b3380fe8a",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate1.caption": {
+      "en": "4f8c96e6cb",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate2.alt": {
+      "en": "ad7ca52ee8",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate2.caption": {
+      "en": "253721c88a",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate3.alt": {
+      "en": "9e4ae540ff",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate3.caption": {
+      "en": "363ebb798e",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate4.alt": {
+      "en": "38c3dbfa74",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate4.caption": {
+      "en": "ec90f5570c",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate5.alt": {
+      "en": "924247f99b",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate5.caption": {
+      "en": "71529e494a",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate6.alt": {
+      "en": "dffea924b6",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate6.caption": {
+      "en": "2f4ed5177f",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate7.alt": {
+      "en": "9bd74f04a4",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate7.caption": {
+      "en": "35d7f696c0",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate8.alt": {
+      "en": "a76a8f7369",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate8.caption": {
+      "en": "087d9d4c6b",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate9.alt": {
+      "en": "261a014dca",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate9.caption": {
+      "en": "6843bb3200",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate10.alt": {
+      "en": "5d15fd150d",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate10.caption": {
+      "en": "cab13f6e1c",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate11.alt": {
+      "en": "a303c63d92",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate11.caption": {
+      "en": "06d680d38a",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate12.alt": {
+      "en": "76b962a65f",
+      "auto": true
+    },
+    "exhibition:entry.plates.plate12.caption": {
+      "en": "330b5f4087",
+      "auto": true
+    },
+    "exhibition:entry.doors.kicker": {
+      "en": "2e02623966",
+      "auto": true
+    },
+    "exhibition:entry.doors.paliAlt": {
+      "en": "e48cbf4a29",
+      "auto": true
+    },
+    "exhibition:entry.doors.paliBlurb": {
+      "en": "53bf27d672",
+      "auto": true
+    },
+    "exhibition:entry.doors.skillingBlurb": {
+      "en": "12a64acec6",
+      "auto": true
+    },
+    "exhibition:pali.hero.alt": {
+      "en": "135f574a7e",
+      "auto": true
+    },
+    "exhibition:pali.hero.standfirst": {
+      "en": "af1090e4ed",
+      "auto": true
+    },
+    "exhibition:pali.meta.objects.label": {
+      "en": "993889f355",
+      "auto": true
+    },
+    "exhibition:pali.meta.objects.value": {
+      "en": "5f658569ee",
+      "auto": true
+    },
+    "exhibition:pali.meta.script.label": {
+      "en": "ee6d6afa9f",
+      "auto": true
+    },
+    "exhibition:pali.meta.script.value": {
+      "en": "2b4f52be53",
+      "auto": true
+    },
+    "exhibition:pali.meta.titles.label": {
+      "en": "a116f7255e",
+      "auto": true
+    },
+    "exhibition:pali.meta.titles.value": {
+      "en": "0d5739acff",
+      "auto": true
+    },
+    "exhibition:pali.meta.support.label": {
+      "en": "f32d5a3b17",
+      "auto": true
+    },
+    "exhibition:pali.meta.support.value": {
+      "en": "31607f5872",
+      "auto": true
+    },
+    "exhibition:pali.meta.status.label": {
+      "en": "9603121d12",
+      "auto": true
+    },
+    "exhibition:pali.meta.status.value": {
+      "en": "8c5231ff87",
+      "auto": true
+    },
+    "exhibition:pali.sequence.img1.alt": {
+      "en": "92eae824c5",
+      "auto": true
+    },
+    "exhibition:pali.sequence.img1.caption": {
+      "en": "b26ab5f0ac",
+      "auto": true
+    },
+    "exhibition:pali.sequence.img2.alt": {
+      "en": "652c1d0477",
+      "auto": true
+    },
+    "exhibition:pali.sequence.img2.caption": {
+      "en": "0d3c848861",
+      "auto": true
+    },
+    "exhibition:pali.sequence.img3.alt": {
+      "en": "cec002a9b0",
+      "auto": true
+    },
+    "exhibition:pali.sequence.img3.caption": {
+      "en": "0b977b4195",
+      "auto": true
+    },
+    "exhibition:pali.sequence.img4.alt": {
+      "en": "389e505738",
+      "auto": true
+    },
+    "exhibition:pali.sequence.img4.caption": {
+      "en": "3115ba43f9",
+      "auto": true
+    },
+    "exhibition:pali.sequence.img5.alt": {
+      "en": "6e14a3a2b5",
+      "auto": true
+    },
+    "exhibition:pali.sequence.img5.caption": {
+      "en": "213628a56f",
+      "auto": true
+    },
+    "exhibition:pali.essay.lede": {
+      "en": "510ad8ae97",
+      "auto": true
+    },
+    "exhibition:pali.essay.p1": {
+      "en": "62648464af",
+      "auto": true
+    },
+    "exhibition:pali.essay.p2": {
+      "en": "a287f09b72",
+      "auto": true
+    },
+    "exhibition:pali.essay.p3": {
+      "en": "bc73bcb4cb",
+      "auto": true
+    },
+    "exhibition:pali.essay.more": {
+      "en": "7144ed838f",
+      "auto": true
+    },
+    "exhibition:pali.essay.figure": {
+      "en": "a1acbbe631",
+      "auto": true
+    },
+    "exhibition:pali.genres.kicker": {
+      "en": "0f860a3850",
+      "auto": true
+    },
+    "exhibition:pali.genres.title": {
+      "en": "b16b06b118",
+      "auto": true
+    },
+    "exhibition:pali.genres.footnote": {
+      "en": "9d372b84f2",
+      "auto": true
+    },
+    "exhibition:pali.genres.nissaya.role": {
+      "en": "7d7e019889",
+      "auto": true
+    },
+    "exhibition:pali.genres.nissaya.count": {
+      "en": "6296af0be4",
+      "auto": true
+    },
+    "exhibition:pali.genres.nissaya.note": {
+      "en": "95702caa72",
+      "auto": true
+    },
+    "exhibition:pali.genres.path.role": {
+      "en": "e2e73f9b38",
+      "auto": true
+    },
+    "exhibition:pali.genres.path.count": {
+      "en": "d926320dde",
+      "auto": true
+    },
+    "exhibition:pali.genres.path.note": {
+      "en": "d34c05088a",
+      "auto": true
+    },
+    "exhibition:pali.genres.atthakatha.role": {
+      "en": "49214ebc61",
+      "auto": true
+    },
+    "exhibition:pali.genres.atthakatha.count": {
+      "en": "c906f93670",
+      "auto": true
+    },
+    "exhibition:pali.genres.atthakatha.note": {
+      "en": "cca87c63e0",
+      "auto": true
+    },
+    "exhibition:pali.genres.tika.role": {
+      "en": "a2ca385924",
+      "auto": true
+    },
+    "exhibition:pali.genres.tika.count": {
+      "en": "9b8c2af8f7",
+      "auto": true
+    },
+    "exhibition:pali.genres.tika.note": {
+      "en": "fd8756e8c6",
+      "auto": true
+    },
+    "exhibition:pali.genres.kaccayana.role": {
+      "en": "dd17342cb4",
+      "auto": true
+    },
+    "exhibition:pali.genres.kaccayana.count": {
+      "en": "e7dbb6702b",
+      "auto": true
+    },
+    "exhibition:pali.genres.kaccayana.note": {
+      "en": "ad2e237029",
+      "auto": true
+    },
+    "exhibition:pali.genres.kammavaca.role": {
+      "en": "754a186d1d",
+      "auto": true
+    },
+    "exhibition:pali.genres.kammavaca.count": {
+      "en": "39985df6f2",
+      "auto": true
+    },
+    "exhibition:pali.genres.kammavaca.note": {
+      "en": "d4073e2717",
+      "auto": true
+    },
+    "exhibition:pali.objects.title": {
+      "en": "8c45c2172a",
+      "auto": true
+    },
+    "exhibition:pali.objects.hint": {
+      "en": "87a6172d95",
+      "auto": true
+    },
+    "exhibition:pali.objects.patipath.alt": {
+      "en": "0bd36912e7",
+      "auto": true
+    },
+    "exhibition:pali.objects.patipath.meta": {
+      "en": "bc21fc828b",
+      "auto": true
+    },
+    "exhibition:pali.objects.sut.alt": {
+      "en": "aac22fa1f9",
+      "auto": true
+    },
+    "exhibition:pali.objects.sut.meta": {
+      "en": "d3d3642a4e",
+      "auto": true
+    },
+    "exhibition:pali.objects.kammava.alt": {
+      "en": "6327246843",
+      "auto": true
+    },
+    "exhibition:pali.objects.kammava.meta": {
+      "en": "1d0180a519",
+      "auto": true
+    },
+    "exhibition:pali.objects.vinaya.alt": {
+      "en": "1e95c358ae",
+      "auto": true
+    },
+    "exhibition:pali.objects.vinaya.meta": {
+      "en": "8951e08b7d",
+      "auto": true
+    },
+    "exhibition:pali.objects.kankha.alt": {
+      "en": "9ab5713d0c",
+      "auto": true
+    },
+    "exhibition:pali.objects.kankha.meta": {
+      "en": "89c219d541",
+      "auto": true
+    },
+    "exhibition:pali.objects.bhuridat.alt": {
+      "en": "3f14aefc5e",
+      "auto": true
+    },
+    "exhibition:pali.objects.bhuridat.meta": {
+      "en": "8f0ddc140b",
+      "auto": true
+    },
+    "exhibition:pali.door.num": {
+      "en": "65f6c919a9",
+      "auto": true
+    },
+    "exhibition:pali.door.blurb": {
+      "en": "a7203402c6",
+      "auto": true
+    },
+    "exhibition:skilling.hero.alt": {
+      "en": "f40216bf94",
+      "auto": true
+    },
+    "exhibition:skilling.hero.standfirst": {
+      "en": "f493dd0539",
+      "auto": true
+    },
+    "exhibition:skilling.facts.library.value": {
+      "en": "5143e3a5c8",
+      "auto": true
+    },
+    "exhibition:skilling.facts.library.label": {
+      "en": "1ef125facb",
+      "auto": true
+    },
+    "exhibition:skilling.facts.online.value": {
+      "en": "6863ded0ff",
+      "auto": true
+    },
+    "exhibition:skilling.facts.online.label": {
+      "en": "49bb85a03e",
+      "auto": true
+    },
+    "exhibition:skilling.facts.kept.value": {
+      "en": "c3af403256",
+      "auto": true
+    },
+    "exhibition:skilling.facts.kept.label": {
+      "en": "161ea7e37f",
+      "auto": true
+    },
+    "exhibition:skilling.facts.since.value": {
+      "en": "9cd6c45e09",
+      "auto": true
+    },
+    "exhibition:skilling.facts.since.label": {
+      "en": "7365fe5207",
+      "auto": true
+    },
+    "exhibition:skilling.sequence.img1.alt": {
+      "en": "1ae78f2783",
+      "auto": true
+    },
+    "exhibition:skilling.sequence.img1.caption": {
+      "en": "728323db64",
+      "auto": true
+    },
+    "exhibition:skilling.sequence.img2.alt": {
+      "en": "b1a577caad",
+      "auto": true
+    },
+    "exhibition:skilling.sequence.img2.caption": {
+      "en": "07fb000f43",
+      "auto": true
+    },
+    "exhibition:skilling.sequence.img3.alt": {
+      "en": "cb248f188b",
+      "auto": true
+    },
+    "exhibition:skilling.sequence.img3.caption": {
+      "en": "c1dae0cbc6",
+      "auto": true
+    },
+    "exhibition:skilling.story.lede": {
+      "en": "5993517682",
+      "auto": true
+    },
+    "exhibition:skilling.story.p1": {
+      "en": "2f4b65485e",
+      "auto": true
+    },
+    "exhibition:skilling.story.p2": {
+      "en": "835b1910d4",
+      "auto": true
+    },
+    "exhibition:skilling.story.p3": {
+      "en": "779f12b48f",
+      "auto": true
+    },
+    "exhibition:skilling.story.p4": {
+      "en": "28edbbe01b",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.kicker": {
+      "en": "2b785b0c17",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.title": {
+      "en": "b338d40ef6",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.footnote": {
+      "en": "a1d8ebad94",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.kengtung.year": {
+      "en": "4c07f912b3",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.kengtung.title": {
+      "en": "b735024ec9",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.kengtung.text": {
+      "en": "eb91940b66",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.foundation.year": {
+      "en": "3cb75b6528",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.foundation.title": {
+      "en": "126c3ca31b",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.foundation.text": {
+      "en": "b0c77768b8",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.lumbini.year": {
+      "en": "ab165cb90d",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.lumbini.title": {
+      "en": "9bec95a34a",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.lumbini.text": {
+      "en": "f5b948ca5b",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.bdrc.year": {
+      "en": "ab39c54239",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.bdrc.title": {
+      "en": "abdceedc9d",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.bdrc.text": {
+      "en": "5980afb7f4",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.committee.year": {
+      "en": "04e8696e64",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.committee.title": {
+      "en": "49486ce40e",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.committee.text": {
+      "en": "c1e6b3595c",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.today.year": {
+      "en": "24345a1437",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.today.title": {
+      "en": "54ed2c6a72",
+      "auto": true
+    },
+    "exhibition:skilling.timeline.today.text": {
+      "en": "c252183947",
+      "auto": true
+    },
+    "exhibition:skilling.collection.teamTitle": {
+      "en": "e01ffaf7ed",
+      "auto": true
+    },
+    "exhibition:skilling.collection.teamText": {
+      "en": "86f2395681",
+      "auto": true
+    },
+    "exhibition:skilling.collection.kammavacaAlt": {
+      "en": "83b22df062",
+      "auto": true
+    },
+    "exhibition:skilling.collection.kammavacaTitle": {
+      "en": "e042404d52",
+      "auto": true
+    },
+    "exhibition:skilling.collection.foliosAlt": {
+      "en": "f5f5bcc1fc",
+      "auto": true
+    },
+    "exhibition:skilling.collection.foliosTitle": {
+      "en": "f19c0c3d25",
+      "auto": true
+    },
+    "exhibition:skilling.readOn.kicker": {
+      "en": "1de9b5aa8e",
+      "auto": true
+    },
+    "exhibition:skilling.readOn.go": {
+      "en": "3d2a82d225",
+      "auto": true
+    },
+    "exhibition:skilling.readOn.announcement.kicker": {
+      "en": "749c81313d",
+      "auto": true
+    },
+    "exhibition:skilling.readOn.announcement.title": {
+      "en": "a83f81d8cd",
+      "auto": true
+    },
+    "exhibition:skilling.readOn.announcement.blurb": {
+      "en": "fd7618d7b4",
+      "auto": true
+    },
+    "exhibition:skilling.readOn.gilt.kicker": {
+      "en": "f942203b3e",
+      "auto": true
+    },
+    "exhibition:skilling.readOn.gilt.title": {
+      "en": "4b7bad9382",
+      "auto": true
+    },
+    "exhibition:skilling.readOn.gilt.blurb": {
+      "en": "48c0edf80a",
+      "auto": true
+    },
+    "exhibition:skilling.readOn.gilt.alt": {
+      "en": "70caa34371",
+      "auto": true
+    },
+    "exhibition:skilling.readOn.scholars.kicker": {
+      "en": "8cb9ab0b90",
+      "auto": true
+    },
+    "exhibition:skilling.readOn.scholars.title": {
+      "en": "0085e19231",
+      "auto": true
+    },
+    "exhibition:skilling.readOn.scholars.blurb": {
+      "en": "77a8eac5e4",
+      "auto": true
+    },
+    "exhibition:skilling.readOn.scholars.alt": {
+      "en": "7334313ba6",
+      "auto": true
+    },
+    "exhibition:skilling.end.title": {
+      "en": "edba3197b5",
+      "auto": true
+    },
+    "exhibition:skilling.end.text": {
+      "en": "01fac24b37",
+      "auto": true
+    },
+    "exhibition:skilling.end.open": {
+      "en": "3b2d711459",
+      "auto": true
+    },
+    "exhibition:skilling.end.back": {
+      "en": "3d3418895e",
+      "auto": true
+    },
+    "translation:header.announcement": {
+      "en": "e68ba175b6",
+      "auto": true
+    },
+    "translation:header.support": {
+      "en": "694058abde",
+      "auto": true
+    },
+    "translation:header.search": {
+      "en": "bce0641417",
+      "auto": true
+    },
+    "translation:header.menu": {
+      "en": "57f5f5efbc",
+      "auto": true
+    },
+    "translation:header.closeMenu": {
+      "en": "6c9fc99089",
+      "auto": true
+    },
+    "translation:nav.home": {
+      "en": "70f8bb9a8a",
+      "auto": true
+    },
+    "translation:nav.breadcrumb": {
+      "en": "c766e66518",
+      "auto": true
+    },
+    "translation:nav.gettingStarted": {
+      "en": "76e7a3a3f9",
+      "auto": true
+    },
+    "translation:nav.collections": {
+      "en": "4bbb632f02",
+      "auto": true
+    },
+    "translation:nav.reading": {
+      "en": "fc98ed043d",
+      "auto": true
+    },
+    "translation:nav.tools": {
+      "en": "4fa8cc860c",
+      "auto": true
+    },
+    "translation:nav.programs": {
+      "en": "ab14d0a7db",
+      "auto": true
+    },
+    "translation:nav.about": {
+      "en": "6b21fb791a",
+      "auto": true
+    },
+    "translation:language.label": {
+      "en": "89b86ab0e6",
+      "auto": true
+    },
+    "translation:language.en": {
+      "en": "649df08a44",
+      "auto": true
+    },
+    "translation:language.bo": {
+      "en": "e68393e179",
+      "auto": true
+    },
+    "translation:language.zh": {
+      "en": "7be2d2d20c",
+      "auto": true
+    },
+    "translation:hero.badge": {
+      "en": "6cdec88f7d",
+      "auto": true
+    },
+    "translation:hero.title": {
+      "en": "75dffc10c7",
+      "auto": true
+    },
+    "translation:hero.searchPlaceholder": {
+      "en": "2c2d77f066",
+      "auto": true
+    },
+    "translation:hero.quickLinksLabel": {
+      "en": "14bf298a8b",
+      "auto": true
+    },
+    "translation:hero.traditions.tibetan": {
+      "en": "8b6a4f79c6",
+      "auto": true
+    },
+    "translation:hero.traditions.pali": {
+      "en": "2f82c8327d",
+      "auto": true
+    },
+    "translation:hero.traditions.sanskrit": {
+      "en": "65cb06ab4f",
+      "auto": true
+    },
+    "translation:hero.traditions.chinese": {
+      "en": "15dc188655",
+      "auto": true
+    },
+    "translation:mission.eyebrow": {
+      "en": "ac1f2b42af",
+      "auto": true
+    },
+    "translation:mission.title": {
+      "en": "e68ba175b6",
+      "auto": true
+    },
+    "translation:mission.body": {
+      "en": "1ac8c1a8de",
+      "auto": true
+    },
+    "translation:curated.eyebrow": {
+      "en": "4827ea2271",
+      "auto": true
+    },
+    "translation:curated.title": {
+      "en": "746fec7255",
+      "auto": true
+    },
+    "translation:curated.subtitle": {
+      "en": "f9c47d7d63",
+      "auto": true
+    },
+    "translation:curated.featureTitle": {
+      "en": "133ddb6fdc",
+      "auto": true
+    },
+    "translation:curated.featureSubtitle": {
+      "en": "4b268084dd",
+      "auto": true
+    },
+    "translation:curated.tibetanCanon": {
+      "en": "7d39becbd7",
+      "auto": true
+    },
+    "translation:curated.khmer": {
+      "en": "929c5af06a",
+      "auto": true
+    },
+    "translation:carousel.eyebrow": {
+      "en": "0296ef08bb",
+      "auto": true
+    },
+    "translation:carousel.title": {
+      "en": "63ab3a8b12",
+      "auto": true
+    },
+    "translation:carousel.subtitle": {
+      "en": "f0f88705c5",
+      "auto": true
+    },
+    "translation:carousel.viewAll": {
+      "en": "cf6bd9b20f",
+      "auto": true
+    },
+    "translation:carousel.prev": {
+      "en": "4b81a62441",
+      "auto": true
+    },
+    "translation:carousel.next": {
+      "en": "7aa7c4b472",
+      "auto": true
+    },
+    "translation:carousel.cards.digitalDharma.title": {
+      "en": "d36dc768d5",
+      "auto": true
+    },
+    "translation:carousel.cards.digitalDharma.subtitle": {
+      "en": "46a1871b7b",
+      "auto": true
+    },
+    "translation:carousel.cards.buda.title": {
+      "en": "133ddb6fdc",
+      "auto": true
+    },
+    "translation:carousel.cards.buda.subtitle": {
+      "en": "4b268084dd",
+      "auto": true
+    },
+    "translation:carousel.cards.reading.title": {
+      "en": "fc98ed043d",
+      "auto": true
+    },
+    "translation:carousel.cards.reading.subtitle": {
+      "en": "7ac336b9a9",
+      "auto": true
+    },
+    "translation:carousel.cards.ocr.title": {
+      "en": "ce7c412e97",
+      "auto": true
+    },
+    "translation:carousel.cards.ocr.subtitle": {
+      "en": "bbfd8be0c9",
+      "auto": true
+    },
+    "translation:carousel.cards.mobile.title": {
+      "en": "cd39eab7e2",
+      "auto": true
+    },
+    "translation:carousel.cards.mobile.subtitle": {
+      "en": "bd76aa3d6c",
+      "auto": true
+    },
+    "translation:carousel.cards.recentAcquisitions.title": {
+      "en": "f325b3abfe",
+      "auto": true
+    },
+    "translation:carousel.cards.recentAcquisitions.subtitle": {
+      "en": "5c38cb899f",
+      "auto": true
+    },
+    "translation:access.eyebrow": {
+      "en": "2f81a22de0",
+      "auto": true
+    },
+    "translation:access.title": {
+      "en": "e20d3f97ce",
+      "auto": true
+    },
+    "translation:access.subtitle": {
+      "en": "c99a1b1cc8",
+      "auto": true
+    },
+    "translation:access.facets.tradition": {
+      "en": "94cd71c046",
+      "auto": true
+    },
+    "translation:access.facets.collection": {
+      "en": "30c54a96f8",
+      "auto": true
+    },
+    "translation:access.facets.people": {
+      "en": "b37554f695",
+      "auto": true
+    },
+    "translation:access.facets.place": {
+      "en": "c32a0147f2",
+      "auto": true
+    },
+    "translation:access.facets.topic": {
+      "en": "7e13bd176f",
+      "auto": true
+    },
+    "translation:access.facets.format": {
+      "en": "041a5dec48",
+      "auto": true
+    },
+    "translation:exhibition.eyebrow": {
+      "en": "f81484ac4c",
+      "auto": true
+    },
+    "translation:exhibition.title": {
+      "en": "b05c5201fe",
+      "auto": true
+    },
+    "translation:exhibition.lead": {
+      "en": "ae74d51430",
+      "auto": true
+    },
+    "translation:exhibition.body": {
+      "en": "36e325ce3a",
+      "auto": true
+    },
+    "translation:exhibition.cta": {
+      "en": "ef9370e037",
+      "auto": true
+    },
+    "translation:exhibition.credit": {
+      "en": "0469cfb12f",
+      "auto": true
+    },
+    "translation:exhibition.paliTitle": {
+      "en": "34e5bce6a2",
+      "auto": true
+    },
+    "translation:exhibition.paliDesc": {
+      "en": "4d45c8533d",
+      "auto": true
+    },
+    "translation:exhibition.skillingTitle": {
+      "en": "b2be77c8d4",
+      "auto": true
+    },
+    "translation:exhibition.skillingDesc": {
+      "en": "4d42741381",
+      "auto": true
+    },
+    "translation:impact.eyebrow": {
+      "en": "38634555c4",
+      "auto": true
+    },
+    "translation:impact.title": {
+      "en": "c37f7c9aaf",
+      "auto": true
+    },
+    "translation:impact.subtitle": {
+      "en": "d827e8f627",
+      "auto": true
+    },
+    "translation:impact.pitch": {
+      "en": "d9bc1fcaf5",
+      "auto": true
+    },
+    "translation:impact.donate": {
+      "en": "17587965e5",
+      "auto": true
+    },
+    "translation:impact.share": {
+      "en": "09ca55ca52",
+      "auto": true
+    },
+    "translation:impact.partner": {
+      "en": "506de006b0",
+      "auto": true
+    },
+    "translation:technology.eyebrow": {
+      "en": "6980635af9",
+      "auto": true
+    },
+    "translation:technology.title": {
+      "en": "6a2d88d17c",
+      "auto": true
+    },
+    "translation:technology.subtitle": {
+      "en": "6c3840b911",
+      "auto": true
+    },
+    "translation:technology.readMore": {
+      "en": "ad086cf55b",
+      "auto": true
+    },
+    "translation:technology.error": {
+      "en": "d291ecdc7f",
+      "auto": true
+    },
+    "translation:highlights.eyebrow": {
+      "en": "8e6ec49a13",
+      "auto": true
+    },
+    "translation:highlights.title": {
+      "en": "b7d90a3699",
+      "auto": true
+    },
+    "translation:highlights.subtitle": {
+      "en": "dc7d286218",
+      "auto": true
+    },
+    "translation:highlights.viewAll": {
+      "en": "931e1a4b15",
+      "auto": true
+    },
+    "translation:highlights.readStory": {
+      "en": "9297ab4ca3",
+      "auto": true
+    },
+    "translation:highlights.error": {
+      "en": "848454827b",
+      "auto": true
+    },
+    "translation:news.eyebrow": {
+      "en": "4d8dc5fe41",
+      "auto": true
+    },
+    "translation:news.title": {
+      "en": "e2f824b2a6",
+      "auto": true
+    },
+    "translation:news.subtitle": {
+      "en": "83ab892170",
+      "auto": true
+    },
+    "translation:news.allNews": {
+      "en": "43a0ac6879",
+      "auto": true
+    },
+    "translation:news.error": {
+      "en": "e43ec356c2",
+      "auto": true
+    },
+    "translation:news.errorLink": {
+      "en": "042c76c1ea",
+      "auto": true
+    },
+    "translation:support.eyebrow": {
+      "en": "431c141a58",
+      "auto": true
+    },
+    "translation:support.title": {
+      "en": "d70e752968",
+      "auto": true
+    },
+    "translation:support.body": {
+      "en": "f4625bf94b",
+      "auto": true
+    },
+    "translation:support.donate": {
+      "en": "17587965e5",
+      "auto": true
+    },
+    "translation:support.otherWays": {
+      "en": "5ef1ecfd45",
+      "auto": true
+    },
+    "translation:support.newsletterTitle": {
+      "en": "925338de78",
+      "auto": true
+    },
+    "translation:support.newsletterDesc": {
+      "en": "4f5584fecd",
+      "auto": true
+    },
+    "translation:support.emailPlaceholder": {
+      "en": "e1b1790da9",
+      "auto": true
+    },
+    "translation:support.subscribe": {
+      "en": "d6981f7476",
+      "auto": true
+    },
+    "translation:footer.description": {
+      "en": "e22b91e697",
+      "auto": true
+    },
+    "translation:footer.shareAria": {
+      "en": "00b7051632",
+      "auto": true
+    },
+    "translation:footer.emailAria": {
+      "en": "54cbe04b36",
+      "auto": true
+    },
+    "translation:footer.columns.resources": {
+      "en": "87df60de33",
+      "auto": true
+    },
+    "translation:footer.columns.organization": {
+      "en": "519255ae1f",
+      "auto": true
+    },
+    "translation:footer.columns.legal": {
+      "en": "902c91d94e",
+      "auto": true
+    },
+    "translation:footer.links.readingRoom": {
+      "en": "fc98ed043d",
+      "auto": true
+    },
+    "translation:footer.links.apiDocs": {
+      "en": "674463a63b",
+      "auto": true
+    },
+    "translation:footer.links.librarian": {
+      "en": "1f18b397ff",
+      "auto": true
+    },
+    "translation:footer.links.etexts": {
+      "en": "d6975ab32e",
+      "auto": true
+    },
+    "translation:footer.links.ourStory": {
+      "en": "c8927cf4e8",
+      "auto": true
+    },
+    "translation:footer.links.geneSmith": {
+      "en": "4e2dcd282c",
+      "auto": true
+    },
+    "translation:footer.links.whoWeAre": {
+      "en": "cdab446359",
+      "auto": true
+    },
+    "translation:footer.links.contact": {
+      "en": "9ad0ccff7c",
+      "auto": true
+    },
+    "translation:footer.links.privacy": {
+      "en": "9db108ba6b",
+      "auto": true
+    },
+    "translation:footer.links.terms": {
+      "en": "39ca8caa3d",
+      "auto": true
+    },
+    "translation:footer.links.cookies": {
+      "en": "b93fbde17c",
+      "auto": true
+    },
+    "translation:footer.copyright": {
+      "en": "9ccd7173d4",
+      "auto": true
+    },
+    "translation:share.aria": {
+      "en": "00b7051632",
+      "auto": true
+    },
+    "translation:share.x": {
+      "en": "1ba62c15fa",
+      "auto": true
+    },
+    "translation:share.facebook": {
+      "en": "82da67b211",
+      "auto": true
+    },
+    "translation:share.linkedin": {
+      "en": "6b6390a441",
+      "auto": true
+    },
+    "translation:share.email": {
+      "en": "84add5b295",
+      "auto": true
+    },
+    "translation:share.copy": {
+      "en": "2f84eea5d4",
+      "auto": true
+    },
+    "translation:share.copied": {
+      "en": "b7c3ca0ee3",
+      "auto": true
+    },
+    "translation:consent.banner": {
+      "en": "5eadff3e90",
+      "auto": true
+    },
+    "translation:consent.manage": {
+      "en": "bf58d17e56",
+      "auto": true
+    },
+    "translation:consent.reject": {
+      "en": "2b03b59293",
+      "auto": true
+    },
+    "translation:consent.acceptAll": {
+      "en": "821d1f7909",
+      "auto": true
+    },
+    "translation:consent.title": {
+      "en": "9e0cba87ad",
+      "auto": true
+    },
+    "translation:consent.necessary": {
+      "en": "7fd078ae9a",
+      "auto": true
+    },
+    "translation:consent.necessaryDesc": {
+      "en": "782ba80c28",
+      "auto": true
+    },
+    "translation:consent.analytics": {
+      "en": "25bc962957",
+      "auto": true
+    },
+    "translation:consent.analyticsDesc": {
+      "en": "83b6c489fe",
+      "auto": true
+    },
+    "translation:consent.rejectAll": {
+      "en": "35c291a4ab",
+      "auto": true
+    },
+    "translation:consent.save": {
+      "en": "956fa7c245",
+      "auto": true
+    },
+    "translation:consent.close": {
+      "en": "bbfa773e5a",
+      "auto": true
+    },
+    "translation:construction.title": {
+      "en": "da1dee2597",
+      "auto": true
+    },
+    "translation:construction.body": {
+      "en": "0e8d9406fa",
+      "auto": true
+    },
+    "translation:construction.back": {
+      "en": "34ac37f56e",
+      "auto": true
+    },
+    "translation:versionUpdate.message": {
+      "en": "50e20fc552",
+      "auto": true
+    },
+    "translation:versionUpdate.action": {
+      "en": "56e3badc4e",
+      "auto": true
+    }
+  }
+}

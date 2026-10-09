@@ -9,7 +9,9 @@
     "postbuild": "node scripts/build-serve-root.mjs",
     "lint": "oxlint",
     "preview": "vite preview",
-    "serve": "serve serve-root"
+    "serve": "serve serve-root",
+    "i18n:export": "node scripts/i18n-sheet.mjs export",
+    "i18n:import": "node scripts/i18n-sheet.mjs import"
   },
   "dependencies": {
     "@sentinel-js/react": "^0.1.6",

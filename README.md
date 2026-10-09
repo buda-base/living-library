@@ -176,6 +176,46 @@ The prefix machinery in BUDA is still in place and idle. Set `homepage` in its
 react-clear-cache `basePath`, `src/lib/appPath.js` and the `prefix-public-paths`
 post-build pass all follow that one value.
 
+## Translations
+
+Languages: `en` (source), `bo`, `zh` — i18next, set up in
+[`src/i18n/config.ts`](src/i18n/config.ts).
+
+- `src/i18n/locales/<lang>.json` — the landing page and the shared UI (header,
+  footer…), bundled.
+- `src/i18n/locales/<namespace>/<lang>.json` — long-form pages, one namespace per
+  page set (`gettingStarted`, `exhibition`), fetched on first visit. A missing string falls back
+  to English, so a page can be translated piece by piece.
+
+Translators work in a spreadsheet, not in the JSON:
+
+```bash
+yarn i18n:export                  # → translations.csv (all namespaces)
+yarn i18n:export gettingStarted   # one namespace only
+yarn i18n:import translations.csv # back into the JSON files
+```
+
+The sheet has one row per string (`key | en | bo | bo status | zh | zh status`).
+Status, tracked in `src/i18n/locales/sources.json`:
+
+- `missing` — not translated yet;
+- `auto` — machine translation, not reviewed yet (imported with
+  `yarn i18n:import --auto file.csv`);
+- `update` — the English changed since this was translated;
+- empty — done.
+
+A reviewer accepts a cell by correcting its text, or by clearing its status (or
+writing `ok`) when it is fine as it is. A row left untouched keeps its status, so
+re-importing a sheet nobody worked on changes nothing. Markup stays in the
+sentence as named tags — `<strong>…</strong>`, `<guide>…</guide>` — and the import
+refuses a cell whose tags or `{{placeholders}}` do not match the English.
+
+Long-form content is built from `t`: the page builders in
+[`src/gettingStarted/pages.tsx`](src/gettingStarted/pages.tsx) and
+[`src/exhibition/content.tsx`](src/exhibition/content.tsx). New text goes into the
+English JSON, never inline. What stays in code on purpose: URLs, shelfmarks,
+record-number prefixes, Roman numerals, and transliterated or native-script titles.
+
 ## Fonts
 
 The page uses three typefaces, matching the mockup:

@@ -18,16 +18,37 @@ function initialLanguage(): Language {
   return "en"
 }
 
-i18n.use(initReactI18next).init({
-  resources: {
-    en: { translation: en },
-    bo: { translation: bo },
-    zh: { translation: zh },
-  },
-  lng: initialLanguage(),
-  fallbackLng: "en",
-  interpolation: { escapeValue: false },
-})
+/*
+ * Namespaces other than the default one (the long-form pages) live in
+ * locales/<namespace>/<lang>.json and are fetched on demand, so the landing
+ * page does not carry them. A language without its file yet falls back to
+ * English, key by key.
+ */
+const lazyBundles = import.meta.glob<{ default: Record<string, unknown> }>(
+  "./locales/*/*.json",
+)
+
+i18n
+  .use({
+    type: "backend",
+    read(lng: string, ns: string, callback: (err: unknown, data?: Record<string, unknown>) => void) {
+      const load = lazyBundles[`./locales/${ns}/${lng}.json`]
+      if (!load) return callback(null, {})
+      load().then((m) => callback(null, m.default), (err) => callback(err))
+    },
+  })
+  .use(initReactI18next)
+  .init({
+    partialBundledLanguages: true,
+    resources: {
+      en: { translation: en },
+      bo: { translation: bo },
+      zh: { translation: zh },
+    },
+    lng: initialLanguage(),
+    fallbackLng: "en",
+    interpolation: { escapeValue: false },
+  })
 
 // Keep <html lang> and localStorage in sync with the active language.
 function syncLang(lng: string) {

@@ -1,4 +1,4 @@
-import { useEffect, type ReactNode } from "react"
+import { useEffect, useMemo, type ReactNode } from "react"
 import { useTranslation } from "react-i18next"
 import Header from "../components/Header"
 import Footer from "../components/Footer"
@@ -8,22 +8,12 @@ import useHashScroll from "../hooks/useHashScroll"
 import { COLLECTION, record } from "../exhibition/links"
 import {
   ANNOUNCEMENT_ARTICLE,
-  ARTICLES,
-  CHAPTERS,
-  CREDITS,
-  ENTRY_SEQUENCE,
-  GENRES,
   GILT_ARTICLE,
-  HERO_FACTS,
-  HOTSPOTS,
-  MATERIALS,
-  PALI_META,
-  PALI_OBJECTS,
-  PALI_SEQUENCE,
-  PLATES,
-  SKILLING_FACTS,
-  SKILLING_SEQUENCE,
-  TIMELINE,
+  entryContent,
+  paliContent,
+  rich,
+  skillingContent,
+  type ExhT,
   type Fact,
   type Row,
   type Sequence,
@@ -38,23 +28,28 @@ import "../exhibition/exhibition.css"
  *
  * As with the orientation pages, the mockup's own topbar and footer are dropped:
  * these pages wear this site's Header and Footer.
+ *
+ * Text comes from two places: the "exhibition" namespace (fetched on first
+ * visit, see content.tsx) for the pages themselves, and the default bundle for
+ * the chapter titles and the breadcrumb, which the landing page shares.
  */
 
 const EXH = "/exhibition"
 
 type Page = "entry" | "pali" | "skilling"
 
-/** The chapter titles are in the i18n bundles; the long-form copy is not. */
+/** The chapter titles are in the default bundle, shared with the landing page. */
 const TITLE_KEY: Record<Page, string> = {
   entry: "exhibition.title",
   pali: "exhibition.paliTitle",
   skilling: "exhibition.skillingTitle",
 }
 
-function useDocumentTitle(title: string) {
+function useDocumentTitle(title: string | null) {
   useEffect(() => {
+    if (title === null) return
     const previous = document.title
-    document.title = `${title} — Fragile Palm Leaves`
+    document.title = title
     return () => {
       document.title = previous
     }
@@ -113,7 +108,7 @@ function Crumbs({ here, next }: { here: string; next: { href: string; label: str
  * the order it photographs them, each captioned on its own. The picture runs edge
  * to edge; the caption stays on the page gutter with everything else.
  */
-function OpeningSequence({ sequence }: { sequence: Sequence }) {
+function OpeningSequence({ t, sequence }: { t: ExhT; sequence: Sequence }) {
   return (
     <section className="exh-seq">
       {sequence.images.map((image) => (
@@ -124,7 +119,7 @@ function OpeningSequence({ sequence }: { sequence: Sequence }) {
           <figcaption>
             <span>{image.caption}</span>
             <span className="cote">
-              {sequence.mw}&nbsp;·&nbsp;img.&nbsp;{image.num}
+              {sequence.mw}&nbsp;·&nbsp;{t("common.image", { num: image.num })}
             </span>
           </figcaption>
         </figure>
@@ -140,79 +135,51 @@ function OpeningSequence({ sequence }: { sequence: Sequence }) {
 
 /* ---- entry page --------------------------------------------------------- */
 
-function Entry() {
-  const { t } = useTranslation()
+function Entry({ t }: { t: ExhT }) {
+  const { t: tApp } = useTranslation()
+  const content = useMemo(() => entryContent(t), [t])
   useHashScroll()
 
   return (
     <>
       <section className="exh-hero">
-        <img
-          src="/assets/fpl/hero-wrapper.jpg"
-          alt="A Fragile Palm Leaves bundle in its wrapper, embroidered with gold lotus petals, its woven ribbon coiled beside it"
-        />
+        <img src="/assets/fpl/hero-wrapper.jpg" alt={t("entry.hero.alt")} />
         <span className="veil" />
         <div className="wrap">
-          <span className="kicker">Online exhibition · Open now</span>
-          <h1>{t("exhibition.title")}</h1>
-          <p className="standfirst">
-            Eleven thousand Burmese-style manuscript bundles — palm leaf, gilding, lacquer and
-            woven ribbon — rescued from the market, catalogued in Nonthaburi, and photographed leaf
-            by leaf.
-          </p>
-          <Facts facts={HERO_FACTS} />
+          <span className="kicker">{t("entry.hero.kicker")}</span>
+          <h1>{tApp("exhibition.title")}</h1>
+          <p className="standfirst">{rich(t, "entry.hero.standfirst")}</p>
+          <Facts facts={content.heroFacts} />
         </div>
       </section>
 
-      <OpeningSequence sequence={ENTRY_SEQUENCE} />
+      <OpeningSequence t={t} sequence={content.sequence} />
 
       <section className="exh-note">
         <div className="wrap">
           <div>
-            <span className="eyebrow">Curatorial note</span>
-            <p className="lede">Almost every bundle here arrived wrapped, tied and gilded.</p>
-            <p className="justify">
-              The catalogue records the cloth and the ribbon as carefully as the text — because for
-              most of these manuscripts, that is what survived intact.
-            </p>
-            <p className="justify">
-              In the early 1990s the scholar Peter Skilling and BDRC's founder E. Gene Smith heard
-              that Buddhist manuscripts were being sold in the markets of northern Thailand. In
-              Kengtung they found baskets of palm-leaf manuscripts on sale as souvenirs. The
-              preservation effort Skilling started in response became the Fragile Palm Leaves
-              Foundation, which now holds an estimated 22,000 manuscripts at Nonthaburi, near
-              Bangkok.
-            </p>
-            <p className="justify">
-              BDRC began digitizing the collection in 2016 with the support of the Khyentse
-              Foundation, and photographed a further 300 bundles with the British Library's
-              Endangered Archives Programme and Arcadia. Eleven thousand one hundred and ninety-two
-              bundles are online today; the images and records are preserved with Harvard Library.
-            </p>
-            <p className="justify">
-              Twelve of them are shown here, in the order the archive photographed them: wrapper
-              first, then ribbon, then covers, then the leaves. Each plate opens the full scan in
-              the Buddhist Digital Archives.
-            </p>
+            <span className="eyebrow">{t("entry.note.eyebrow")}</span>
+            <p className="lede">{t("entry.note.lede")}</p>
+            <p className="justify">{rich(t, "entry.note.p1")}</p>
+            <p className="justify">{rich(t, "entry.note.p2")}</p>
+            <p className="justify">{rich(t, "entry.note.p3")}</p>
+            <p className="justify">{rich(t, "entry.note.p4")}</p>
           </div>
           <aside className="exh-credits">
-            {CREDITS.map((row) => (
+            {content.credits.map((row) => (
               <div key={row.label}>
                 <span className="label">{row.label}</span>
                 <span className="value">{row.value}</span>
               </div>
             ))}
-            <p className="footnote">
-              Figures counted from BDRC collection bdr:PR1FPL01, September 2026. Curator credit and
-              rights line still to confirm.
-            </p>
+            <p className="footnote">{t("entry.credits.footnote")}</p>
           </aside>
         </div>
       </section>
 
       <section className="exh-chapters">
         <div className="wrap">
-          {CHAPTERS.map((chapter) => (
+          {content.chapters.map((chapter) => (
             <AppLink key={chapter.num} href={chapter.href}>
               <span className="num">{chapter.num}</span>
               <span className="title">{chapter.title}</span>
@@ -225,23 +192,12 @@ function Entry() {
       <section className="exh-chapter" id="chapter-1">
         <div className="wrap">
           <div>
-            <span className="eyebrow">Chapter I</span>
-            <h2>Making a bundle</h2>
-            <p className="justify">
-              The leaves are cut from the palm, boiled, dried flat under weight and polished until a
-              stylus will glide. The scribe incises the text without ink; soot and oil are rubbed
-              across the surface afterwards, settling into the cuts and blackening the letters in a
-              single pass. Two holes are pierced through every leaf for the cord.
-            </p>
-            <p className="justify">
-              Then the bundle is finished like an object: edges gilded and banded with vermilion,
-              teak covers lacquered red, the whole tied with a woven <em>sarsekyo</em> ribbon — 22
-              cm to 773 cm long in this collection, most around 357 cm — and wrapped in printed
-              cotton. The chips below are counted from the 10,395 catalogued bundles that carry a
-              description.
-            </p>
+            <span className="eyebrow">{t("entry.making.eyebrow")}</span>
+            <h2>{t("entry.making.title")}</h2>
+            <p className="justify">{rich(t, "entry.making.p1")}</p>
+            <p className="justify">{rich(t, "entry.making.p2")}</p>
             <div className="exh-chips">
-              {MATERIALS.map((material) => (
+              {content.materials.map((material) => (
                 <span key={material}>{material}</span>
               ))}
             </div>
@@ -250,38 +206,32 @@ function Entry() {
             <span className="frame">
               <img
                 src="/assets/fpl/process-folios-ready.jpg"
-                alt="Palm-leaf folios laid out at a BDRC digitization station, ready for imaging"
+                alt={t("entry.making.figure.alt")}
                 loading="lazy"
               />
             </span>
             <figcaption>
-              <span>A digitization station with palm-leaf folios ready for imaging.</span>
-              <span className="cote">Photo BDRC, 2018</span>
+              <span>{rich(t, "entry.making.figure.caption")}</span>
+              <span className="cote">{t("common.photo2018")}</span>
             </figcaption>
           </figure>
         </div>
       </section>
 
       <section className="exh-quote">
-        <p>
-          “Traveling to Kengtung, Burma, they were alarmed to find that the reports were true —
-          baskets of palm-leaf manuscripts were being sold as souvenirs.”
-        </p>
-        <span className="source">
-          BDRC · “The Gilt Manuscripts of the Fragile Palm Leaves Collection”, 2018
-        </span>
+        <p>{rich(t, "entry.quote.text")}</p>
+        <span className="source">{t("entry.quote.source")}</span>
       </section>
 
       <section className="exh-closer">
         <div className="wrap">
           <div className="head">
             <div>
-              <span className="eyebrow">Look closer</span>
-              <h2>Anatomy of a leaf</h2>
+              <span className="eyebrow">{t("entry.closer.eyebrow")}</span>
+              <h2>{t("entry.closer.title")}</h2>
             </div>
             <span className="object">
-              Leaf 7 of <em>sut pādheyya pāḷi-tō</em> — teak covers with black and red lacquer on
-              the edges, and lacquered leaves.
+              {rich(t, "entry.closer.object")}
               <br />
               <span className="cote">MW1FPL3984</span>
             </span>
@@ -292,19 +242,15 @@ function Entry() {
             were read off this image and do match what is visible there.
           */}
           <div className="exh-plate-zoom">
-            <img
-              src="/assets/fpl/anatomy-leaf.jpg"
-              alt="A single palm leaf incised with Burmese round script, two string holes, lacquered right edge"
-              loading="lazy"
-            />
-            {HOTSPOTS.map((spot) => (
+            <img src="/assets/fpl/anatomy-leaf.jpg" alt={t("entry.closer.alt")} loading="lazy" />
+            {content.hotspots.map((spot) => (
               <span key={spot.num} className="pin" style={{ top: spot.top, left: spot.left }}>
                 {spot.num}
               </span>
             ))}
           </div>
           <div className="exh-hotspots">
-            {HOTSPOTS.map((spot) => (
+            {content.hotspots.map((spot) => (
               <div key={spot.num}>
                 <span className="num">{spot.num}</span>
                 <span>
@@ -315,7 +261,7 @@ function Entry() {
             ))}
           </div>
           <AppLink href={record("MW1FPL3984")} className="exh-button">
-            <Icon name="zoom_in" style={{ fontSize: 19 }} /> Open all 489 images in BUDA
+            <Icon name="zoom_in" style={{ fontSize: 19 }} /> {t("entry.closer.button")}
           </AppLink>
         </div>
       </section>
@@ -324,15 +270,15 @@ function Entry() {
         <div className="wrap">
           <div className="head">
             <div>
-              <span className="kicker">Chapter II · The plates</span>
-              <h2>Twelve objects, shown as scanned</h2>
+              <span className="kicker">{t("entry.plates.kicker")}</span>
+              <h2>{t("entry.plates.title")}</h2>
             </div>
             <AppLink href={COLLECTION} className="browse">
-              Browse all 11,192 bundles →
+              {t("entry.plates.browse")}
             </AppLink>
           </div>
           <div className="grid">
-            {PLATES.map((plate) => (
+            {content.plates.map((plate) => (
               <AppLink
                 key={plate.mw}
                 href={record(plate.mw)}
@@ -356,16 +302,13 @@ function Entry() {
               <span className="shot" style={{ height: 360 }}>
                 <img
                   src="/assets/fpl/process-fpl-team.jpg"
-                  alt="The Fragile Palm Leaves digitization team with a sample of documents"
+                  alt={t("common.teamAlt")}
                   loading="lazy"
                 />
               </span>
               <span className="cap">
-                <span>
-                  The Fragile Palm Leaves digitization team, with a sample of the documents they
-                  photograph.
-                </span>
-                <span className="cote">Photo BDRC, 2017</span>
+                <span>{rich(t, "entry.plates.team")}</span>
+                <span className="cote">{t("common.photo2017")}</span>
               </span>
             </AppLink>
           </div>
@@ -374,40 +317,30 @@ function Entry() {
 
       <section className="exh-doors">
         <div className="wrap">
-          <span className="kicker">Continue</span>
+          <span className="kicker">{t("entry.doors.kicker")}</span>
           <div className="grid">
             <AppLink href={`${EXH}/pali`} className="exh-door">
-              <img
-                src="/assets/fpl/ch3-01.jpg"
-                alt="A gilded palm leaf incised with Pali in Burmese script"
-                loading="lazy"
-              />
+              <img src="/assets/fpl/ch3-01.jpg" alt={t("entry.doors.paliAlt")} loading="lazy" />
               <span className="veil" />
               <span className="in">
-                <span className="num">Chapter III</span>
-                <span className="title">{t("exhibition.paliTitle")}</span>
-                <span className="blurb">
-                  One canonical language, written in Burmese letters, and the word-by-word
-                  translations that grew around it.
-                </span>
-                <span className="go">Enter chapter III</span>
+                <span className="num">{t("common.chapter3")}</span>
+                <span className="title">{tApp("exhibition.paliTitle")}</span>
+                <span className="blurb">{t("entry.doors.paliBlurb")}</span>
+                <span className="go">{t("common.enterChapter3")}</span>
               </span>
             </AppLink>
             <AppLink href={`${EXH}/skilling`} className="exh-door">
               <img
                 src="/assets/fpl/process-scanning-station.jpg"
-                alt="A scanning station in BDRC's Bangkok office"
+                alt={t("common.scanningStationAlt")}
                 loading="lazy"
               />
               <span className="veil" />
               <span className="in">
-                <span className="num">Chapter IV</span>
-                <span className="title">{t("exhibition.skillingTitle")}</span>
-                <span className="blurb">
-                  From baskets of manuscripts in a Kengtung market to 11,192 bundles anyone can
-                  open.
-                </span>
-                <span className="go">Enter chapter IV</span>
+                <span className="num">{t("common.chapter4")}</span>
+                <span className="title">{tApp("exhibition.skillingTitle")}</span>
+                <span className="blurb">{t("entry.doors.skillingBlurb")}</span>
+                <span className="go">{t("common.enterChapter4")}</span>
               </span>
             </AppLink>
           </div>
@@ -419,74 +352,57 @@ function Entry() {
 
 /* ---- chapter III -------------------------------------------------------- */
 
-function Pali() {
-  const { t } = useTranslation()
+function Pali({ t }: { t: ExhT }) {
+  const { t: tApp } = useTranslation()
+  const content = useMemo(() => paliContent(t), [t])
   return (
     <>
       <Crumbs
-        here="Chapter III"
-        next={{ href: `${EXH}/skilling`, label: `Next: ${t("exhibition.skillingTitle")} →` }}
+        here={t("common.chapter3")}
+        next={{
+          href: `${EXH}/skilling`,
+          label: t("common.next", { title: tApp("exhibition.skillingTitle") }),
+        }}
       />
       <section className="exh-hero chapter">
-        <img
-          src="/assets/fpl/hero-ch3.jpg"
-          alt="Two gilded palm leaves incised with Pali in Burmese script"
-        />
+        <img src="/assets/fpl/hero-ch3.jpg" alt={t("pali.hero.alt")} />
         <span className="veil" />
         <div className="wrap">
           <div className="hero-grid">
             <div>
-              <span className="kicker">Chapter III</span>
-              <h1>{t("exhibition.paliTitle")}</h1>
-              <p className="standfirst">
-                Pali has no script of its own. In this collection it is written in Burmese letters,
-                and it rarely travels alone: a quarter of the bundles are <em>nissaya</em> — the
-                Pali broken into words with a Burmese gloss after each one.
-              </p>
+              <span className="kicker">{t("common.chapter3")}</span>
+              <h1>{tApp("exhibition.paliTitle")}</h1>
+              <p className="standfirst">{rich(t, "pali.hero.standfirst")}</p>
             </div>
-            <Meta rows={PALI_META} />
+            <Meta rows={content.meta} />
           </div>
         </div>
       </section>
 
-      <OpeningSequence sequence={PALI_SEQUENCE} />
+      <OpeningSequence t={t} sequence={content.sequence} />
 
       <section className="exh-essay">
         <div className="wrap">
           <div>
-            <p className="lede">Two thirds of the titles are Pali, a third Burmese.</p>
-            <p className="justify">
-              Most of the time they are the same manuscript, taking turns line by line.
-            </p>
-            <p className="justify">
-              A <em>nissaya</em> cuts the Pali into short phrases and follows each with its Burmese
-              equivalent. It is a translation, a teaching aid and a commentary at once, and it is
-              how the canon was actually read in Burmese monasteries. 2,662 bundles in this
-              collection carry one — more than the root texts do on their own.
-            </p>
-            <p className="justify">
-              The rest of the shelf follows the same logic of layers: 1,125 commentaries
-              (<em>aṭṭhakathā</em>), 944 sub-commentaries (<em>ṭīkā</em>), 700 bundles of Kaccāyana
-              grammar and its <em>sandhi</em> sections — the apparatus you need before the canon
-              will open at all.
-            </p>
+            <p className="lede">{t("pali.essay.lede")}</p>
+            <p className="justify">{rich(t, "pali.essay.p1")}</p>
+            <p className="justify">{rich(t, "pali.essay.p2")}</p>
+            <p className="justify">{rich(t, "pali.essay.p3")}</p>
             <AppLink href={COLLECTION} className="more">
-              Search the collection in BUDA <Icon name="arrow_forward" style={{ fontSize: 18 }} />
+              {t("pali.essay.more")} <Icon name="arrow_forward" style={{ fontSize: 18 }} />
             </AppLink>
           </div>
           <figure className="exh-figure">
             <span style={{ display: "block", border: "1px solid var(--exh-line)" }}>
               <img
                 src="/assets/fpl/ch3-01.jpg"
-                alt="Two gilded palm leaves incised with Pali in Burmese script"
+                alt={t("pali.hero.alt")}
                 style={{ display: "block", width: "100%", height: "auto" }}
                 loading="lazy"
               />
             </span>
             <figcaption>
-              <span>
-                Gilded leaves with a vermilion band, from <em>abhidhammatthasaṅgaha pāṭh</em>.
-              </span>
+              <span>{rich(t, "pali.essay.figure")}</span>
               <span className="cote">MW1FPL1006</span>
             </figcaption>
           </figure>
@@ -495,10 +411,10 @@ function Pali() {
 
       <section className="exh-genres">
         <div className="wrap">
-          <span className="kicker">Six kinds of book</span>
-          <h2>One language, layer upon layer</h2>
+          <span className="kicker">{t("pali.genres.kicker")}</span>
+          <h2>{t("pali.genres.title")}</h2>
           <div className="grid">
-            {GENRES.map((genre) => (
+            {content.genres.map((genre) => (
               <div key={genre.name} className="cell">
                 <div className="top">
                   <span className="name">{genre.name}</span>
@@ -509,21 +425,18 @@ function Pali() {
               </div>
             ))}
           </div>
-          <p className="footnote">
-            Counted by title across all 11,192 records in bdr:PR1FPL01, September 2026. A bundle
-            carrying both a root text and its gloss is counted in both rows.
-          </p>
+          <p className="footnote">{t("pali.genres.footnote")}</p>
         </div>
       </section>
 
       <section className="exh-cards">
         <div className="wrap">
           <div className="head">
-            <h2>Selected manuscripts</h2>
-            <span className="hint">Six objects · each opens its record in BUDA</span>
+            <h2>{t("pali.objects.title")}</h2>
+            <span className="hint">{t("pali.objects.hint")}</span>
           </div>
           <div className="grid">
-            {PALI_OBJECTS.map((object) => (
+            {content.objects.map((object) => (
               <AppLink key={object.mw} href={record(object.mw)} className="card">
                 <span className="shot">
                   <img src={object.src} alt={object.alt} loading="lazy" />
@@ -543,18 +456,15 @@ function Pali() {
           <AppLink href={`${EXH}/skilling`} className="exh-door">
             <img
               src="/assets/fpl/process-scanning-station.jpg"
-              alt="A scanning station in BDRC's Bangkok office"
+              alt={t("common.scanningStationAlt")}
               loading="lazy"
             />
             <span className="veil" />
             <span className="in">
-              <span className="num">Next · Chapter IV</span>
-              <span className="title">{t("exhibition.skillingTitle")}</span>
-              <span className="blurb">
-                Thirty years of gathering, and what happens to a private library when it becomes
-                public.
-              </span>
-              <span className="go">Enter chapter IV</span>
+              <span className="num">{t("pali.door.num")}</span>
+              <span className="title">{tApp("exhibition.skillingTitle")}</span>
+              <span className="blurb">{t("pali.door.blurb")}</span>
+              <span className="go">{t("common.enterChapter4")}</span>
             </span>
           </AppLink>
         </div>
@@ -565,72 +475,46 @@ function Pali() {
 
 /* ---- chapter IV --------------------------------------------------------- */
 
-function Skilling() {
-  const { t } = useTranslation()
+function Skilling({ t }: { t: ExhT }) {
+  const { t: tApp } = useTranslation()
+  const content = useMemo(() => skillingContent(t), [t])
   return (
     <>
       <Crumbs
-        here="Chapter IV"
-        next={{ href: `${EXH}/pali`, label: `← Previous: ${t("exhibition.paliTitle")}` }}
+        here={t("common.chapter4")}
+        next={{
+          href: `${EXH}/pali`,
+          label: t("common.previous", { title: tApp("exhibition.paliTitle") }),
+        }}
       />
       <section className="exh-hero chapter">
-        <img
-          src="/assets/fpl/hero-ch4.jpg"
-          alt="A woven sarsekyo ribbon coiled on the gilded edges of a bundle, red lacquer cover at the edge"
-        />
+        <img src="/assets/fpl/hero-ch4.jpg" alt={t("skilling.hero.alt")} />
         <span className="veil" />
         <div className="wrap">
-          <span className="kicker">Chapter IV</span>
-          <h1>{t("exhibition.skillingTitle")}</h1>
-          <p className="standfirst">
-            A preservation effort begun when Peter Skilling found palm-leaf manuscripts on sale as
-            souvenirs — now a foundation at Nonthaburi holding some 22,000 of them, and an open
-            archive of 11,192.
-          </p>
-          <Facts facts={SKILLING_FACTS} />
+          <span className="kicker">{t("common.chapter4")}</span>
+          <h1>{tApp("exhibition.skillingTitle")}</h1>
+          <p className="standfirst">{rich(t, "skilling.hero.standfirst")}</p>
+          <Facts facts={content.facts} />
         </div>
       </section>
 
-      <OpeningSequence sequence={SKILLING_SEQUENCE} />
+      <OpeningSequence t={t} sequence={content.sequence} />
 
       <section className="exh-story">
-        <p className="lede">Collections like this one are usually described as rescued.</p>
+        <p className="lede">{t("skilling.story.lede")}</p>
         <div className="cols">
-          <p>
-            This one literally was: bought off market stalls where palm-leaf manuscripts were being
-            sold as souvenirs. In the early 1990s Peter Skilling and E. Gene Smith, BDRC's founder,
-            heard reports that Buddhist manuscripts were being sold in the markets of northern
-            Thailand and the countries next door. They travelled to Kengtung, in Burma, and found
-            the reports were true. What Skilling started in response became the Fragile Palm Leaves
-            Foundation.
-          </p>
-          <p>
-            The Foundation now holds an estimated 22,000 manuscripts at Nonthaburi: around 7,000
-            Burmese-style palm-leaf bundles and about as many in the Khun style, plus paper
-            manuscripts, stiffened cloth, wood blocks, manuscript chests, and the woven{" "}
-            <em>sarsekyo</em> ribbons that tie the loose leaves together.
-          </p>
-          <p>
-            Digitization began in 2003, when the Lumbini International Research Institute
-            photographed part of the collection with Reiyukai funding. BDRC started its own
-            programme in 2016 with the support of the Khyentse Foundation, setting up two production
-            systems and working through the collection bundle by bundle — its first major effort in
-            Pali and other Southeast Asian languages rather than Tibetan.
-          </p>
-          <p>
-            11,192 bundles are online today, catalogued down to the colour of the wrapper and the
-            length of the ribbon. The images and records are preserved with Harvard Library, and the
-            cataloguing is guided by a committee of scholars of Burmese and Pali manuscripts chaired
-            by Skilling himself.
-          </p>
+          <p>{rich(t, "skilling.story.p1")}</p>
+          <p>{rich(t, "skilling.story.p2")}</p>
+          <p>{rich(t, "skilling.story.p3")}</p>
+          <p>{rich(t, "skilling.story.p4")}</p>
         </div>
       </section>
 
       <section className="exh-timeline">
-        <span className="kicker">A working chronology</span>
-        <h2>From cabinet to archive</h2>
+        <span className="kicker">{t("skilling.timeline.kicker")}</span>
+        <h2>{t("skilling.timeline.title")}</h2>
         <div className="rail">
-          {TIMELINE.map((entry) => (
+          {content.timeline.map((entry) => (
             <div key={entry.year} className="row">
               <span className="year">{entry.year}</span>
               <span className="tick" />
@@ -641,10 +525,7 @@ function Skilling() {
             </div>
           ))}
         </div>
-        <p className="footnote">
-          Dates from BDRC's published accounts of the project (2017, 2018). The Foundation's own
-          founding date is still to be confirmed with FPL.
-        </p>
+        <p className="footnote">{t("skilling.timeline.footnote")}</p>
       </section>
 
       <section className="exh-collection">
@@ -652,36 +533,33 @@ function Skilling() {
           <AppLink href={ANNOUNCEMENT_ARTICLE} className="exh-shot tall">
             <img
               src="/assets/fpl/process-fpl-team.jpg"
-              alt="The Fragile Palm Leaves digitization team with a sample of documents"
+              alt={t("common.teamAlt")}
               loading="lazy"
             />
             <span className="cap">
-              <span className="title">The people doing it</span>
-              <span className="text">
-                The Fragile Palm Leaves digitization team, with a sample of the documents they
-                photograph. Photo BDRC, 2017.
-              </span>
+              <span className="title">{t("skilling.collection.teamTitle")}</span>
+              <span className="text">{t("skilling.collection.teamText")}</span>
             </span>
           </AppLink>
           <div className="stack">
             <AppLink href={GILT_ARTICLE} className="exh-shot small">
               <img
                 src="/assets/fpl/kammavaca-folios.jpg"
-                alt="Folios from a Kammavācā manuscript, gold and lacquer"
+                alt={t("skilling.collection.kammavacaAlt")}
                 loading="lazy"
               />
               <span className="cap">
-                <span className="title">Folios from a Kammavācā manuscript</span>
+                <span className="title">{t("skilling.collection.kammavacaTitle")}</span>
               </span>
             </AppLink>
             <AppLink href={GILT_ARTICLE} className="exh-shot small">
               <img
                 src="/assets/fpl/process-folios-ready.jpg"
-                alt="Palm-leaf folios at a digitization station, ready for imaging"
+                alt={t("skilling.collection.foliosAlt")}
                 loading="lazy"
               />
               <span className="cap">
-                <span className="title">Folios ready for imaging</span>
+                <span className="title">{t("skilling.collection.foliosTitle")}</span>
               </span>
             </AppLink>
           </div>
@@ -690,9 +568,9 @@ function Skilling() {
 
       <section className="exh-readon">
         <div className="wrap">
-          <span className="kicker">Read on</span>
+          <span className="kicker">{t("skilling.readOn.kicker")}</span>
           <div className="grid">
-            {ARTICLES.map((article) => (
+            {content.articles.map((article) => (
               <AppLink key={article.href} href={article.href} className="exh-article">
                 <span className="shot">
                   <img src={article.src} alt={article.alt} loading="lazy" />
@@ -701,7 +579,7 @@ function Skilling() {
                   <span className="kick">{article.kicker}</span>
                   <span className="title">{article.title}</span>
                   <span className="blurb">{article.blurb}</span>
-                  <span className="go">Read the article →</span>
+                  <span className="go">{t("skilling.readOn.go")}</span>
                 </span>
               </AppLink>
             ))}
@@ -713,18 +591,15 @@ function Skilling() {
         <div className="wrap">
           <div className="band">
             <div>
-              <h2>End of the exhibition</h2>
-              <p>
-                Everything shown here is open in the archive, at full resolution, with its catalogue
-                record.
-              </p>
+              <h2>{t("skilling.end.title")}</h2>
+              <p>{t("skilling.end.text")}</p>
             </div>
             <div className="actions">
               <AppLink href={COLLECTION} className="solid">
-                Open the archive
+                {t("skilling.end.open")}
               </AppLink>
               <AppLink href={EXH} className="ghost">
-                Back to chapter I
+                {t("skilling.end.back")}
               </AppLink>
             </div>
           </div>
@@ -736,15 +611,18 @@ function Skilling() {
 
 /* ---- shell -------------------------------------------------------------- */
 
-const BODY: Record<Page, () => ReactNode> = {
+const BODY: Record<Page, (props: { t: ExhT }) => ReactNode> = {
   entry: Entry,
   pali: Pali,
   skilling: Skilling,
 }
 
 export default function Exhibition({ page }: { page: Page }) {
-  const { t } = useTranslation()
-  useDocumentTitle(t(TITLE_KEY[page]))
+  const { t: tApp } = useTranslation()
+  // the page text is a namespace of its own, fetched on first visit: until it
+  // lands, the frame shows without the (otherwise key-filled) body
+  const { t, ready } = useTranslation("exhibition", { useSuspense: false })
+  useDocumentTitle(ready ? t("common.documentTitle", { title: tApp(TITLE_KEY[page]) }) : null)
 
   // Following a chapter link keeps the old scroll offset on these long pages.
   useEffect(() => {
@@ -755,9 +633,7 @@ export default function Exhibition({ page }: { page: Page }) {
   return (
     <>
       <Header />
-      <main className="exh">
-        <Body />
-      </main>
+      <main className="exh">{ready && <Body t={t} />}</main>
       <Footer />
     </>
   )

@@ -60,11 +60,26 @@
         "title": "Digital Dharma",
         "subtitle": "Gene Smith 的遗产 · 精选专区"
       },
-      "buda": { "title": "探索 BUDA 2.0", "subtitle": "佛教数字档案库" },
-      "reading": { "title": "阅览室", "subtitle": "在线研习环境" },
-      "ocr": { "title": "OCR 与 AI 工具", "subtitle": "跨数百万页检索" },
-      "mobile": { "title": "移动应用", "subtitle": "口袋中的档案库" },
-      "recentAcquisitions": { "title": "最新入藏", "subtitle": "档案库的最新增补" }
+      "buda": {
+        "title": "探索 BUDA 2.0",
+        "subtitle": "佛教数字档案库"
+      },
+      "reading": {
+        "title": "阅览室",
+        "subtitle": "在线研习环境"
+      },
+      "ocr": {
+        "title": "OCR 与 AI 工具",
+        "subtitle": "跨数百万页检索"
+      },
+      "mobile": {
+        "title": "移动应用",
+        "subtitle": "口袋中的档案库"
+      },
+      "recentAcquisitions": {
+        "title": "最新入藏",
+        "subtitle": "档案库的最新增补"
+      }
     }
   },
   "access": {

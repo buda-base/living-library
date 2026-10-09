@@ -1,0 +1,454 @@
+{
+  "common": {
+    "documentTitle": "{{title}} — Fragile Palm Leaves",
+    "image": "img.\u00a0{{num}}",
+    "allImages": "All {{count}} images of {{mw}} →",
+    "next": "Next: {{title}} →",
+    "previous": "← Previous: {{title}}",
+    "chapter3": "Chapter III",
+    "chapter4": "Chapter IV",
+    "enterChapter3": "Enter chapter III",
+    "enterChapter4": "Enter chapter IV",
+    "photo2017": "Photo BDRC, 2017",
+    "photo2018": "Photo BDRC, 2018",
+    "teamAlt": "The Fragile Palm Leaves digitization team with a sample of documents",
+    "scanningStationAlt": "A scanning station in BDRC's Bangkok office"
+  },
+  "entry": {
+    "hero": {
+      "alt": "A Fragile Palm Leaves bundle in its wrapper, embroidered with gold lotus petals, its woven ribbon coiled beside it",
+      "kicker": "Online exhibition · Open now",
+      "standfirst": "Eleven thousand Burmese-style manuscript bundles — palm leaf, gilding, lacquer and woven ribbon — rescued from the market, catalogued in Nonthaburi, and photographed leaf by leaf."
+    },
+    "facts": {
+      "online": {
+        "value": "11,192",
+        "label": "Bundles online"
+      },
+      "library": {
+        "value": "≈22,000",
+        "label": "Manuscripts in the FPL library"
+      },
+      "period": {
+        "value": "18th–19th c.",
+        "label": "Most of the collection"
+      },
+      "held": {
+        "value": "Nonthaburi",
+        "label": "Where it is held"
+      }
+    },
+    "sequence": {
+      "img1": {
+        "alt": "The bundle tied shut, gilded edges banded with vermilion, its ribbon coiled on top beside the archive's card",
+        "caption": "Tied as it arrived: cord over red lacquer covers, gilded leaves banded with vermilion, the woven ribbon coiled on top — and the archive's own card, which stays in frame."
+      },
+      "img2": {
+        "alt": "The two red lacquer covers, outer faces, with a cotton band around the middle",
+        "caption": "The covers, outer faces: red lacquer, held by the plain cotton band the catalogue records with them."
+      },
+      "img3": {
+        "alt": "The top cover and a plain leaf, both carrying a purple ink-pad stamp",
+        "caption": "An ink-pad stamp, on the cover and again on a spare leaf, names where the manuscript lived: Ū: Nandathaya, Veluvan monastery, Shwebo."
+      },
+      "img4": {
+        "alt": "Two gilded leaves incised with Burmese script",
+        "caption": "Then the text itself — <em>abhidhammatthasaṅgaha pāṭh</em>, incised in Burmese letters on gilded palm leaf."
+      }
+    },
+    "note": {
+      "eyebrow": "Curatorial note",
+      "lede": "Almost every bundle here arrived wrapped, tied and gilded.",
+      "p1": "The catalogue records the cloth and the ribbon as carefully as the text — because for most of these manuscripts, that is what survived intact.",
+      "p2": "In the early 1990s the scholar Peter Skilling and BDRC's founder E. Gene Smith heard that Buddhist manuscripts were being sold in the markets of northern Thailand. In Kengtung they found baskets of palm-leaf manuscripts on sale as souvenirs. The preservation effort Skilling started in response became the Fragile Palm Leaves Foundation, which now holds an estimated 22,000 manuscripts at Nonthaburi, near Bangkok.",
+      "p3": "BDRC began digitizing the collection in 2016 with the support of the Khyentse Foundation, and photographed a further 300 bundles with the British Library's Endangered Archives Programme and Arcadia. Eleven thousand one hundred and ninety-two bundles are online today; the images and records are preserved with Harvard Library.",
+      "p4": "Twelve of them are shown here, in the order the archive photographed them: wrapper first, then ribbon, then covers, then the leaves. Each plate opens the full scan in the Buddhist Digital Archives."
+    },
+    "credits": {
+      "collection": {
+        "label": "Collection",
+        "value": "Fragile Palm Leaves Foundation, Nonthaburi"
+      },
+      "digitization": {
+        "label": "Digitization",
+        "value": "BDRC, since 2016"
+      },
+      "funding": {
+        "label": "Funding",
+        "value": "Khyentse Foundation; British Library EAP & Arcadia (300 bundles)"
+      },
+      "objects": {
+        "label": "Objects on show",
+        "value": "12 of 11,192"
+      },
+      "footnote": "Figures counted from BDRC collection bdr:PR1FPL01, September 2026. Curator credit and rights line still to confirm."
+    },
+    "chapters": {
+      "making": {
+        "title": "Making a bundle",
+        "blurb": "Palm, stylus, gilding, cord."
+      },
+      "plates": {
+        "title": "The plates",
+        "blurb": "Twelve objects, as photographed."
+      },
+      "pali": {
+        "title": "Pali in Burmese script",
+        "blurb": "Root texts and their nissaya."
+      },
+      "skilling": {
+        "title": "The Skilling Collection",
+        "blurb": "From a Kengtung market to an open archive."
+      }
+    },
+    "making": {
+      "eyebrow": "Chapter I",
+      "title": "Making a bundle",
+      "p1": "The leaves are cut from the palm, boiled, dried flat under weight and polished until a stylus will glide. The scribe incises the text without ink; soot and oil are rubbed across the surface afterwards, settling into the cuts and blackening the letters in a single pass. Two holes are pierced through every leaf for the cord.",
+      "p2": "Then the bundle is finished like an object: edges gilded and banded with vermilion, teak covers lacquered red, the whole tied with a woven <em>sarsekyo</em> ribbon — 22 cm to 773 cm long in this collection, most around 357 cm — and wrapped in printed cotton. The chips below are counted from the 10,395 catalogued bundles that carry a description.",
+      "materials": {
+        "gilded": "Gilded leaves · 8,116",
+        "redLacquer": "Red lacquer covers · 7,164",
+        "vermilion": "Vermilion band · 5,818",
+        "teak": "Teak covers · 2,933",
+        "printedCotton": "Printed cotton wrapper · 2,631",
+        "cottonRibbon": "Woven cotton ribbon · 2,497",
+        "silkRibbon": "Woven silk ribbon · 646",
+        "thayo": "Thayo relief lacquer · 180"
+      },
+      "figure": {
+        "alt": "Palm-leaf folios laid out at a BDRC digitization station, ready for imaging",
+        "caption": "A digitization station with palm-leaf folios ready for imaging."
+      }
+    },
+    "quote": {
+      "text": "“Traveling to Kengtung, Burma, they were alarmed to find that the reports were true — baskets of palm-leaf manuscripts were being sold as souvenirs.”",
+      "source": "BDRC · “The Gilt Manuscripts of the Fragile Palm Leaves Collection”, 2018"
+    },
+    "closer": {
+      "eyebrow": "Look closer",
+      "title": "Anatomy of a leaf",
+      "object": "Leaf 7 of <em>sut pādheyya pāḷi-tō</em> — teak covers with black and red lacquer on the edges, and lacquered leaves.",
+      "alt": "A single palm leaf incised with Burmese round script, two string holes, lacquered right edge",
+      "hotspots": {
+        "stringHole": {
+          "title": "String hole",
+          "text": "Two holes per leaf, at a third and two thirds of its length. The cord runs through them and the stack is bound between covers."
+        },
+        "script": {
+          "title": "Incised script",
+          "text": "Burmese round letters, cut with a stylus — the curves keep the point from splitting the grain. Soot and oil blacken the cuts."
+        },
+        "unwrittenEnd": {
+          "title": "The unwritten end",
+          "text": "Text stops short of the edge. This is where the leaf is held, and where wear shows first."
+        },
+        "edge": {
+          "title": "Lacquered edge",
+          "text": "Black and red lacquer on the edges, matching the covers — recorded in the catalogue as this bundle's finish."
+        }
+      },
+      "button": "Open all 489 images in BUDA"
+    },
+    "plates": {
+      "kicker": "Chapter II · The plates",
+      "title": "Twelve objects, shown as scanned",
+      "browse": "Browse all 11,192 bundles →",
+      "team": "The Fragile Palm Leaves digitization team, with a sample of the documents they photograph.",
+      "plate1": {
+        "alt": "Bundle wrapped in printed cotton, white flowers on red, with its inscribed silk ribbon",
+        "caption": "A multiple-text manuscript in its wrapper: white flowers on red, doubled with bluish leaf motifs. The silk ribbon, inscribed, runs 433 cm."
+      },
+      "plate2": {
+        "alt": "Indigo floral wrapper with an orange woven ribbon laid across it",
+        "caption": "Woven cotton floral patterns sewn onto a coarse cotton ground — the wrapper of <em>anusandhikkamadīpaka</em>."
+      },
+      "plate3": {
+        "alt": "Wrapper printed in a pink and white zig-zag, with a coiled ribbon",
+        "caption": "White and pink squares in a zig-zag, doubled with golden-green and purple velvet; badly damaged. Ribbon 285 cm."
+      },
+      "plate4": {
+        "alt": "Dark floral wrapper with a pink and red inscribed ribbon",
+        "caption": "Printed cotton over woven silk, catalogued “in prestine condition”. Inscribed silk ribbon, 465 cm."
+      },
+      "plate5": {
+        "alt": "Checked cloth wrapper with a purple cord coiled on top",
+        "caption": "A wrapper of woven cotton checks. The fly title piece — the strip naming the text — belongs to this bundle, which is not always the case."
+      },
+      "plate6": {
+        "alt": "Pale wrapper crossed by a red ribbon woven with Burmese lettering",
+        "caption": "A 140 cm fragment of an inscribed ribbon — the text woven into the binding itself."
+      },
+      "plate7": {
+        "alt": "Two red lacquered wooden covers, glossy, pierced by string holes",
+        "caption": "The covers of a <em>kammavā ganthi</em>, opened: red lacquer, and the two holes that take the cord. Inside, gilded leaves with a vermilion band."
+      },
+      "plate8": {
+        "alt": "Bundle with gilded leaf edges and a vermilion band, tied shut",
+        "caption": "Teak covers gilded and banded with vermilion, black lacquer inside. Four unidentified Pali-Burmese leaves were found in the bundle."
+      },
+      "plate9": {
+        "alt": "Gilded bundle with its woven ribbon coiled beside it",
+        "caption": "Gilded leaves with a vermilion band, and the decorated cotton ribbon coiled where the photographer left it."
+      },
+      "plate10": {
+        "alt": "Bundle with red lacquer covers and gold spray-painted leaves",
+        "caption": "Gold spray-painted leaves; the titles written in white paint on the top cover."
+      },
+      "plate11": {
+        "alt": "Bundle with black lacquered leaves and a plain cotton ribbon",
+        "caption": "Black and red lacquer on leaves and edges, plain woven cotton ribbon — the bundle whose leaf is shown above."
+      },
+      "plate12": {
+        "alt": "An orange woollen ribbon coiled on a red printed cotton wrapper with white flowers",
+        "caption": "An orange woollen ribbon, coiled on the printed cotton wrapper it ties — four Jātaka stories in <em>nissaya</em>."
+      }
+    },
+    "doors": {
+      "kicker": "Continue",
+      "paliAlt": "A gilded palm leaf incised with Pali in Burmese script",
+      "paliBlurb": "One canonical language, written in Burmese letters, and the word-by-word translations that grew around it.",
+      "skillingBlurb": "From baskets of manuscripts in a Kengtung market to 11,192 bundles anyone can open."
+    }
+  },
+  "pali": {
+    "hero": {
+      "alt": "Two gilded palm leaves incised with Pali in Burmese script",
+      "standfirst": "Pali has no script of its own. In this collection it is written in Burmese letters, and it rarely travels alone: a quarter of the bundles are <em>nissaya</em> — the Pali broken into words with a Burmese gloss after each one."
+    },
+    "meta": {
+      "objects": {
+        "label": "Objects in chapter",
+        "value": "6 of 11,192 bundles"
+      },
+      "script": {
+        "label": "Script",
+        "value": "Burmese (ScriptMymr) — 4,698 records say so, none says otherwise"
+      },
+      "titles": {
+        "label": "Titles",
+        "value": "8,823 in Pali transliteration, 1,529 in Burmese script"
+      },
+      "support": {
+        "label": "Support",
+        "value": "Palm leaf — 10,341 bundles; 2 on paper"
+      },
+      "status": {
+        "label": "Catalogue status",
+        "value": "10,352 of 11,192 titled; 10,395 described"
+      }
+    },
+    "sequence": {
+      "img1": {
+        "alt": "The bundle tied with a ribbon woven with Burmese letters, a second striped ribbon laid below",
+        "caption": "Tied with its own text: the shorter ribbon is woven with Burmese lettering, the longer striped piece lies below it. The catalogue counts them as one ribbon cut in two — 41 cm and 95 cm, the inscription on the shorter."
+      },
+      "img2": {
+        "alt": "Two broad covers in glossy red lacquer, each pierced twice",
+        "caption": "The covers: broad red lacquer, unornamented, pierced twice for the cord that holds the leaves."
+      },
+      "img3": {
+        "alt": "The top cover and a pale board inscribed in ink, a pink cord threaded through the string hole",
+        "caption": "Under the cover, a board inscribed by hand in Burmese, with a pink cord still threaded through the string hole."
+      },
+      "img4": {
+        "alt": "The opening leaves, text beginning after a blank left end, a pink cord still threaded through",
+        "caption": "The opening leaves, the pink cord still threaded through them. The text starts only after the blank left end — the part of the leaf that is held."
+      },
+      "img5": {
+        "alt": "Two very broad gilded palm leaves incised with unusually large Burmese script",
+        "caption": "“Very large and broad gilded leaves, large script” — the catalogue's own words for <em>suddhan kammavā</em>, a text of 34 images in all."
+      }
+    },
+    "essay": {
+      "lede": "Two thirds of the titles are Pali, a third Burmese.",
+      "p1": "Most of the time they are the same manuscript, taking turns line by line.",
+      "p2": "A <em>nissaya</em> cuts the Pali into short phrases and follows each with its Burmese equivalent. It is a translation, a teaching aid and a commentary at once, and it is how the canon was actually read in Burmese monasteries. 2,662 bundles in this collection carry one — more than the root texts do on their own.",
+      "p3": "The rest of the shelf follows the same logic of layers: 1,125 commentaries (<em>aṭṭhakathā</em>), 944 sub-commentaries (<em>ṭīkā</em>), 700 bundles of Kaccāyana grammar and its <em>sandhi</em> sections — the apparatus you need before the canon will open at all.",
+      "more": "Search the collection in BUDA",
+      "figure": "Gilded leaves with a vermilion band, from <em>abhidhammatthasaṅgaha pāṭh</em>."
+    },
+    "genres": {
+      "kicker": "Six kinds of book",
+      "title": "One language, layer upon layer",
+      "footnote": "Counted by title across all 11,192 records in bdr:PR1FPL01, September 2026. A bundle carrying both a root text and its gloss is counted in both rows.",
+      "nissaya": {
+        "role": "Pali, glossed into Burmese",
+        "count": "2,662 bundles",
+        "note": "The Pali is cut into short phrases, each followed by its Burmese equivalent. Not a crib but the standard form of monastic study — the largest single category in the collection."
+      },
+      "path": {
+        "role": "Root text",
+        "count": "1,585 bundles",
+        "note": "The text alone, without gloss or commentary. Often the volume a nissaya was copied against."
+      },
+      "atthakatha": {
+        "role": "Commentary",
+        "count": "1,125 bundles",
+        "note": "The classical commentaries. Spelled two ways in the catalogue (aṭṭhakathā, aṭhakathā) — both are counted here."
+      },
+      "tika": {
+        "role": "Sub-commentary",
+        "count": "944 bundles",
+        "note": "Commentary on the commentary; the layer where Burmese scholastic work of the 17th–19th centuries is found."
+      },
+      "kaccayana": {
+        "role": "Grammar",
+        "count": "700 bundles",
+        "note": "The Pali grammar of Kaccāyana and its sandhi sections — the apparatus a student met before the canon."
+      },
+      "kammavaca": {
+        "role": "Monastic ritual",
+        "count": "27 titles",
+        "note": "Ordination and other formal acts. BDRC counts over a hundred kammavācā in the wider FPL holdings; these are the ones the catalogue names as such."
+      }
+    },
+    "objects": {
+      "title": "Selected manuscripts",
+      "hint": "Six objects · each opens its record in BUDA",
+      "patipath": {
+        "alt": "A gold spray-painted leaf incised with Burmese script",
+        "meta": "Burmese script · 631 images · gold spray-painted leaves"
+      },
+      "sut": {
+        "alt": "A lacquered palm leaf densely incised with Burmese round script",
+        "meta": "Burmese script · 489 images · black and red lacquered leaves"
+      },
+      "kammava": {
+        "alt": "A gilded leaf from a kammavā manuscript",
+        "meta": "Burmese script · 204 images · one of 27 kammavācā titles here"
+      },
+      "vinaya": {
+        "alt": "Two gilded leaves of a Vinaya text",
+        "meta": "Burmese script · 327 images · multiple-text manuscript"
+      },
+      "kankha": {
+        "alt": "A gilded leaf of the Kaṅkhāvitaraṇī",
+        "meta": "Burmese script · 253 images · gilded leaves, teak covers"
+      },
+      "bhuridat": {
+        "alt": "Two palm leaves densely incised with Burmese script",
+        "meta": "Burmese script · 303 images · four Jātaka stories, glossed"
+      }
+    },
+    "door": {
+      "num": "Next · Chapter IV",
+      "blurb": "Thirty years of gathering, and what happens to a private library when it becomes public."
+    }
+  },
+  "skilling": {
+    "hero": {
+      "alt": "A woven sarsekyo ribbon coiled on the gilded edges of a bundle, red lacquer cover at the edge",
+      "standfirst": "A preservation effort begun when Peter Skilling found palm-leaf manuscripts on sale as souvenirs — now a foundation at Nonthaburi holding some 22,000 of them, and an open archive of 11,192."
+    },
+    "facts": {
+      "library": {
+        "value": "≈22,000",
+        "label": "Manuscripts in the library"
+      },
+      "online": {
+        "value": "11,192",
+        "label": "Bundles online"
+      },
+      "kept": {
+        "value": "Nonthaburi",
+        "label": "Where it is kept"
+      },
+      "since": {
+        "value": "Since 2016",
+        "label": "BDRC digitization"
+      }
+    },
+    "sequence": {
+      "img1": {
+        "alt": "The bundle tied shut, its striped silk ribbon laid out beside it",
+        "caption": "The bundle as it comes off the shelf, with its woven silk ribbon unwound beside it — bands of yellow, green, red and white."
+      },
+      "img2": {
+        "alt": "The red lacquer covers opened, the shaped fly title piece resting between them",
+        "caption": "The broad red lacquer covers, opened, with the fly title piece between them: the shaped strip that names the text, its owner and its donor."
+      },
+      "img3": {
+        "alt": "A broad red lacquer cover above the plain gilded board beneath it",
+        "caption": "The top cover and the board beneath — the plain face where a later hand has added its own note."
+      }
+    },
+    "story": {
+      "lede": "Collections like this one are usually described as rescued.",
+      "p1": "This one literally was: bought off market stalls where palm-leaf manuscripts were being sold as souvenirs. In the early 1990s Peter Skilling and E. Gene Smith, BDRC's founder, heard reports that Buddhist manuscripts were being sold in the markets of northern Thailand and the countries next door. They travelled to Kengtung, in Burma, and found the reports were true. What Skilling started in response became the Fragile Palm Leaves Foundation.",
+      "p2": "The Foundation now holds an estimated 22,000 manuscripts at Nonthaburi: around 7,000 Burmese-style palm-leaf bundles and about as many in the Khun style, plus paper manuscripts, stiffened cloth, wood blocks, manuscript chests, and the woven <em>sarsekyo</em> ribbons that tie the loose leaves together.",
+      "p3": "Digitization began in 2003, when the Lumbini International Research Institute photographed part of the collection with Reiyukai funding. BDRC started its own programme in 2016 with the support of the Khyentse Foundation, setting up two production systems and working through the collection bundle by bundle — its first major effort in Pali and other Southeast Asian languages rather than Tibetan.",
+      "p4": "11,192 bundles are online today, catalogued down to the colour of the wrapper and the length of the ribbon. The images and records are preserved with Harvard Library, and the cataloguing is guided by a committee of scholars of Burmese and Pali manuscripts chaired by Skilling himself."
+    },
+    "timeline": {
+      "kicker": "A working chronology",
+      "title": "From cabinet to archive",
+      "footnote": "Dates from BDRC's published accounts of the project (2017, 2018). The Foundation's own founding date is still to be confirmed with FPL.",
+      "kengtung": {
+        "year": "Early 1990s",
+        "title": "Kengtung",
+        "text": "Peter Skilling and E. Gene Smith follow reports of manuscripts on sale in northern Thai markets, and find baskets of palm leaves sold as souvenirs."
+      },
+      "foundation": {
+        "year": "1990s",
+        "title": "The Foundation",
+        "text": "Skilling launches a preservation effort that becomes the Fragile Palm Leaves Foundation. Founding date to confirm."
+      },
+      "lumbini": {
+        "year": "2003",
+        "title": "First digitization",
+        "text": "The Lumbini International Research Institute begins photographing the collection, funded by the Reiyukai Foundation."
+      },
+      "bdrc": {
+        "year": "2016",
+        "title": "BDRC begins",
+        "text": "Two production systems are set up with support from the Khyentse Foundation — BDRC's first major effort outside Tibetan material."
+      },
+      "committee": {
+        "year": "2017",
+        "title": "A committee forms",
+        "text": "The project is announced, with scholarly advisors chaired by Skilling: Christian Lammerts, Alexey Kirichenko, Mark Allon, Naomi Appleton."
+      },
+      "today": {
+        "year": "Today",
+        "title": "Open in BUDA",
+        "text": "11,192 bundles online, 300 of them photographed with the British Library's EAP and Arcadia; images and records preserved with Harvard Library."
+      }
+    },
+    "collection": {
+      "teamTitle": "The people doing it",
+      "teamText": "The Fragile Palm Leaves digitization team, with a sample of the documents they photograph. Photo BDRC, 2017.",
+      "kammavacaAlt": "Folios from a Kammavācā manuscript, gold and lacquer",
+      "kammavacaTitle": "Folios from a Kammavācā manuscript",
+      "foliosAlt": "Palm-leaf folios at a digitization station, ready for imaging",
+      "foliosTitle": "Folios ready for imaging"
+    },
+    "readOn": {
+      "kicker": "Read on",
+      "go": "Read the article →",
+      "announcement": {
+        "kicker": "Announcement · 2017",
+        "title": "Announcing the Fragile Palm Leaves Digitization Project",
+        "blurb": "BDRC's first major effort in Pali and other Southeast Asian languages, in collaboration with Peter Skilling and the FPL Foundation."
+      },
+      "gilt": {
+        "kicker": "From the archive · 2018",
+        "title": "The Gilt Manuscripts of the Fragile Palm Leaves Collection",
+        "blurb": "Layers of lacquer, gold leaf and stylized script: the ornate Burmese Kammavācā made for ordinations, and why they flake.",
+        "alt": "Folios from a Kammavācā manuscript in gold and lacquer"
+      },
+      "scholars": {
+        "kicker": "For scholars · 2022",
+        "title": "What the Buddhist Digital Archives Offers Scholars: A Case Study in Pali Literature",
+        "blurb": "Working through the Pali holdings in BUDA — what a reader can actually do with the catalogue and the scans.",
+        "alt": "Two gilded leaves of a Vinaya manuscript"
+      }
+    },
+    "end": {
+      "title": "End of the exhibition",
+      "text": "Everything shown here is open in the archive, at full resolution, with its catalogue record.",
+      "open": "Open the archive",
+      "back": "Back to chapter I"
+    }
+  }
+}

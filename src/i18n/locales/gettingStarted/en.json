@@ -1,0 +1,1082 @@
+{
+  "common": {
+    "documentTitle": "{{title}} — BUDA Orientation",
+    "ctaBdrc": "Read on bdrc.io →",
+    "ctaOrientation": "Orientation →",
+    "ctaArchives": "Open in the archives →",
+    "guide": {
+      "sidebar": "The sidebar and result cards are explained in <guide>Reading a BUDA results page</guide>.",
+      "cards": "The cards and filters are explained in <guide>Reading a BUDA results page</guide>.",
+      "badges": "The cards and badges are explained in <guide>Reading a BUDA results page</guide>."
+    },
+    "works": "Works",
+    "teachers": "Teachers",
+    "schools": {
+      "bon": "Bon",
+      "nyingma": "Nyingma",
+      "geluk": "Geluk",
+      "kagyu": "Kagyu",
+      "sakya": "Sakya",
+      "jonang": "Jonang",
+      "rime": "Rime",
+      "kadam": "Kadam",
+      "shije": "Shije",
+      "poetry": "Poetry",
+      "history": "History",
+      "karchak": "Notice of Contents"
+    },
+    "read": "Read →",
+    "startHere": "Start here",
+    "card": {
+      "pali": {
+        "title": "Pali & Southeast Asia",
+        "body": "Palm-leaf manuscripts of the Theravāda world."
+      },
+      "faq": {
+        "title": "Frequently Asked Questions",
+        "body": "Accounts, downloads, and the questions readers ask most."
+      },
+      "access": {
+        "title": "Access Policies"
+      },
+      "guide": {
+        "title": "The full user guide"
+      },
+      "filters": {
+        "title": "Search Filters"
+      },
+      "workVersion": {
+        "title": "Work vs. Version"
+      },
+      "viewer": {
+        "title": "Image and E-text Viewer"
+      },
+      "welcome": {
+        "title": "The Digital Archives",
+        "body": "The front door, if you are new here."
+      },
+      "discovery": {
+        "title": "From Discovery to Digitization"
+      },
+      "programs": {
+        "title": "BDRC Programs"
+      },
+      "medical": {
+        "title": "Medical & Astrological Literature"
+      },
+      "bon": {
+        "title": "Rare Bön Texts"
+      },
+      "women": {
+        "title": "Women's Works in the Archive"
+      },
+      "matho": {
+        "title": "The Matho Fragments"
+      },
+      "martin": {
+        "title": "Dan Martin's Tibetan Histories"
+      },
+      "thailand": {
+        "title": "BDRC in Thailand"
+      },
+      "gilt": {
+        "title": "The Gilt Manuscripts"
+      },
+      "cambodia": {
+        "title": "Treasures from Cambodia"
+      },
+      "network": {
+        "title": "Sanskrit & Chinese Library Network",
+        "body": "The collaboration that extended BDRC beyond Tibetan material."
+      },
+      "woodblock": {
+        "title": "The Digital Woodblock"
+      },
+      "tulku": {
+        "title": "Tulku Lines and Networks"
+      },
+      "derge": {
+        "title": "The Derge Printing House"
+      },
+      "lamyig": {
+        "title": "Lamyig: Books of Travel"
+      }
+    },
+    "eyebrow": {
+      "startHere": "BUDA Orientation · Start Here",
+      "traditions": "BUDA Orientation · Traditions",
+      "catalog": "BUDA Orientation · The Catalog"
+    },
+    "section": {
+      "find": "What you will find",
+      "why": "Why enter here",
+      "deeper": "Go deeper",
+      "arriveQuery": "When you arrive on a BUDA query page",
+      "reading": "Further reading"
+    },
+    "openRecord": "Open the record →"
+  },
+  "index": {
+    "title": "Find your way into the archive",
+    "documentTitle": "Getting started — The Buddhist Digital Archives",
+    "description": "Orientation pages for every door into BUDA: traditions, collections, people, places, topics, and more.",
+    "eyebrow": "BUDA Orientation",
+    "standfirst": "Each page below opens one door into the Buddhist Digital Archives: what lies behind it, why you might take it, and how to read what you find when you arrive.",
+    "start": {
+      "welcome": {
+        "body": "What BUDA is and what it holds."
+      },
+      "search": {
+        "body": "Scripts, spellings, and full-text search."
+      },
+      "results": {
+        "title": "Reading a Results Page",
+        "body": "Filters, cards, record numbers, access levels."
+      },
+      "recent": {
+        "body": "The newest scans in the archive."
+      }
+    },
+    "traditions": {
+      "title": "The four traditions",
+      "tibetan": {
+        "title": "Tibetan",
+        "body": "A thousand years of Tibetan writing."
+      },
+      "sanskrit": {
+        "title": "Sanskrit",
+        "body": "Rare survivals in the source language."
+      },
+      "chinese": {
+        "title": "Chinese",
+        "body": "The canon that crossed East Asia."
+      }
+    },
+    "catalog": {
+      "title": "Ways into the catalog",
+      "canon": {
+        "body": "Kangyur and Tengyur, edition by edition."
+      },
+      "schools": {
+        "body": "Nyingma to Geluk, one lineage at a time."
+      },
+      "collections": {
+        "body": "The archive by provenance."
+      },
+      "pl480": {
+        "body": "The reprints that seeded BDRC."
+      },
+      "people": {
+        "body": "Authors, translators, lineage teachers."
+      },
+      "places": {
+        "body": "Monasteries, printeries, hermitages."
+      },
+      "topics": {
+        "body": "Browse by subject, meditation to medicine."
+      },
+      "formats": {
+        "body": "Manuscripts, woodblocks, modern editions."
+      },
+      "etexts": {
+        "body": "The searchable layer of the archive."
+      }
+    }
+  },
+  "welcome": {
+    "title": "Welcome to the Digital Archives",
+    "description": "What BUDA is, what it holds, and how to find your way in.",
+    "standfirst": "BUDA is the reading room of the Buddhist Digital Resource Center: <strong>30 million pages</strong> of Buddhist literature, photographed from the original books and free to read.",
+    "cta": "Enter the Archives",
+    "find": {
+      "p1": "The archive holds two kinds of material. <strong>Scans</strong> are photographs of physical books: palm-leaf manuscripts, woodblock prints, hand-copied volumes, modern editions. <strong>E-texts</strong> are electronic transcriptions of those same works, which you can search inside, copy from, and cite. Around both sits a catalog that connects every text to its authors, its editions, the places where it was written or printed, and the subjects it treats.",
+      "p2": "The collection spans the four great textual traditions of Buddhism: Tibetan, Pali and Southeast Asian, Sanskrit, and Chinese. Much of it survives in no other copy, and new scans arrive continuously from digitization teams working with monasteries, national libraries, and private collections."
+    },
+    "why": {
+      "body": "This is the front door. If you already know what you are looking for, the search box will take you straight to it, in whichever script or spelling you have. If you are exploring, the doors below lead into the archive one tradition, one collection, or one question at a time."
+    },
+    "arrive": {
+      "title": "When you arrive",
+      "step1": "The <strong>search box</strong> sits at the top of the page. It accepts Tibetan in Unicode, Wylie transliteration, or rough phonetics, as well as English and other languages.",
+      "step2": "Below it, four <strong>tradition doors</strong> scope the archive to Tibetan, Pali and Southeast Asian, Sanskrit, or Chinese material.",
+      "step3": "Further down, <strong>Recent Acquisitions</strong> lists the newest scans, with a filter sidebar for narrowing by collection, language, genre, and more.",
+      "step4": "Reading is free and requires no account. Signing in adds conveniences, nothing more.",
+      "guide": "First time on a results page? <guide>Here is how to read one.</guide>"
+    },
+    "deeper": {
+      "tibetan": {
+        "body": "A thousand years of Tibetan writing, the largest corpus in the archive."
+      },
+      "chinese": {
+        "body": "The canon that carried Buddhism across East Asia."
+      },
+      "search": {
+        "body": "One box over everything, in Tibetan script, Wylie, phonetics, or English."
+      },
+      "canon": {
+        "body": "The Kangyur and Tengyur, edition by edition."
+      },
+      "recent": {
+        "body": "The newest scans, straight from the digitization teams."
+      }
+    },
+    "about": {
+      "title": "About BUDA",
+      "intro": "The platform, the organization, and the terms of access.",
+      "buda": {
+        "title": "The Buddhist Digital Archives",
+        "body": "What BUDA is and how it was built as a collaborative platform."
+      },
+      "access": {
+        "body": "Why some texts are open and others are not."
+      },
+      "bdrc": {
+        "title": "About BDRC",
+        "body": "The nonprofit behind the archive, and the work it does."
+      }
+    }
+  },
+  "search": {
+    "title": "Searching the Archives",
+    "description": "How BUDA search works: scripts, spellings, and full-text search inside e-texts.",
+    "standfirst": "One search box over the entire archive: titles, authors, places, topics, and the full text of every e-text.",
+    "cta": "Open the search page",
+    "find": {
+      "p1": "Search reaches both layers of the archive: the <strong>catalog</strong> (titles, people, places, topics, collections) and the <strong>inside of every e-text</strong>, so a phrase from a prayer or a treatise can lead you to the page where it occurs.",
+      "p2": "You do not need to spell anything perfectly. Tibetan can be typed in Unicode, in Wylie transliteration, or in rough phonetics: <em>chenrezik</em> will find <em>spyan ras gzigs</em>. Titles and names have many forms, and the catalog records the variants, so an approximate attempt usually lands."
+    },
+    "why": {
+      "body": "Search is the fastest route when you have a name, a title, or a phrase, however imperfectly you can render it. When you have only an interest, the browsing doors serve better: the <orientation>orientation pages</orientation> lead in by tradition, school, subject, or collection."
+    },
+    "arrive": {
+      "step1": "An unfiltered search returns everything at once: texts, people, places, and topics mixed together. The <strong>Type</strong> filter in the sidebar separates them.",
+      "step2": "A match <strong>inside an e-text</strong> shows the passage with your phrase highlighted; a match on a <strong>title or name</strong> shows the catalog record. The two look different for a reason.",
+      "step3": "Filters combine. Narrow a search by language, tradition, genre, or century after the first results appear rather than trying to build the perfect query up front."
+    },
+    "deeper": {
+      "etexts": {
+        "body": "The searchable layer: what it is and how far it reaches."
+      },
+      "people": {
+        "body": "When the name you have is a person, start from their record instead."
+      },
+      "topics": {
+        "body": "When you have an interest rather than a name."
+      }
+    },
+    "guide": {
+      "intro": "Detailed help for getting more out of search.",
+      "common": {
+        "title": "Common Searches",
+        "body": "The searches most readers need, worked through step by step."
+      },
+      "filters": {
+        "body": "Every facet in the sidebar, explained."
+      },
+      "workVersion": {
+        "body": "The distinction that shapes how results are grouped."
+      },
+      "tips": {
+        "title": "Tips & Tricks",
+        "body": "Practical advice for searching Tibetan, Sanskrit, and Pali."
+      }
+    }
+  },
+  "readingResults": {
+    "title": "Reading a BUDA Results Page",
+    "description": "The filter sidebar, the result card, record numbers, and access levels, explained once.",
+    "eyebrow": "BUDA Orientation · Help",
+    "standfirst": "Nearly every door into the archive lands on the same interface. Five minutes here and none of it will puzzle you again.",
+    "cta": "Open a results page",
+    "sidebar": {
+      "title": "The filter sidebar",
+      "intro": "Every results page carries a sidebar of filters. Click any value to narrow the list; the counts beside each value update as you go, and applied filters can be removed with one click.",
+      "item1": "<strong>In Collection</strong> — the archive or project the item belongs to",
+      "item2": "<strong>Type</strong> — text, person, place, topic, or collection record",
+      "item3": "<strong>Author</strong> — the attributed writer",
+      "item4": "<strong>E-text</strong> and <strong>Scans</strong> — what you can read, and under what access",
+      "item5": "<strong>Print method</strong> — manuscript, woodblock, modern edition",
+      "item6": "<strong>Tradition</strong> — school of Tibetan Buddhism, or Bön",
+      "item7": "<strong>Genre</strong>, <strong>Language</strong>, <strong>Script</strong>, <strong>Century</strong> — what, in what, how written, and when"
+    },
+    "card": {
+      "title": "The result card",
+      "body": "Each card shows the title (often in transliteration), the collection it belongs to, a thumbnail of the physical volume, badges for its type and for e-text availability, and a line reporting scan access. A timestamp appears on recency-sorted pages. Click anywhere on the card to open the full record."
+    },
+    "records": {
+      "title": "Record numbers",
+      "intro": "Every record has an identifier, and the letters carry meaning. You will meet these constantly, in the interface and in scholarly citations of BDRC resources:",
+      "headPrefix": "Prefix",
+      "headWhat": "What it names",
+      "wa": "a work in the abstract — the text itself, across all its copies",
+      "mw": "one version or edition of a work — the record you usually cite",
+      "w": "a set of scans — the photographed volumes",
+      "ie": "an e-text",
+      "p": "a person",
+      "g": "a place",
+      "t": "a topic",
+      "pr": "a collection"
+    },
+    "access": {
+      "title": "Access levels",
+      "body": "Most of the archive is <strong>Open Access</strong>: every page image freely viewable. Where the badge says otherwise, there is a reason. <strong>40-page extract</strong> means the work is under copyright and only the first and last twenty images are shown. <strong>Internet Archive only</strong> means the full scans are borrowable through our partner's Open Library program. A small number of works are <strong>restricted</strong> at the request of the communities that entrusted them to us, in keeping with traditional limits on their circulation; the record explains how to inquire."
+    },
+    "layers": {
+      "title": "Scans and e-texts",
+      "body": "These are the archive's two layers, and a work can have either or both. <strong>Scans</strong> are photographs of the physical pages: complete and faithful, but not searchable inside. <strong>E-texts</strong> are transcriptions of the words: searchable and copyable, with a quality badge from manually reviewed down to rough OCR. When a work has both, its page lets you switch between them, so you can search in the e-text and verify against the original image."
+    },
+    "guide": {
+      "intro": "Each of these covers one part of the interface in more detail.",
+      "filters": {
+        "body": "Every facet in the sidebar, explained one by one."
+      },
+      "sorting": {
+        "title": "Sorting Search Results",
+        "body": "Changing the order of what you see."
+      },
+      "workVersion": {
+        "body": "The distinction behind the WA and MW numbers above."
+      },
+      "viewer": {
+        "body": "Reading, comparing, and downloading a text once you open it."
+      },
+      "access": {
+        "body": "The reasoning behind each access level, first set out by Gene Smith."
+      }
+    }
+  },
+  "recentAcquisitions": {
+    "title": "Recent Acquisitions",
+    "description": "The newest scans in the archive, published as digitization teams deliver them.",
+    "standfirst": "The living edge of the archive: the newest scans, published as soon as digitization teams deliver them.",
+    "cta": "See the newest scans",
+    "find": {
+      "p1": "The archive is not a finished museum. BDRC teams and partners photograph texts in monasteries, national libraries, and private collections across Asia, and the results appear here on a rolling basis. A palm-leaf manuscript photographed in Bangkok a few weeks ago, a Mongolian xylograph, a volume from a village temple: this page is where they surface first.",
+      "p2": "Each entry carries a timestamp, so you can see at a glance how recently it joined the collection."
+    },
+    "why": {
+      "body": "If you work on a particular region, collection, or genre, checking this page periodically is the easiest way to catch new material in your field before it is widely known. For everyone else, it is simply the best proof that the archive is alive and growing."
+    },
+    "arrive": {
+      "step1": "Results are sorted <strong>newest first</strong> by the date a work's scans first entered the archive.",
+      "step2": "Each card shows how long ago the scans arrived (\"16 days ago\"), along with the collection the work belongs to.",
+      "step3": "To follow one project, apply the <strong>Collection</strong> or <strong>Language</strong> filter and keep the newest-first sort. The list then becomes a progress report for that project alone."
+    },
+    "deeper": {
+      "collections": {
+        "body": "The archive by provenance: the projects and libraries these scans come from."
+      },
+      "pali": {
+        "body": "Where much of the newest material originates."
+      }
+    },
+    "reading": {
+      "intro": "How new material reaches the archive.",
+      "discovery": {
+        "body": "The journey of a text from a shelf in Tibet to a page you can open."
+      },
+      "backlog": {
+        "title": "Diving into the Backlog",
+        "body": "On the texts waiting in the queue, and the work of bringing them out."
+      },
+      "programs": {
+        "body": "The digitization and preservation work behind every new arrival."
+      }
+    }
+  },
+  "traditionTibetan": {
+    "title": "The Tibetan Tradition",
+    "description": "A thousand years of Tibetan writing: the canon, collected works, histories, and the wider arts and sciences.",
+    "standfirst": "The largest body of Tibetan literature ever brought into one library: a thousand years of writing, in scan and in searchable text.",
+    "cta": "Enter the Tibetan collection",
+    "find": {
+      "p1": "Everything Tibet wrote. The canon in its two halves, the Kangyur and the Tengyur, in many editions. The collected works (<em>gsung 'bum</em>) of masters from every school of Tibetan Buddhism and from the Bön tradition. Histories, biographies (<em>rnam thar</em>), ritual manuals, philosophical treatises, and the wider arts and sciences: medicine, grammar, poetics, astrology.",
+      "p2": "The volumes themselves are manuscripts and woodblock prints photographed page by page, joined by a growing layer of searchable e-text. Many of these works survive in no other copy anywhere; this is the collection BDRC was founded to preserve.",
+      "p3": "For scholars and translators, the catalog records carry Wylie titles, authorship, and edition information, and person records connect each author to everything they wrote."
+    },
+    "why": {
+      "body": "Most visitors come for Tibetan material, and this door scopes the whole interface to it: search, filters, and results all stay within the Tibetan-language collection, with the newest scans shown first so returning readers can watch the archive grow."
+    },
+    "arrive": {
+      "step1": "The page is <strong>pre-filtered to Tibetan-language works</strong>, sorted newest scans first. The sort menu switches to title order or oldest first.",
+      "step2": "The two most rewarding first filters are <strong>Tradition</strong> (school of Tibetan Buddhism) and <strong>Genre</strong> (biography, commentary, ritual, history).",
+      "step3": "Cards show whether a work has scans, e-text, or both, and under what access level."
+    },
+    "deeper": {
+      "canon": {
+        "body": "Kangyur and Tengyur, edition by edition, from Derge to Narthang."
+      },
+      "schools": {
+        "body": "Nyingma, Sakya, Kagyu, Geluk and the others: scope the archive to one lineage."
+      },
+      "people": {
+        "body": "The authors and teachers behind the texts, with dates and name variants."
+      },
+      "formats": {
+        "body": "Manuscripts, woodblock prints, and modern editions."
+      }
+    },
+    "reading": {
+      "intro": "Corners of the Tibetan collection worth knowing about.",
+      "medical": {
+        "body": "The archive is not only religion: medicine and astrology in the Tibetan corpus."
+      },
+      "bon": {
+        "body": "Tibet's other great textual tradition, well represented here."
+      },
+      "women": {
+        "body": "The Dakinis' Great Dharma Treasury and the writing of Tibetan women."
+      },
+      "mongolia": {
+        "title": "Treasures from Mongolia",
+        "body": "Tibetan-language texts held at the National Library of Mongolia."
+      },
+      "matho": {
+        "body": "The oldest manuscripts ever found in Ladakh: over 433 texts in fragments."
+      },
+      "martin": {
+        "body": "The reference bibliography of Tibetan historical writing, linked to the archive."
+      }
+    }
+  },
+  "traditionPali": {
+    "title": "The Pali & Southeast Asian Tradition",
+    "description": "Palm-leaf manuscripts of the Theravāda world, from Cambodia, Thailand, Myanmar and beyond.",
+    "standfirst": "Palm-leaf manuscripts of the Theravāda world, from Cambodia, Thailand, Myanmar and beyond, most of them photographed for the first time.",
+    "cta": "Enter the Southeast Asian collection",
+    "find": {
+      "p1": "Pali is the canonical language of Theravāda Buddhism, the tradition of Sri Lanka and mainland Southeast Asia, and its Tipiṭaka is the oldest complete Buddhist canon. Around that core, the region produced a vast manuscript culture in Khmer, Burmese, Lanna and other languages, written on palm leaf and mulberry paper.",
+      "p2": "BUDA's Southeast Asian holdings come largely from preservation projects working against time: the Fragile Palm Leaves collection assembled in Bangkok, and the Khmer Manuscript Heritage Project, which is photographing what survives of Cambodia's monastery libraries. A distinctive treasure here is the <em>nissaya</em>: bilingual manuscripts that gloss the Pali word by word in the local language, invaluable for the history of how the canon was read and taught."
+    },
+    "why": {
+      "body": "This is the fastest-growing part of the archive and the material least available anywhere else online. The tradition door keeps Pali, Khmer, and Burmese material together as the default, rather than at the margins of a Tibetan search."
+    },
+    "arrive": {
+      "step1": "Titles appear in transliteration and are often being catalogued for the first time; brief or tentative titles are normal for this material.",
+      "step2": "The <strong>Language</strong> and <strong>Script</strong> filters (Pali, Khmer, Burmese) are the natural first clicks.",
+      "step3": "Most items are <strong>scans only</strong> for now; e-text coverage is thinner here than in the Tibetan collection."
+    },
+    "deeper": {
+      "collections": {
+        "body": "The preservation projects behind these scans, and their stories."
+      },
+      "recent": {
+        "body": "New Southeast Asian scans arrive here nearly every week."
+      },
+      "formats": {
+        "body": "What a palm-leaf manuscript is, and why it is fragile."
+      }
+    },
+    "reading": {
+      "intro": "The projects and partnerships behind this collection.",
+      "thailand": {
+        "body": "The partnership with the Fragile Palm Leaves Foundation to preserve its palm-leaf manuscripts."
+      },
+      "gilt": {
+        "body": "Over a hundred Kammavācā manuscripts, and how Gene Smith and Peter Skilling found them."
+      },
+      "cambodia": {
+        "body": "Vatt Phum Thmei, the largest Cambodian manuscript library digitized in full."
+      },
+      "caseStudy": {
+        "title": "A Case Study in Pali Literature",
+        "body": "How one scholar used the archive to trace a monastic boundary dispute in Sri Lanka."
+      },
+      "fpl": {
+        "title": "Fragile Palm Leaves Foundation",
+        "body": "The Bangkok foundation, a partner since the preservation project began in 1994."
+      },
+      "khmer": {
+        "title": "A Khmer Buddhist Foundation",
+        "body": "The partner working to preserve Khmer language, arts, and culture."
+      }
+    }
+  },
+  "traditionSanskrit": {
+    "title": "The Sanskrit Tradition",
+    "description": "Rare survivals in the source language of Indian Buddhism.",
+    "standfirst": "Rare survivals in the source language of Indian Buddhism: the smallest collection in the archive, and the one with the deepest roots.",
+    "cta": "Enter the Sanskrit collection",
+    "find": {
+      "p1": "Sanskrit is the language in which much of Indian Buddhism was composed, and almost none of it survived in India itself: the great monastic libraries perished centuries ago. What remains reached us through Nepal and Tibet, copied and recopied on palm leaf and paper. Here you will find Nepalese manuscripts, Prajñāpāramitā sūtras, and works of the Indian masters whose names anchor the whole later tradition, Nāgārjuna among them.",
+      "p2": "This is a small, growing collection, and that is part of its character: you can browse the whole of it in an afternoon, which no other corner of the archive allows."
+    },
+    "why": {
+      "body": "For anyone tracing a Buddhist text back toward its Indian source. Translators working from Tibetan will find this the natural place to check whether a Sanskrit witness exists; Sanskritists will find manuscripts that circulate nowhere else online."
+    },
+    "arrive": {
+      "step1": "The result set is small enough to browse in full; consider reading the list end to end before reaching for filters.",
+      "step2": "The <strong>Script</strong> filter is the interesting one here: Nepalese hooked script, Devanagari, and others each mark a different copying tradition.",
+      "step3": "Cards show scan access per item; some manuscripts are high-resolution and a pleasure to read in the viewer."
+    },
+    "deeper": {
+      "tibetan": {
+        "body": "Where most of Indian Buddhism survives, in translation."
+      },
+      "canon": {
+        "body": "The Kangyur and Tengyur: the translated counterparts of these texts."
+      },
+      "search": {
+        "body": "Look for a specific title or author across all traditions at once."
+      }
+    },
+    "reading": {
+      "intro": "How this collection is being built, manuscript by manuscript.",
+      "nepal": {
+        "title": "Nepalese Sanskrit Manuscripts",
+        "body": "The scanning initiative for Nepal's Buddhist Sanskrit collections."
+      },
+      "dispatch": {
+        "title": "Dispatch from the Field: Nepal",
+        "body": "What the digitization work looks like on the ground, with local partners."
+      },
+      "matho": {
+        "body": "The oldest Buddhist manuscripts discovered in Ladakh, published online."
+      }
+    }
+  },
+  "traditionChinese": {
+    "title": "The Chinese Tradition",
+    "description": "The canonical stream that carried Buddhism across East Asia.",
+    "standfirst": "The canonical stream that carried Buddhism across East Asia, built by one of history's great translation enterprises.",
+    "cta": "Enter the Chinese collection",
+    "find": {
+      "p1": "Alongside the Pali and Tibetan canons, the Chinese canon is the third great transmission of Buddhist literature. It was built over centuries by translators, Xuanzang the most famous among them, who carried texts from India and rendered them into Chinese; from China the canon travelled onward to Korea, Japan, and Vietnam.",
+      "p2": "BUDA's Chinese holdings are a growing collection of canonical and related works. Many of them also exist in Tibetan translation, which makes this one of the few places where the two canons can be consulted side by side under one catalog."
+    },
+    "why": {
+      "body": "For readers of East Asian Buddhism, and for comparativists: when a text exists in both Chinese and Tibetan, the parallel witness is often the key to a difficult passage. Translators working across the canons will find the shared catalog records especially useful."
+    },
+    "arrive": {
+      "step1": "Titles are displayed in Chinese characters; search accepts characters directly.",
+      "step2": "The <strong>Century</strong> filter is a good first click for placing material historically.",
+      "step3": "Cards show scan and e-text availability per work, as everywhere in the archive."
+    },
+    "deeper": {
+      "canon": {
+        "body": "The parallel canon, edition by edition."
+      },
+      "search": {
+        "body": "Search in Chinese characters across the whole archive."
+      }
+    },
+    "reading": {
+      "intro": "How the Chinese collection came to be part of the archive.",
+      "china": {
+        "title": "An Online Library for China",
+        "body": "Built with Zhejiang University, for readers inside China."
+      },
+      "programs": {
+        "body": "The preservation and access work across every tradition."
+      }
+    }
+  },
+  "tibetanCanon": {
+    "title": "The Tibetan Canon",
+    "description": "The Kangyur and the Tengyur, in every edition we have scanned.",
+    "standfirst": "The Kangyur and the Tengyur: the two halves of the Tibetan Buddhist canon, in every edition we have scanned.",
+    "ctaKangyur": "Kangyur editions",
+    "ctaTengyur": "Tengyur editions",
+    "find": {
+      "p1": "The Tibetan canon has two parts. The <strong>Kangyur</strong> (\"Translated Words\") collects the discourses and tantras attributed to the Buddha; the <strong>Tengyur</strong> (\"Translated Treatises\") collects the Indian commentaries and treatises that interpret them. Together they represent the largest sustained translation project of the medieval world.",
+      "p2": "The canon exists not as one book but as a family of <strong>editions</strong>: the same collection carved onto woodblocks or copied by hand at different times and places — Derge, Narthang, Choné, Lhasa, and others. Comparing these editions is a scholarly discipline in its own right, and BUDA is one of the few places where you can open several of them side by side. Translators will recognize the edition sigla of critical apparatus (D for Derge, N for Narthang, C for Choné) as real shelves here rather than abbreviations."
+    },
+    "why": {
+      "body": "The canon is the anchor of the whole Tibetan collection, and the most likely thing a first-time visitor has heard of. This page turns the name into a shelf of real, openable books: choose an edition, open a volume, and read the actual woodblock print."
+    },
+    "arrive": {
+      "step1": "Each result is <strong>one entire edition</strong> of the canon, a set that can run past a hundred volumes, not an individual text.",
+      "step2": "Open an edition's record and use its <strong>outline</strong> to descend to individual works, chapters, and page images.",
+      "step3": "<strong>Access badges vary by edition</strong>: some are fully open, others carry restrictions. The badge on each card tells you before you click."
+    },
+    "deeper": {
+      "derge": {
+        "title": "Open the Derge Kangyur",
+        "body": "The most cited edition: 103 volumes, carved at Derge in the eighteenth century."
+      },
+      "schools": {
+        "body": "The traditions that transmitted and commented on the canon."
+      },
+      "formats": {
+        "body": "What a woodblock edition is, and why the printery matters."
+      }
+    },
+    "reading": {
+      "intro": "Stories of individual canon editions, and how they were found and preserved.",
+      "ragya": {
+        "title": "The Hunt for the Ragya Kangyur",
+        "body": "A decades-long search, and the monks of Ragya Monastery who made the preservation possible."
+      },
+      "woodblock": {
+        "body": "Scans returning to paper: a thousand copies of the Ragya Kangyur printed for monasteries."
+      },
+      "rockhill": {
+        "title": "The Rockhill Kangyur",
+        "body": "An edition from the Library of Congress collection, released for download."
+      },
+      "ablaikit": {
+        "title": "The Ablaikit Kangyur Fragment",
+        "body": "A detective story: identifying a fragment and the edition it came from."
+      },
+      "vienna": {
+        "title": "Manuscripts in the Himalayas",
+        "body": "The Vienna project behind Resources for Kanjur and Tanjur Studies."
+      }
+    }
+  },
+  "schools": {
+    "title": "Schools of Tibetan Buddhism",
+    "description": "Nyingma, Kadam, Sakya, Kagyu, Geluk, Jonang, Rimé and Bön: scope the archive to one lineage.",
+    "standfirst": "Tibetan Buddhism moves in several great schools, each with its own lineages, monasteries, and literature. Scope the archive to any one of them.",
+    "selected": {
+      "title": "Selected works by school",
+      "body": "The same plates the <tradition>Tibetan tradition page</tradition> opens with: each one is a shelf of selected works, by school and by genre."
+    },
+    "arriveSelected": {
+      "title": "When you arrive on a Selected Works page",
+      "step1": "A plate opens <strong>Selected Works</strong> for that school or genre — a shelf our librarians chose, not a search, so there is no filter sidebar and no result count.",
+      "step2": "The shelf is divided into <strong>categories</strong>: Nyingma opens on Compilations, Collected Writings, Revelations of Concealed Teachings and the Philosophical Traditions. Open one to reach the works themselves.",
+      "step3": "<strong>Back</strong> returns to the Tibetan tradition page, where all twelve plates sit together."
+    },
+    "choose": {
+      "title": "Choose a school",
+      "intro": "A capsule for each plate above. The schools open the archive filtered to that tradition — its works, or the teachers who wrote them; the last three are genres rather than schools, and open their curated shelf. A note before you choose: tradition labels are editorial. Many texts belong to several schools, or to none, so treat the filter as a lens rather than a wall.",
+      "bon": {
+        "title": "Bön",
+        "body": "Alongside the Buddhist schools, Tibet's Bön tradition maintains its own canon, its own lineages, and a vast ritual and philosophical literature, well represented in the archive."
+      },
+      "nyingma": {
+        "body": "The \"Ancient\" school, rooted in Tibet's first transmission of Buddhism and the figure of Padmasambhava. Its literature includes the treasure (terma) revelations and the works of Longchenpa, whose Seven Treasuries remain its philosophical summit."
+      },
+      "geluk": {
+        "body": "The school of Tsongkhapa, whose Great Treatise on the Stages of the Path (Lamrim Chenmo) anchors its curriculum. From Ganden monastery its influence spread across Tibet and Mongolia; the Dalai Lamas belong to this tradition."
+      },
+      "kagyu": {
+        "body": "The lineages descending from Marpa the Translator, the poet Milarepa, and Gampopa, carried today by several branches. The largest, the Karma Kagyu, is led by the line of the Karmapas; the other branches appear under their own names in the Tradition filter."
+      },
+      "sakya": {
+        "body": "The school of the five founding masters of Sakya monastery, among them Sakya Paṇḍita, one of Tibet's great scholars. Its core transmission is the Lamdre, the \"Path with its Fruit.\""
+      },
+      "jonang": {
+        "body": "The school of Dolpopa and Tāranātha, famous for its zhentong (\"other-emptiness\") philosophy and for surviving centuries of eclipse in the far east of Tibet."
+      },
+      "rime": {
+        "title": "Rimé",
+        "body": "The nineteenth-century non-sectarian movement of Jamgön Kongtrul and Jamyang Khyentse Wangpo, whose great compendia gathered teachings from every school and preserved many that would otherwise be lost."
+      },
+      "kadam": {
+        "body": "The eleventh-century school of Atiśa's followers, source of the mind-training (lojong) literature. Its lineages were later absorbed by the other schools, above all the Geluk."
+      },
+      "shije": {
+        "body": "The \"Pacification of Suffering\", brought from India by Padampa Sangye and carried outside the great monastic schools, alongside the Chöd of his student Machig Labdrön."
+      },
+      "poetry": {
+        "body": "Tibetan poetics — the art of kāvya, taken up from the Indian treatises and practised for centuries in verse, praise and ornament."
+      },
+      "history": {
+        "body": "Histories of the dharma and of the lineages that carried it: how Tibet told the story of its own transmission."
+      },
+      "karchak": {
+        "body": "The dkar chag: the catalogue a collection or a printery makes of itself, and one of the most useful genres for finding your way through a large set."
+      }
+    },
+    "arrive": {
+      "step1": "A capsule's <strong>Works</strong> link opens a search with the tradition filter already applied; it appears in the sidebar and can be removed with one click.",
+      "step2": "The best second move is the <strong>Genre</strong> filter: Nyingma plus Biography, or Geluk plus Commentary, quickly produces a readable shelf.",
+      "step3": "On a Teachers link, results are <strong>person records</strong>; open one to reach everything that person wrote."
+    },
+    "deeper": {
+      "canon": {
+        "body": "The scriptures all the schools share."
+      },
+      "people": {
+        "body": "The full biographical index, across every school."
+      }
+    },
+    "reading": {
+      "intro": "Introductions to individual traditions and their literature.",
+      "nyingma": {
+        "title": "The Nyingma Tradition",
+        "body": "The school's literature in the archive, and the lamas whose friendship built the collection."
+      },
+      "kama": {
+        "title": "The Nyingma Kama Collections",
+        "body": "The oral transmissions, and how they differ from the treasure literature."
+      },
+      "kagyu": {
+        "title": "The Kagyu Tradition",
+        "body": "Kagyu literary heritage in the archive, and the lamas who entrusted it."
+      },
+      "karmaPakshi": {
+        "title": "Karma Pakshi",
+        "body": "The founder of the Karmapa lineage, advisor to the Mongol Khans."
+      },
+      "bon": {
+        "body": "What the archive holds of Tibet's other great textual tradition."
+      },
+      "tulku": {
+        "body": "How the catalog maps incarnation lineages across generations."
+      }
+    }
+  },
+  "collections": {
+    "title": "Collections",
+    "description": "The archive by provenance: bodies of texts that entered BDRC together.",
+    "standfirst": "The archive by provenance: bodies of texts that entered BDRC together, each carrying its own history of survival.",
+    "cta": "Browse all collections",
+    "find": {
+      "p1": "A collection is a group of texts with a shared origin: a monastery's library photographed on site, a preservation project's output, a national library's holdings, a scholar's personal shelves. The range is wide. The <pl480>PL480 Collection</pl480> preserves the reprints that founded Tibetan studies in the West; the Fragile Palm Leaves collection gathers Southeast Asian manuscripts rescued in Bangkok; Gene Smith's personal collection holds the working library of BDRC's founder.",
+      "p2": "Provenance is not bookkeeping. Where a copy comes from tells you which edition it is, how it survived, and sometimes why it exists at all."
+    },
+    "why": {
+      "body": "For librarians, historians, and anyone tracing a particular archive; for partner institutions looking for their own material; and for readers drawn to the survival stories, which is where the human drama of preservation lives."
+    },
+    "arrive": {
+      "step1": "Each result is a <strong>collection record</strong>, not a text. Open one to read its description and browse its contents.",
+      "step2": "Collections range from a dozen items to tens of thousands; the count on each record tells you the scale before you enter.",
+      "step3": "From any text elsewhere in the archive, the \"In Collection\" line on its card leads back to this level."
+    },
+    "deeper": {
+      "pl480": {
+        "body": "How an American food-aid law helped save Tibetan literature."
+      },
+      "recent": {
+        "body": "Watch the newest collections arrive."
+      },
+      "places": {
+        "body": "The monasteries and libraries these collections come from."
+      }
+    },
+    "reading": {
+      "intro": "Individual collections, and the partners who entrusted them.",
+      "dharmaJewels": {
+        "title": "Dharma Jewels Online",
+        "body": "A guided tour through a selection of the collections in BUDA."
+      },
+      "india": {
+        "title": "Indian Partners",
+        "body": "The institutions in India, in many ways the birthplace of this work."
+      },
+      "mongolia": {
+        "title": "The National Library of Mongolia",
+        "body": "Cataloguing and digitizing its Tibetan manuscripts and xylographs in Ulaanbaatar."
+      },
+      "thailand": {
+        "body": "Preserving the Fragile Palm Leaves collection in Bangkok."
+      },
+      "discovery": {
+        "body": "How a collection travels from a shelf in Tibet to the archive."
+      },
+      "programs": {
+        "body": "The preservation and access work behind every collection here."
+      }
+    }
+  },
+  "pl480": {
+    "title": "The PL480 Collection",
+    "description": "The exile-era reprints that seeded BDRC, and the story of Gene Smith.",
+    "standfirst": "Texts carried into exile, reprinted so their transmission would not be broken, and shared with the world — the collection that seeded BDRC itself.",
+    "cta": "Browse the collection",
+    "find": {
+      "p1": "When Tibetans went into exile in 1959, among the things they carried were books: texts saved at great cost, often the only copies of their kind to leave Tibet. Many libraries inside Tibet did not survive the years that followed. In India, Nepal, Bhutan, and Sikkim, lamas and lay scholars set about reprinting what had been brought out, so that what had been rescued would not be lost a second time.",
+      "p2": "E. Gene Smith came to that effort already formed by the tradition it belonged to. In 1960 a Rockefeller-funded program brought Tibetan teachers to the University of Washington, among them the Sakya scholar and meditation master Deshung Rinpoche; Gene studied with him for four years and lived with the Sakya family for five. He went to India in 1965 to study with masters of every tradition, and in 1968 joined the Library of Congress field office in New Delhi.",
+      "p3": "There he was able to place the resources of a great library at the service of the community's work. Public Law 480 was an American food-aid law: countries bought surplus US grain in their own currency, and those funds returned to cultural and scientific programs in the same country. Gene used them to buy the volumes Tibetan publishers were bringing out. The arithmetic mattered more than it may sound. Purchasing fifteen or twenty copies at a fair price covered the cost of printing two hundred, so a publisher could give the rest to monasteries and practitioners, or sell them at cost and print again. Over more than two and a half decades the effort saw more than 8,000 volumes into print, spanning every school of Tibetan Buddhism and the wider fields of Tibetan learning, most of them opened by prefaces and tables of contents Gene wrote himself. Sets went to dozens of research libraries across North America and to monasteries, and for a generation they were the working foundation of Tibetan studies.",
+      "p4": "Gene understood himself as a temporary steward of what the community had entrusted to him, never as a collector. In 1999 he and a group of friends founded the organization that became BDRC, to digitize his library — by then the most comprehensive Tibetan library outside Asia — and give the texts away freely. Between 2009 and 2011 the physical volumes were scanned and shipped to Chengdu, where a library bearing his name opened in 2013. \"They came from Asia,\" he told friends, \"and Asia is where they belong.\" He died in December 2010, within hours of returning from another journey carrying the digital library across Asia. The scans gathered here are the seed from which the whole archive grew, and the work of completing the collection continues today."
+    },
+    "why": {
+      "body": "Come for the story, stay for the texts: the collection remains a remarkably broad library of Tibetan literature, and Gene's introductions, later gathered in <em>Among Tibetan Texts</em>, are classics of the field in their own right. Asked once how he had managed to gather so much of a scattered literature, he answered simply: \"Karma, I guess.\""
+    },
+    "arrive": {
+      "step1": "The collection filter is already applied; each result is one reprinted volume or work.",
+      "step2": "These are <strong>twentieth-century reprints of much older works</strong>: publication dates reflect the reprinting, not the original composition.",
+      "step3": "The Tradition and Genre filters work well here, since the collection deliberately spans every school."
+    },
+    "deeper": {
+      "trust": {
+        "title": "Returning the Trust",
+        "body": "The final chapter: how Gene's library found its way home to the communities that created it."
+      },
+      "collections": {
+        "title": "All Collections",
+        "body": "The other archives and projects, each with its own history."
+      },
+      "tibetan": {
+        "body": "The full Tibetan collection this seed grew into."
+      }
+    },
+    "gene": {
+      "title": "More about Gene Smith",
+      "intro": "His life, his teachers, and the vision that became BDRC.",
+      "smith": {
+        "title": "E. Gene Smith",
+        "body": "A biography: Utah in 1936, through the years in India, to the founding of TBRC."
+      },
+      "remembering": {
+        "title": "Remembering Gene Smith",
+        "body": "BDRC on its founder and the vision the organization still works from."
+      },
+      "deshung": {
+        "title": "Deshung Rinpoche and Gene Smith",
+        "body": "Lama Migmar Tseten's recollections of the teacher and the student who shaped this work together."
+      },
+      "lotus": {
+        "title": "White Lotus",
+        "body": "The Tibetan-language biography of Jamyang Gene Smith, by BDRC senior librarian Kelsang Lhamo."
+      },
+      "personal": {
+        "title": "Gene's Personal Collection",
+        "body": "Digitizing the uncatalogued texts he kept on his own shelves."
+      },
+      "access": {
+        "body": "The guidelines for who may read what, first set out by Gene himself."
+      }
+    }
+  },
+  "people": {
+    "title": "People",
+    "description": "The biographical index of the archive: authors, translators, lineage teachers.",
+    "standfirst": "The biographical index of the archive: the authors, translators, and lineage teachers behind the texts.",
+    "cta": "Browse all people",
+    "find": {
+      "p1": "A person record gathers what the archive knows about one figure: dates, alternative names and titles, incarnation lines, and — most usefully — links to every work they wrote, translated, or appear in. Built over decades of cataloguing, this index has become a reference work for Tibetan history in its own right.",
+      "p2": "It is also the most reliable way into the texts. Tibetan names and titles have many spellings and many forms; a person record collects the variants in one place, so one good landing gathers everything."
+    },
+    "why": {
+      "body": "\"Texts by this teacher\" and \"texts about this teacher\" are among the commonest reasons anyone opens the archive. Entering through the person beats searching titles: open Tsongkhapa's record and his collected works are one click away, under whatever spelling you started from."
+    },
+    "arrive": {
+      "step1": "Results are <strong>person records</strong>, not texts. Open a record to reach the person's works.",
+      "step2": "Names display in Wylie transliteration and Tibetan script. If Wylie is unfamiliar, search by rough phonetics instead: <em>tsongkhapa</em> works.",
+      "step3": "Records distinguish roles: author, translator, subject of a biography. The same person may appear in all three."
+    },
+    "deeper": {
+      "tsongkhapa": {
+        "title": "Example: Tsongkhapa",
+        "body": "Open the record of the Geluk founder (1357–1419) and see how a person page works."
+      },
+      "schools": {
+        "title": "Teachers by school",
+        "body": "Browse the figures of one tradition at a time."
+      },
+      "search": {
+        "body": "Find a person by any spelling you have."
+      }
+    },
+    "reading": {
+      "intro": "How the biographical catalog is built, and who it brings to light.",
+      "lotsawa": {
+        "title": "Lotsawa: The Eyes of the World",
+        "body": "On translators, the node in the transmission that lets the rest of us read."
+      },
+      "authors": {
+        "title": "Authors and Translators Initiative",
+        "body": "The scholarly project to identify who wrote and who translated what."
+      },
+      "tulku": {
+        "body": "Mapping incarnation lineages across generations of person records."
+      },
+      "women": {
+        "title": "Women Writers in the Archive",
+        "body": "The Database of Contemporary Tibetan Women, expanded and enhanced."
+      },
+      "bodKhepa": {
+        "title": "The Collected Works of Bod Khepa",
+        "body": "Recovering the \"lost\" writings of a great scholar of poetry and medicine."
+      }
+    }
+  },
+  "places": {
+    "title": "Places",
+    "description": "Monasteries, printing houses, and hermitages: the geography of the archive.",
+    "standfirst": "Monasteries, printing houses, and hermitages: the geography of the archive, place by place.",
+    "cta": "Browse all places",
+    "find": {
+      "p1": "Tibetan books name their places. A colophon will tell you where a text was composed, where the blocks were carved, where the copy was kept — and the catalog records it all. Each place record connects a monastery, printery, hermitage, or town to the texts and people associated with it.",
+      "p2": "Some of these places are legendary in their own right. The printing house of Derge, whose carved blocks produced the most cited edition of the canon, is as much a part of Tibetan literary history as any author."
+    },
+    "why": {
+      "body": "For anyone who thinks geographically: historians of a region, researchers tracing a monastery's library, travelers who stood in a courtyard and want to know what was written there. Place is also provenance — knowing where a copy was printed often tells you exactly which edition you are reading."
+    },
+    "arrive": {
+      "step1": "Results are <strong>place records</strong>. Open one to see its associated texts, people, and daughter institutions.",
+      "step2": "Places have types — monastery, printery, valley, town — and the type filter is the quickest way to, say, list the great printing houses.",
+      "step3": "Place names appear in Wylie and Tibetan script; phonetic search works here as everywhere."
+    },
+    "deeper": {
+      "formats": {
+        "body": "What happened inside those printing houses."
+      },
+      "collections": {
+        "body": "The libraries these places kept, as they entered the archive."
+      },
+      "people": {
+        "body": "The teachers who lived and wrote in these places."
+      }
+    },
+    "reading": {
+      "intro": "Monasteries, printeries, and the places texts travel to.",
+      "inner": {
+        "title": "Discovering Inner Asian Monasteries",
+        "body": "A major addition to the archive's geographic data for Buddhist sites."
+      },
+      "derge": {
+        "body": "Twin preservation projects linking Derge, a temple in California, and BDRC."
+      },
+      "lamyig": {
+        "body": "The pilgrimage guide, a genre written entirely about places."
+      },
+      "cambodia": {
+        "body": "Vatt Phum Thmei, a monastic library on the Mekong, digitized in full."
+      }
+    }
+  },
+  "topics": {
+    "title": "Topics",
+    "description": "Browse the archive by subject, from meditation manuals to medical treatises.",
+    "standfirst": "Browse by subject: what the texts are about, from meditation manuals to medical treatises.",
+    "cta": "Browse all topics",
+    "find": {
+      "p1": "The subject index of the archive. Instead of asking who wrote a text or where it was printed, topics ask what it is about: meditation, monastic law, grammar, poetry, astrology, history, tantra, logic. The index is a hierarchy — broad subjects contain narrower ones — so you can descend from \"medicine\" to a specific therapeutic tradition in a few clicks.",
+      "p2": "It is worth knowing that the archive is not only religion. Tibet and its neighbors wrote on everything they knew, and the medical, grammatical, and historical literature here surprises most first-time visitors."
+    },
+    "why": {
+      "body": "This is the door for anyone with an interest but no names yet. You do not need to know a single author or title to find the medical texts, the biographies, or the poetry: the subject is enough."
+    },
+    "arrive": {
+      "step1": "Results are <strong>topic records</strong>; open one to see the texts filed under it, and its narrower sub-topics.",
+      "step2": "Labels mix English terms with Tibetan genre names (<em>sgrub thabs</em> for practice manuals, for instance); both lead to the same texts.",
+      "step3": "Topics combine well with the Tradition filter: a subject within one school is often exactly the shelf you wanted."
+    },
+    "deeper": {
+      "search": {
+        "body": "When your interest has a name after all."
+      },
+      "schools": {
+        "body": "Cross a subject with a lineage."
+      }
+    },
+    "further": {
+      "intro": "A few subjects, opened up.",
+      "medical": {
+        "body": "Why the archive collects far beyond strictly religious texts."
+      },
+      "lamyig": {
+        "body": "The pilgrimage guide, one of the most engaging Tibetan genres."
+      },
+      "histories": {
+        "body": "The standard bibliography of Tibetan historical writing."
+      },
+      "women": {
+        "body": "A library of texts by and about Tibetan women."
+      },
+      "poetry": {
+        "title": "Poetry and Medicine",
+        "body": "The recovered collected works of Bod Khepa."
+      }
+    }
+  },
+  "formats": {
+    "title": "How the Books Were Made",
+    "description": "Manuscripts, woodblock prints, and modern editions: the archive by the way each book was produced.",
+    "standfirst": "Manuscripts, woodblock prints, and modern editions: browse the archive by the way each book was physically produced.",
+    "cta": "Browse the manuscripts",
+    "find": {
+      "p1": "For most of Buddhist history, books were made by hand, and the making tells a story the text alone cannot. A manuscript may be the only copy of its work on earth. A woodblock print tells you which printery carved it, and therefore which edition you are reading. A modern reprint tells you how a text survived the twentieth century.",
+      "manuscripts": {
+        "title": "Manuscripts",
+        "body": "Hand-copied volumes and loose-leaf pothi books, from gold-ink canons to village ritual texts. Many are unique copies.",
+        "cta": "Browse manuscripts →"
+      },
+      "woodblock": {
+        "title": "Woodblock prints",
+        "body": "Pages printed from carved wooden blocks, the great publishing technology of Tibet, from printeries such as Derge.",
+        "cta": "Browse woodblock prints →"
+      },
+      "modern": {
+        "title": "Modern publications",
+        "body": "Typeset and photo-offset editions of the twentieth and twenty-first centuries, including the exile-era reprints that saved many texts.",
+        "cta": "Browse modern editions →"
+      }
+    },
+    "why": {
+      "body": "The material book is the most visual side of the archive, and this door rewards browsing: thumbnails here show the objects themselves. Codicologists get their working set in one click; everyone else gets to see what a Tibetan or Southeast Asian book actually looks like."
+    },
+    "arrive": {
+      "step1": "The print-method filter is already applied; the sidebar shows the other methods so you can switch.",
+      "step2": "Combining with <strong>Century</strong> or <strong>Script</strong> turns the list into a history of book production.",
+      "step3": "This is a page to browse visually: open items and page through the scans rather than reading cards only."
+    },
+    "deeper": {
+      "places": {
+        "body": "The printeries and monasteries where these books were made."
+      },
+      "canon": {
+        "body": "The woodblock editions par excellence."
+      },
+      "pl480": {
+        "body": "The modern reprints that saved a literature."
+      }
+    },
+    "further": {
+      "intro": "The physical book, from palm leaf to woodblock to typewriter.",
+      "gilt": {
+        "body": "Kammavācā manuscripts in lacquer and gold, from the Fragile Palm Leaves collection."
+      },
+      "woodblock": {
+        "body": "Scans returning to paper: reprinting a canon from digital images."
+      },
+      "derge": {
+        "body": "The most famous printery in Tibet, and a preservation project that reaches California."
+      },
+      "matho": {
+        "body": "The oldest manuscripts found in Ladakh, surviving only in pieces."
+      },
+      "typewriter": {
+        "title": "A Tibetan Typewriter",
+        "body": "A short chapter between the woodblock and the digital age."
+      }
+    }
+  },
+  "etexts": {
+    "title": "E-Texts & OCR",
+    "description": "The machine-readable layer of the archive: texts you can search inside and cite.",
+    "standfirst": "Texts you can search inside, copy from, and cite: the machine-readable layer of the archive.",
+    "cta": "Browse works with e-text",
+    "find": {
+      "p1": "An e-text is an electronic transcription of a work: not a photograph of the page, but the words themselves, searchable and copyable. Some were typed in and reviewed by human editors; a growing number are produced by OCR — optical character recognition — software that BDRC runs across the scanned archive, including OCR built for Tibetan script.",
+      "p2": "The link above opens every work that has a readable e-text, of whatever quality. Each carries a quality badge, from manually reviewed transcriptions down to rough OCR, so you always know what you are reading. Some further works are indexed for search only: their text can be found but not displayed, usually for access reasons.",
+      "p3": "For translators and editors this layer changes the daily work: search a phrase across the corpus, copy a passage in Tibetan script instead of retyping it, and check a citation against the scan of the original page, which is never more than a click away."
+    },
+    "why": {
+      "body": "Scans preserve the books; e-texts make them answer questions. This is also the forward edge of BDRC's work — as OCR improves, the searchable share of those tens of millions of pages keeps growing, and this page is where the growth shows."
+    },
+    "arrive": {
+      "step1": "Every result here has a readable e-text; the <strong>quality badge</strong> on each card tells you its tier.",
+      "step2": "On a work's page you can switch between the <strong>e-text view</strong> and the <strong>scan view</strong> of the same passage.",
+      "step3": "At the lower OCR tiers, expect recognition errors — useful for finding a passage, not yet for quoting it unchecked."
+    },
+    "deeper": {
+      "search": {
+        "body": "Full-text search reaches inside every e-text on this list."
+      },
+      "viewer": {
+        "body": "The user guide to reading, comparing, and downloading texts."
+      }
+    },
+    "further": {
+      "intro": "How the searchable layer is being built.",
+      "ocr": {
+        "title": "BDRC's OCR Project",
+        "body": "The effort to bring millions of pages of primary material into machine-readable text."
+      },
+      "app": {
+        "title": "An OCR App for Tibetan",
+        "body": "Recognition software for Tibetan script, released for anyone to use."
+      },
+      "ai": {
+        "title": "AI at BDRC",
+        "body": "Where machine learning fits in the work of preservation."
+      }
+    }
+  }
+}
