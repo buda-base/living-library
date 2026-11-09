@@ -1,7 +1,8 @@
 {
   "header": {
-    "announcement": "自 1999 年以来致力于保护世界佛教文献遗产",
-    "support": "支持 BDRC",
+    "announcement": "珍存佛典 永世流传",
+    "donate": "支持我们",
+    "sites": "网站",
     "search": "搜索",
     "menu": "菜单",
     "closeMenu": "关闭菜单"
@@ -14,6 +15,7 @@
     "reading": "阅览室",
     "tools": "工具",
     "programs": "项目",
+    "publications": "出版物",
     "about": "关于"
   },
   "language": {

@@ -1,7 +1,8 @@
 {
   "header": {
-    "announcement": "Preserving the world's Buddhist textual heritage since 1999",
-    "support": "Support BDRC",
+    "announcement": "Preserving Buddhist literature for the world",
+    "donate": "Donate",
+    "sites": "Sites",
     "search": "Search",
     "menu": "Menu",
     "closeMenu": "Close menu"
@@ -14,6 +15,7 @@
     "reading": "Reading Room",
     "tools": "Tools",
     "programs": "Programs",
+    "publications": "Publications",
     "about": "About"
   },
   "language": {

@@ -1,0 +1,348 @@
+/*
+ * /publications — ported from mockups/deep-fields-reports/index-publications-header.html.
+ *
+ * The page wears .hub-page (hub.css) for its hero, breadcrumb, eyebrows and
+ * palette; what is its own is scoped under .pub-page: the hero's crop and veil,
+ * the Zenodo panel, and the report list.
+ */
+
+/* hub.css flows the sections of a hub page in two columns; this page is one
+   column, each section the full width. */
+.pub-page main .wrap {
+  columns: auto;
+}
+
+/* ---- hero: the field of rings sits left, the text right ---------------- */
+.pub-page .hero-img {
+  background-color: #1a1311;
+  background-position: 20% 40%;
+  animation: none;
+}
+.pub-page .hero-veil {
+  background: linear-gradient(
+    90deg,
+    rgba(52, 16, 16, 0.06) 0%,
+    rgba(52, 16, 16, 0.28) 22%,
+    rgba(52, 16, 16, 0.84) 40%,
+    rgba(52, 16, 16, 0.94) 100%
+  );
+}
+.pub-page .hero-in {
+  min-height: 440px;
+}
+.pub-page .hero-txt {
+  max-width: 600px;
+}
+.pub-page .hero .standfirst {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* ---- Zenodo panel ------------------------------------------------------ */
+.pub-page .zenodo {
+  padding-top: 34px;
+}
+.pub-page .zenodo-card {
+  background: var(--color-maroon);
+  border-radius: 2px;
+  border-bottom: 3px solid var(--color-gold);
+  padding: 36px 40px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 22px 48px;
+  align-items: center;
+}
+.pub-page .zenodo .eyebrow {
+  color: var(--color-gold);
+  margin-bottom: 10px;
+}
+.pub-page .zenodo h2 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 29px;
+  line-height: 1.2;
+  color: var(--color-cream);
+  margin-bottom: 10px;
+  text-wrap: balance;
+}
+.pub-page .zenodo p {
+  font-size: 16px;
+  line-height: 1.65;
+  color: rgba(251, 244, 232, 0.85);
+  max-width: 640px;
+  text-wrap: pretty;
+}
+.pub-page .zenodo-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--color-gold);
+  color: var(--color-maroon);
+  border-radius: 2px;
+  padding: 14px 24px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: background-color 0.3s;
+}
+.pub-page .zenodo-btn:hover {
+  background: var(--color-gold-soft);
+  color: var(--color-maroon);
+}
+.pub-page .zenodo-btn svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* ---- Field Reports ----------------------------------------------------- */
+.pub-page .reports {
+  padding: 42px 0 96px;
+}
+.pub-page .reports-intro {
+  max-width: 860px;
+  margin-bottom: 30px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid rgba(139, 30, 43, 0.2);
+}
+.pub-page .reports-intro .eyebrow {
+  margin-bottom: 10px;
+}
+.pub-page .reports-intro h2 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 36px;
+  line-height: 1.15;
+  margin-bottom: 14px;
+}
+.pub-page .intro-txt {
+  font-size: 17px;
+  line-height: 1.7;
+  color: var(--hub-body);
+  text-wrap: pretty;
+}
+
+.pub-page .report-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 22px;
+}
+.pub-page .report {
+  display: grid;
+  grid-template-columns: 196px minmax(0, 1fr);
+  grid-template-areas: "cover head" "cover desc" "cover foot";
+  grid-template-rows: auto auto 1fr;
+  column-gap: 34px;
+  background: var(--hub-card);
+  border: 1px solid var(--hub-line);
+  border-radius: 2px;
+  padding: 26px 30px 26px 26px;
+  transition:
+    box-shadow 0.25s,
+    transform 0.25s,
+    border-color 0.25s;
+}
+.pub-page .report:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(42, 18, 8, 0.12);
+  border-color: rgba(139, 30, 43, 0.35);
+}
+.pub-page .cover {
+  grid-area: cover;
+  align-self: start;
+  display: block;
+  border-radius: 2px;
+  overflow: hidden;
+  background: #1a1311;
+  box-shadow: 0 6px 20px rgba(42, 18, 8, 0.22);
+}
+.pub-page .cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform 0.5s;
+}
+.pub-page .report:hover .cover img {
+  transform: scale(1.03);
+}
+.pub-page .report-head {
+  grid-area: head;
+}
+.pub-page .report-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 16px;
+  margin-bottom: 10px;
+}
+.pub-page .report-meta .eyebrow {
+  margin-bottom: 0;
+}
+.pub-page .report-meta .ver {
+  font-size: 13px;
+  color: var(--hub-muted);
+}
+.pub-page .report-title {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 25px;
+  line-height: 1.2;
+  margin-bottom: 6px;
+  text-wrap: balance;
+}
+.pub-page .report-title a {
+  color: var(--color-ink-soft);
+}
+.pub-page .report-title a:hover {
+  color: var(--color-brand);
+}
+.pub-page .report-sub {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 16.5px;
+  line-height: 1.4;
+  color: var(--hub-muted);
+  margin-bottom: 12px;
+  text-wrap: balance;
+}
+.pub-page .report-sub .rm {
+  font-style: normal;
+}
+.pub-page .byline {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--color-ink-soft);
+  font-weight: 500;
+}
+.pub-page .byline .role {
+  color: var(--hub-muted);
+  font-weight: 400;
+}
+.pub-page .byline .sep {
+  color: #b9a596;
+  margin: 0 6px;
+}
+.pub-page .report-desc {
+  grid-area: desc;
+  margin-top: 14px;
+  font-size: 15.5px;
+  line-height: 1.62;
+  color: var(--hub-body);
+  max-width: 58em;
+  margin-bottom: 0;
+  text-wrap: pretty;
+}
+.pub-page .report-foot {
+  grid-area: foot;
+  align-self: end;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 22px;
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid var(--hub-line);
+}
+.pub-page .status {
+  display: inline-block;
+  border: 1px solid rgba(139, 30, 43, 0.22);
+  background: rgba(139, 30, 43, 0.05);
+  color: var(--color-ink-soft);
+  border-radius: 999px;
+  padding: 4px 14px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.pub-page .status.has-followup {
+  border-color: rgba(229, 168, 50, 0.7);
+  background: rgba(229, 168, 50, 0.12);
+}
+.pub-page .go {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  transition: gap 0.3s;
+}
+.pub-page .go:hover {
+  gap: 12px;
+}
+.pub-page .go svg {
+  width: 14px;
+  height: 14px;
+}
+.pub-page .pdf-meta {
+  font-size: 13px;
+  color: var(--hub-muted);
+  margin-left: auto;
+}
+
+@media (max-width: 760px) {
+  .pub-page .hero-in {
+    min-height: 0;
+  }
+  .pub-page .hero-veil {
+    background: linear-gradient(rgba(52, 16, 16, 0.82), rgba(52, 16, 16, 0.93));
+  }
+  .pub-page .zenodo-card {
+    grid-template-columns: 1fr;
+    padding: 28px 24px;
+  }
+  .pub-page .zenodo h2 {
+    font-size: 24px;
+  }
+  .pub-page .report {
+    grid-template-columns: 96px minmax(0, 1fr);
+    grid-template-areas: "cover head" "desc desc" "foot foot";
+    grid-template-rows: auto auto auto;
+    column-gap: 16px;
+    padding: 18px;
+  }
+  .pub-page .report-title {
+    font-size: 20px;
+  }
+  .pub-page .report-sub {
+    font-size: 15px;
+    margin-bottom: 8px;
+  }
+  .pub-page .report-meta {
+    margin-bottom: 6px;
+  }
+  .pub-page .report-meta .eyebrow {
+    font-size: 11px;
+    letter-spacing: 0.16em;
+  }
+  .pub-page .report-meta .ver {
+    font-size: 12px;
+  }
+  .pub-page .byline {
+    font-size: 13px;
+  }
+  .pub-page .byline .sep {
+    display: none;
+  }
+  .pub-page .byline .who {
+    display: block;
+  }
+  .pub-page .report-desc {
+    font-size: 15px;
+  }
+  .pub-page .pdf-meta {
+    margin-left: 0;
+  }
+}
+@media (max-width: 640px) {
+  .pub-page .reports-intro h2 {
+    font-size: 28px;
+  }
+  .pub-page .intro-txt {
+    font-size: 16px;
+  }
+}

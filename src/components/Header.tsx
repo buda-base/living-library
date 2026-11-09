@@ -16,7 +16,15 @@ const NAV = [
   // { key: "reading", href: "/reading" },
   { key: "tools", href: "https://github.com/buda-base/" },
   { key: "programs", href: "https://www.bdrc.io/programs/" },
-  { key: "about", href: "https://www.bdrc.io/about-us/" },
+  { key: "publications", href: "/publications" },
+]
+
+// The three sites, in the same order on each of them. This landing is "Home":
+// every page of it counts as the current site.
+const SITES: { key: string; href: string; label?: string; current?: boolean }[] = [
+  { key: "home", href: "/", current: true },
+  { key: "buda", href: "/buda", label: "BUDA" },
+  { key: "bdrc", href: "https://www.bdrc.io/", label: "BDRC" },
 ]
 
 // Pixels of travel before a direction counts: ignores jitter and the bounce of
@@ -29,6 +37,10 @@ export default function Header() {
   // sticky header ate half a phone screen.
   const [menuOpen, setMenuOpen] = useState(false)
   const { pathname, hash } = useLocation()
+  // Only this app's own routes can be the current page; the rest of the nav
+  // leaves the site or goes to BUDA.
+  const isCurrent = (href: string) =>
+    href.startsWith("/") && !href.includes("?") && (pathname === href || pathname.startsWith(`${href}/`))
 
   // Close on navigation and Escape; and when the viewport grows past lg, where
   // the panel has no burger left to close it.
@@ -91,20 +103,35 @@ export default function Header() {
       // clicks through to the page under it.
       className={`sticky top-0 z-50 w-full ${hidden ? "pointer-events-none" : ""}`}
     >
-      {/* Announcement bar */}
+      {/* Announcement bar: the same strip on the three sites (this landing, BUDA,
+          bdrc.io) — the tagline, then the three sites, the language, Donate. */}
       <div className={`${slide} ${hidden ? "-translate-y-full" : ""} relative z-10 bg-brand px-4 py-[7px] sm:px-10 text-[12px] tracking-[0.08em] text-[rgba(255,250,245,0.92)]`}>
         <div className="mx-auto flex max-w-[1440px] items-center justify-between gap-6">
-          <span className="min-w-0 flex-1 truncate uppercase tracking-[0.18em] opacity-85">
+          <span className="hidden min-w-0 flex-1 truncate italic tracking-[0.04em] opacity-85 md:block">
             {t("header.announcement")}
           </span>
-          <div className="flex flex-shrink-0 items-center gap-4 sm:gap-6">
-            <LanguageSwitcher />
-            <a
-              {...linkProps("https://www.bdrc.io/donation/")}
-              className="font-bold uppercase tracking-[0.12em] text-gold-soft no-underline hover:text-[#FFDF9E]"
-            >
-              {t("header.support")}
-            </a>
+          <div className="flex flex-shrink-0 items-center gap-4 max-md:w-full max-md:justify-between sm:gap-6">
+            <nav aria-label={t("header.sites")} className="flex items-center gap-4 sm:gap-5">
+              {SITES.map((site) => (
+                <a
+                  key={site.key}
+                  {...linkProps(site.href)}
+                  aria-current={site.current ? "true" : undefined}
+                  className="font-semibold uppercase tracking-[0.12em] text-[rgba(255,250,245,0.92)] no-underline decoration-gold decoration-[1.5px] underline-offset-[5px] transition-colors hover:text-gold aria-[current=true]:underline"
+                >
+                  {site.label ?? t(`nav.${site.key}`)}
+                </a>
+              ))}
+            </nav>
+            <span className="flex items-center gap-4 sm:gap-6">
+              <LanguageSwitcher />
+              <a
+                {...linkProps("https://www.bdrc.io/donation/")}
+                className="font-bold uppercase tracking-[0.12em] text-gold-soft no-underline hover:text-[#FFDF9E]"
+              >
+                {t("header.donate")}
+              </a>
+            </span>
           </div>
         </div>
       </div>
@@ -142,7 +169,8 @@ export default function Header() {
               <a
                 key={item.key}
                 {...linkProps(item.href)}
-                className="rounded-[2px] px-[13px] py-[9px] text-[13.5px] font-semibold uppercase tracking-[0.12em] text-[rgba(251,244,232,0.82)] no-underline transition-colors duration-300 hover:bg-[rgba(229,168,50,0.14)] hover:text-gold"
+                aria-current={isCurrent(item.href) ? "page" : undefined}
+                className="rounded-[2px] px-[13px] py-[9px] text-[13.5px] font-semibold uppercase tracking-[0.12em] text-[rgba(251,244,232,0.82)] no-underline transition-colors duration-300 hover:bg-[rgba(229,168,50,0.14)] hover:text-gold aria-[current=page]:bg-[rgba(229,168,50,0.14)] aria-[current=page]:text-gold"
               >
                 {t(`nav.${item.key}`)}
               </a>
@@ -198,7 +226,8 @@ export default function Header() {
                 key={item.key}
                 {...linkProps(item.href)}
                 onClick={() => setMenuOpen(false)}
-                className="block border-t border-[rgba(229,168,50,0.15)] px-[13px] py-[14px] text-[14px] font-semibold uppercase tracking-[0.12em] text-[rgba(251,244,232,0.82)] no-underline transition-colors hover:bg-[rgba(229,168,50,0.14)] hover:text-gold"
+                aria-current={isCurrent(item.href) ? "page" : undefined}
+                className="aria-[current=page]:text-gold block border-t border-[rgba(229,168,50,0.15)] px-[13px] py-[14px] text-[14px] font-semibold uppercase tracking-[0.12em] text-[rgba(251,244,232,0.82)] no-underline transition-colors hover:bg-[rgba(229,168,50,0.14)] hover:text-gold"
               >
                 {t(`nav.${item.key}`)}
               </a>
