@@ -22,11 +22,11 @@ export default function Landing() {
       <main>
         <Hero />
         <Mission />
+        <Exhibition />
         <Curated />
         <Access />
         <Carousel />
         <News />
-        <Exhibition />
         <Impact />
         <Technology />
         <Support />

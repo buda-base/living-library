@@ -8,15 +8,52 @@ import zh from "./locales/zh.json"
 export const LANGUAGES = ["en", "bo", "zh"] as const
 export type Language = (typeof LANGUAGES)[number]
 
-const STORAGE_KEY = "bdrc-lang"
+/*
+ * The language is shared with BUDA, which runs on the same origin: both read and
+ * write localStorage "uilang". bdrc.io hands its language over in the URL
+ * (?uilang=, or WPML's own ?lang=), and the language menu of either app is seen by
+ * the other on the next page. "bdrc-lang" is this app's former key, read once so a
+ * choice made before the change is kept.
+ *
+ * BUDA has languages this page does not (km, fr): a "uilang" set to one of them
+ * shows this page in English, and is left as it is for BUDA.
+ */
+const STORAGE_KEY = "uilang"
+const LEGACY_KEY = "bdrc-lang"
 
-function initialLanguage(): Language {
-  if (typeof localStorage !== "undefined") {
-    const saved = localStorage.getItem(STORAGE_KEY)
-    if (saved && (LANGUAGES as readonly string[]).includes(saved)) return saved as Language
-  }
-  return "en"
+/** bdrc.io's WPML codes to ours. */
+const ALIASES: Record<string, string> = { "zh-hans": "zh", "zh-cn": "zh" }
+
+function asLanguage(value: string | null | undefined): Language | undefined {
+  if (!value) return undefined
+  const code = ALIASES[value.toLowerCase()] ?? value.toLowerCase()
+  return (LANGUAGES as readonly string[]).includes(code) ? (code as Language) : undefined
 }
+
+function storage(): Storage | undefined {
+  try {
+    return typeof localStorage === "undefined" ? undefined : localStorage
+  } catch {
+    return undefined
+  }
+}
+
+/** Where the language comes from, and whether that source should be saved. */
+function initialLanguage(): { lng: Language; save: boolean } {
+  const params = typeof location === "undefined" ? undefined : new URLSearchParams(location.search)
+  const fromUrl = asLanguage(params?.get("uilang")) ?? asLanguage(params?.get("lang"))
+  if (fromUrl) return { lng: fromUrl, save: true }
+
+  const shared = storage()?.getItem(STORAGE_KEY)
+  if (shared) return { lng: asLanguage(shared) ?? "en", save: false }
+
+  const legacy = asLanguage(storage()?.getItem(LEGACY_KEY))
+  if (legacy) return { lng: legacy, save: true }
+
+  return { lng: "en", save: false }
+}
+
+const initial = initialLanguage()
 
 /*
  * Namespaces other than the default one (the long-form pages) live in
@@ -45,17 +82,38 @@ i18n
       bo: { translation: bo },
       zh: { translation: zh },
     },
-    lng: initialLanguage(),
+    lng: initial.lng,
     fallbackLng: "en",
     interpolation: { escapeValue: false },
   })
 
-// Keep <html lang> and localStorage in sync with the active language.
-function syncLang(lng: string) {
+// <html lang> follows the active language; the shared key is written when the
+// language was chosen here (the menu) or handed over in the URL — not on a plain
+// load, which would overwrite a BUDA-only language with this page's English.
+function syncDocument(lng: string) {
   if (typeof document !== "undefined") document.documentElement.lang = lng
-  if (typeof localStorage !== "undefined") localStorage.setItem(STORAGE_KEY, lng)
 }
-syncLang(i18n.language)
-i18n.on("languageChanged", syncLang)
+function save(lng: string) {
+  try {
+    storage()?.setItem(STORAGE_KEY, lng)
+  } catch {
+    /* private mode, blocked storage: the language just is not remembered */
+  }
+}
+syncDocument(i18n.language)
+if (initial.save) save(i18n.language)
+// With bundles loaded on demand, init's own languageChanged can fire after this
+// listener is attached: that first event for the initial language is the load,
+// not a choice, and is not saved.
+let settled = false
+i18n.on("languageChanged", (lng) => {
+  syncDocument(lng)
+  if (!settled && lng === initial.lng) {
+    settled = true
+    return
+  }
+  settled = true
+  save(lng)
+})
 
 export default i18n

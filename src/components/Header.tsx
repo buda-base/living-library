@@ -64,6 +64,26 @@ export default function Header() {
   // the whole header height and the strip for its own, so the strip trails.
   // `lift` is that whole height while hidden, 0 while shown.
   const ref = useRef<HTMLElement>(null)
+
+  // Publish the strip's and the header's heights for the page background, which
+  // paints the header's colours behind its own spot (index.css, body). Measured,
+  // since the bar changes height with the viewport (wrapped nav, phone sizes);
+  // transforms do not affect layout, so sliding away leaves the values alone.
+  useEffect(() => {
+    const header = ref.current
+    const strip = header?.firstElementChild
+    if (!header || !(strip instanceof HTMLElement)) return
+    const root = document.documentElement.style
+    const publish = () => {
+      root.setProperty("--topbar-h", `${strip.offsetHeight}px`)
+      root.setProperty("--header-h", `${header.offsetHeight}px`)
+    }
+    publish()
+    const ro = new ResizeObserver(publish)
+    ro.observe(header)
+    ro.observe(strip)
+    return () => ro.disconnect()
+  }, [])
   const [lift, setLift] = useState(0)
   useEffect(() => {
     let last = window.scrollY
@@ -155,11 +175,15 @@ export default function Header() {
               alt="BDRC endless knot"
               className="block h-[40px] w-auto flex-shrink-0 brightness-0 invert sm:h-[52px]"
             />
-            <span className="flex flex-col gap-px">
-              <span className="font-serif text-[18px] leading-[1.15] sm:text-[23px] tracking-[0.015em] text-[#FBF4E8]">
-                Buddhist Digital
-                <br />
-                Resource Center
+            {/* Wordmark and gold caption, drawn as BUDA and bdrc.io draw theirs
+                ("BUDA / The Buddhist Digital Archives", "BDRC / Buddhist Digital
+                Resource Center"). The caption gives way on the narrowest phones. */}
+            <span className="flex flex-col gap-[2px] whitespace-nowrap">
+              <span className="font-serif text-[22px] leading-none tracking-[0.04em] text-[#FBF4E8] sm:text-[28px]">
+                Ratnasāgara
+              </span>
+              <span className="text-[10.5px] font-semibold uppercase leading-[1.2] tracking-[0.16em] text-gold max-[400px]:hidden">
+                The ocean of jewels
               </span>
             </span>
           </Link>

@@ -61,7 +61,18 @@ section[id] {
 body {
   margin: 0;
   font-family: var(--font-sans);
-  background: var(--color-cream-bg);
+  /* The top of the page is painted in the header's own colours, strip then bar.
+     The sticky header slides away and back (Header.tsx); near the top of the page
+     its box stays in place while its rows move, and what showed through for those
+     300ms was the cream page background — a white flash above the hero. Header
+     publishes its measured heights; the fallbacks are the desktop ones. */
+  background:
+    linear-gradient(
+        var(--color-brand) 0 var(--topbar-h, 32px),
+        var(--color-maroon) var(--topbar-h, 32px) 100%
+      )
+      top / 100% var(--header-h, 118px) no-repeat,
+    var(--color-cream-bg);
   color: var(--color-ink-soft);
   -webkit-font-smoothing: antialiased;
 }
