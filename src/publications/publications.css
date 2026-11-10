@@ -96,6 +96,45 @@
   height: 16px;
 }
 
+/* ---- Published papers --------------------------------------------------
+   Field Report tiles (.report, below); only what differs is here. */
+.pub-page .papers {
+  padding-top: 42px;
+}
+
+/* ---- Field Reports after the papers: a sand band ----
+   The landing page's Access tone sets the Deep Fields series apart from the papers
+   above; its tiles take the warm cream of the palette instead of near-white, with
+   a hairline tinted to match. */
+.pub-page .papers + .reports {
+  margin-top: 64px;
+  padding-top: 64px;
+  background: var(--hub-band);
+  border-top: 1px solid var(--hub-line);
+}
+.pub-page .papers + .reports .reports-intro {
+  border-bottom-color: rgba(139, 30, 43, 0.25);
+}
+.pub-page .papers + .reports .report {
+  background: var(--color-cream);
+  border-color: rgba(139, 30, 43, 0.14);
+}
+.pub-page .papers + .reports .report:hover {
+  border-color: rgba(139, 30, 43, 0.35);
+}
+.pub-page .papers + .reports .report-foot {
+  border-top-color: rgba(139, 30, 43, 0.14);
+}
+
+/* a printed page is white: a hairline keeps it off the white card */
+.pub-page .paper .cover {
+  background: #fff;
+  border: 1px solid var(--hub-line);
+}
+.pub-page .paper .pdf-meta.doi {
+  margin-left: 0;
+}
+
 /* ---- Field Reports ----------------------------------------------------- */
 .pub-page .reports {
   padding: 42px 0 96px;

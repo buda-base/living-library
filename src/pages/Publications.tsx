@@ -12,6 +12,7 @@ import {
   ZENODO_COMMUNITY,
   type FieldReport,
 } from "../publications/reports"
+import { PAPERS, type Paper } from "../publications/papers"
 import "../gettingStarted/hub.css"
 import "../publications/publications.css"
 
@@ -70,6 +71,51 @@ function ReportItem({ report }: { report: FieldReport }) {
           </svg>
         </a>
         <span className="pdf-meta">PDF · {report.pages} pages</span>
+      </div>
+    </li>
+  )
+}
+
+/* A paper as a Field Report tile (same .report markup and CSS): its first page,
+   kind and date, title, venue, authors, abstract, then the link to read it. */
+function PaperItem({ paper }: { paper: Paper }) {
+  const link = linkProps(paper.href)
+  return (
+    <li className="report paper">
+      <a className="cover" {...link} aria-label={`${paper.title}, first page`}>
+        <img src={paper.cover} alt="" width={520} loading="lazy" />
+      </a>
+      <div className="report-head">
+        <div className="report-meta">
+          <span className="eyebrow">{paper.kind}</span>
+          <span className="ver">{paper.date ?? paper.year}</span>
+        </div>
+        <h3 className="report-title">
+          <a {...link}>{paper.title}</a>
+        </h3>
+        <p className="report-sub">
+          {paper.venue}
+          {paper.details && <span className="rm">, {paper.details}</span>}
+        </p>
+        <p className="byline">
+          {paper.authors.map((name, i) => (
+            <span key={name}>
+              {i > 0 && <span className="sep">·</span>}
+              <span className="who">{name}</span>
+            </span>
+          ))}
+        </p>
+      </div>
+      <p className="report-desc">{paper.abstract}</p>
+      <div className="report-foot">
+        <a className="go" {...link}>
+          Read the paper
+          <svg viewBox="0 0 16 16" aria-hidden>
+            <path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" strokeWidth="1.8" />
+          </svg>
+        </a>
+        {paper.doi && <span className="pdf-meta doi">doi:{paper.doi}</span>}
+        <span className="pdf-meta">Open access · {paper.pages} pages</span>
       </div>
     </li>
   )
@@ -143,6 +189,24 @@ export default function Publications() {
                   </svg>
                 </a>
               </div>
+            </div>
+          </section>
+
+          <section className="papers" id="papers" aria-labelledby="papers-h">
+            <div className="wrap">
+              <div className="reports-intro">
+                <div className="eyebrow">Research papers</div>
+                <h2 id="papers-h">Published papers</h2>
+                <p className="intro-txt">
+                  Articles by BDRC and its academic partners on Tibetan texts, corpora and
+                  language technology.
+                </p>
+              </div>
+              <ol className="report-list">
+                {PAPERS.map((p) => (
+                  <PaperItem key={p.title} paper={p} />
+                ))}
+              </ol>
             </div>
           </section>
 
