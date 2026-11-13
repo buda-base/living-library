@@ -1,0 +1,209 @@
+{
+  "comment": "Images of the Mongolia exhibition (src/exhibition/collections.ts, slug mongolia), downloaded by `node scripts/exh-assets.mjs mongolia`. w = image instance, page = 1-based position in its volume. The process-*.jpg photographs are from BDRC's blog (courtesy ACIP, Osiris Luciano; and Karma Gongde) and are not downloaded by this script.",
+  "images": [
+    {
+      "w": "W1NLM1403",
+      "page": 2,
+      "file": "hero.jpg",
+      "width": 2400
+    },
+    {
+      "w": "W1NLM1429",
+      "page": 1,
+      "file": "seq-1.jpg",
+      "width": 2000
+    },
+    {
+      "w": "W1NLM1429",
+      "page": 2,
+      "file": "seq-2.jpg",
+      "width": 2000
+    },
+    {
+      "w": "W1NLM1429",
+      "page": 3,
+      "file": "seq-3.jpg",
+      "width": 2000
+    },
+    {
+      "w": "W1NLM1427",
+      "page": 2,
+      "file": "plate-01.jpg",
+      "width": 2000
+    },
+    {
+      "w": "W1NLM1332",
+      "page": 2,
+      "file": "plate-02.jpg",
+      "width": 1600
+    },
+    {
+      "w": "W1NLM1610",
+      "page": 1,
+      "file": "plate-03.jpg",
+      "width": 1600
+    },
+    {
+      "w": "W1NLM2112",
+      "page": 1,
+      "file": "plate-04.jpg",
+      "width": 1600
+    },
+    {
+      "w": "W1NLM2124",
+      "page": 1,
+      "file": "plate-05.jpg",
+      "width": 1600
+    },
+    {
+      "w": "W1NLM115",
+      "page": 1,
+      "file": "plate-06.jpg",
+      "width": 1600
+    },
+    {
+      "w": "W1NLM1408",
+      "page": 1,
+      "file": "cat-01.jpg",
+      "width": 1000,
+      "region": "pct:0,0,26,100"
+    },
+    {
+      "w": "W1NLM1046",
+      "page": 1,
+      "file": "cat-02.jpg",
+      "width": 1000,
+      "region": "pct:0,0,26,100"
+    },
+    {
+      "w": "W1NLM2241",
+      "page": 1,
+      "file": "cat-03.jpg",
+      "width": 1000,
+      "region": "pct:0,0,26,100"
+    },
+    {
+      "w": "W1NLM1940",
+      "page": 1,
+      "file": "cat-04.jpg",
+      "width": 1000,
+      "region": "pct:0,0,26,100"
+    },
+    {
+      "w": "W1NLM1112",
+      "page": 1,
+      "file": "cat-05.jpg",
+      "width": 1000,
+      "region": "pct:0,0,26,100"
+    },
+    {
+      "w": "W1NLM1977",
+      "page": 1,
+      "file": "cat-06.jpg",
+      "width": 1000,
+      "region": "pct:0,0,26,100"
+    },
+    {
+      "w": "W1NLM1940",
+      "page": 1,
+      "file": "print-seq-1.jpg",
+      "width": 2000
+    },
+    {
+      "w": "W1NLM1940",
+      "page": 2,
+      "file": "print-seq-2.jpg",
+      "width": 2000
+    },
+    {
+      "w": "W1NLM1940",
+      "page": 645,
+      "file": "print-seq-3.jpg",
+      "width": 2000
+    },
+    {
+      "file": "print-hero.jpg",
+      "width": 2400,
+      "gap": 20,
+      "stack": [
+        {
+          "w": "W1NLM1248",
+          "page": 1
+        },
+        {
+          "w": "W1NLM1271",
+          "page": 1
+        },
+        {
+          "w": "W1KG12954",
+          "page": 1
+        },
+        {
+          "w": "W1NLM2726",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "w": "W1NLM1248",
+      "page": 1,
+      "file": "print-01.jpg",
+      "width": 1600
+    },
+    {
+      "w": "W1NLM1271",
+      "page": 1,
+      "file": "print-02.jpg",
+      "width": 1600
+    },
+    {
+      "w": "W1NLM1250",
+      "page": 1,
+      "file": "print-03.jpg",
+      "width": 1600
+    },
+    {
+      "w": "W1KG15913",
+      "page": 4,
+      "file": "print-04.jpg",
+      "width": 1600
+    },
+    {
+      "w": "W1KG12954",
+      "page": 1,
+      "file": "print-05.jpg",
+      "width": 1600
+    },
+    {
+      "w": "W1NLM2726",
+      "page": 3,
+      "file": "print-06.jpg",
+      "width": 1600
+    },
+    {
+      "w": "W1NLM1112",
+      "page": 1,
+      "file": "cat-seq-1.jpg",
+      "width": 2000
+    },
+    {
+      "w": "W1NLM1112",
+      "page": 2,
+      "file": "cat-seq-2.jpg",
+      "width": 2000
+    },
+    {
+      "w": "W1NLM1112",
+      "page": 3,
+      "file": "cat-seq-3.jpg",
+      "width": 2000
+    },
+    {
+      "w": "W1NLM1940",
+      "page": 2,
+      "file": "print-margin.jpg",
+      "width": 1400,
+      "region": "pct:62,0,38,100"
+    }
+  ]
+}

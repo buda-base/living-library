@@ -1,0 +1,71 @@
+{
+  "comment": "Images of the Diamond Sutra exhibition (slug diamond), downloaded by `node scripts/exh-assets.mjs diamond`. Each `iiif` is the image service of a page of the text in that edition, as listed by scripts/exh-work.mjs in mockups/exhibitions/diamond/editions.ndjson (`mw` = the edition).",
+  "images": [
+    {
+      "mw": "MW3CN20612_0016",
+      "iiif": "https://iiif.bdrc.io/bdr:I3CN20689::I3CN206890243.jpg",
+      "file": "hero.jpg",
+      "width": 2400
+    },
+    {
+      "mw": "MW1NLM1953",
+      "iiif": "https://iiif.bdrc.io/bdr:I1NLM1953_001::I1NLM1953_0010002.jpg",
+      "file": "slide.jpg",
+      "width": 1600
+    },
+    {
+      "mw": "MW1NLM1669",
+      "iiif": "https://iiif.bdrc.io/bdr:I1NLM1669_001::I1NLM1669_0010001.jpg",
+      "file": "seq-1.jpg",
+      "width": 2000
+    },
+    {
+      "mw": "MW1NLM1669",
+      "iiif": "https://iiif.bdrc.io/bdr:I1NLM1669_001::I1NLM1669_0010002.jpg",
+      "file": "seq-2.jpg",
+      "width": 2000
+    },
+    {
+      "mw": "MW1NLM1669",
+      "iiif": "https://iiif.bdrc.io/bdr:I1NLM1669_001::I1NLM1669_0010003.jpg",
+      "file": "seq-3.jpg",
+      "width": 2000
+    },
+    {
+      "mw": "MW4CZ5369_0016",
+      "iiif": "https://iiif.bdrc.io/bdr:I1KG9160::I1KG91600245.jpg",
+      "file": "plate-01.jpg",
+      "width": 2000
+    },
+    {
+      "mw": "MW4CZ7445_0018",
+      "iiif": "https://iiif.bdrc.io/bdr:I1KG9897::I1KG98970305.jpg",
+      "file": "plate-02.jpg",
+      "width": 2000
+    },
+    {
+      "mw": "MW1NLM1680",
+      "iiif": "https://iiif.bdrc.io/bdr:I1NLM1680_001::I1NLM1680_0010002.jpg",
+      "file": "plate-03.jpg",
+      "width": 2000
+    },
+    {
+      "mw": "MW1BL4_0016",
+      "iiif": "https://iiif.bdrc.io/bdr:I1BL254::I1BL2540241.jpg",
+      "file": "plate-04.jpg",
+      "width": 2000
+    },
+    {
+      "mw": "MW2KG200150",
+      "iiif": "https://iiif.bdrc.io/bdr:I2KG200909::I2KG2009090004.jpg",
+      "file": "plate-05.jpg",
+      "width": 2000
+    },
+    {
+      "mw": "MW1PD96684_0739",
+      "iiif": "https://iiif.bdrc.io/bdr:I1PD106700::I1PD1067000325.jpg",
+      "file": "plate-06.jpg",
+      "width": 2000
+    }
+  ]
+}

@@ -6,17 +6,17 @@ import LanguageSwitcher from "./LanguageSwitcher"
 import { SEARCH_INPUT_ID } from "./SearchBox"
 import { linkProps } from "../lib/links"
 
-const NAV = [
+// `also`: other paths of this app under which the item is the current one.
+const NAV: { key: string; href: string; also?: string }[] = [
   { key: "gettingStarted", href: "/getting-started" },
-  {
-    key: "collections",
-    href: "/osearch/search?type%5B0%5D=Collection",
-  },
+  // Collections (BUDA's collection search) gave way to the exhibitions.
+  // { key: "collections", href: "/osearch/search?type%5B0%5D=Collection" },
+  { key: "exhibitions", href: "/exhibitions", also: "/exhibition" },
   // Reading room off until it exists — re-enable with the /reading page.
   // { key: "reading", href: "/reading" },
-  { key: "tools", href: "https://github.com/buda-base/" },
-  { key: "programs", href: "https://www.bdrc.io/programs/" },
   { key: "publications", href: "/publications" },
+  { key: "programs", href: "https://www.bdrc.io/programs/" },
+  { key: "tools", href: "https://github.com/buda-base/" },
 ]
 
 // The three sites, in the same order on each of them. This landing is "Home":
@@ -39,8 +39,9 @@ export default function Header() {
   const { pathname, hash } = useLocation()
   // Only this app's own routes can be the current page; the rest of the nav
   // leaves the site or goes to BUDA.
-  const isCurrent = (href: string) =>
-    href.startsWith("/") && !href.includes("?") && (pathname === href || pathname.startsWith(`${href}/`))
+  const under = (path: string) => pathname === path || pathname.startsWith(`${path}/`)
+  const isCurrent = ({ href, also }: { href: string; also?: string }) =>
+    href.startsWith("/") && !href.includes("?") && (under(href) || (!!also && under(also)))
 
   // Close on navigation and Escape; and when the viewport grows past lg, where
   // the panel has no burger left to close it.
@@ -193,7 +194,7 @@ export default function Header() {
               <a
                 key={item.key}
                 {...linkProps(item.href)}
-                aria-current={isCurrent(item.href) ? "page" : undefined}
+                aria-current={isCurrent(item) ? "page" : undefined}
                 className="rounded-[2px] px-[13px] py-[9px] text-[13.5px] font-semibold uppercase tracking-[0.12em] text-[rgba(251,244,232,0.82)] no-underline transition-colors duration-300 hover:bg-[rgba(229,168,50,0.14)] hover:text-gold aria-[current=page]:bg-[rgba(229,168,50,0.14)] aria-[current=page]:text-gold"
               >
                 {t(`nav.${item.key}`)}
@@ -250,7 +251,7 @@ export default function Header() {
                 key={item.key}
                 {...linkProps(item.href)}
                 onClick={() => setMenuOpen(false)}
-                aria-current={isCurrent(item.href) ? "page" : undefined}
+                aria-current={isCurrent(item) ? "page" : undefined}
                 className="aria-[current=page]:text-gold block border-t border-[rgba(229,168,50,0.15)] px-[13px] py-[14px] text-[14px] font-semibold uppercase tracking-[0.12em] text-[rgba(251,244,232,0.82)] no-underline transition-colors hover:bg-[rgba(229,168,50,0.14)] hover:text-gold"
               >
                 {t(`nav.${item.key}`)}

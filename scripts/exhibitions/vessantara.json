@@ -1,0 +1,75 @@
+{
+  "comment": "Images of the Vessantara Jātaka exhibition (slug vessantara), downloaded by `node scripts/exh-assets.mjs vessantara`. Work bdr:WA1FEMC050001; editions listed by scripts/exh-work.mjs in mockups/exhibitions/vessantara/editions.ndjson. `mw` = the manuscript; `iiif` = the image service of one of its pages (colour photographs by BDRC, I1FEMC03xxxx; film negatives, I1FEMC01xxxx).",
+  "images": [
+    {
+      "mw": "MW1FEMC040012",
+      "iiif": "https://iiif.bdrc.io/bdr:I1FEMC030012::I1FEMC030012_0001.jpg",
+      "file": "hero.jpg",
+      "width": 2400
+    },
+    {
+      "mw": "MW1FEMC040012",
+      "iiif": "https://iiif.bdrc.io/bdr:I1FEMC030012::I1FEMC030012_0042.jpg",
+      "region": "pct:8,10,24,80",
+      "file": "slide.jpg",
+      "width": 1600
+    },
+    {
+      "mw": "MW1FEMC040012",
+      "iiif": "https://iiif.bdrc.io/bdr:I1FEMC030012::I1FEMC030012_0002.jpg",
+      "file": "seq-1.jpg",
+      "width": 2000
+    },
+    {
+      "mw": "MW1FEMC040012",
+      "iiif": "https://iiif.bdrc.io/bdr:I1FEMC030012::I1FEMC030012_0006.jpg",
+      "file": "seq-2.jpg",
+      "width": 2000
+    },
+    {
+      "mw": "MW1FEMC040012",
+      "iiif": "https://iiif.bdrc.io/bdr:I1FEMC030012::I1FEMC030012_0042.jpg",
+      "file": "seq-3.jpg",
+      "width": 2000
+    },
+    {
+      "mw": "MW1FEMC040012",
+      "iiif": "https://iiif.bdrc.io/bdr:I1FEMC030012::I1FEMC030012_0042.jpg",
+      "region": "pct:0,0,36,100",
+      "file": "plate-01.jpg",
+      "width": 2000
+    },
+    {
+      "mw": "MW1FEMC040014",
+      "iiif": "https://iiif.bdrc.io/bdr:I1FEMC030014::I1FEMC030014_0001.jpg",
+      "file": "plate-02.jpg",
+      "width": 1600
+    },
+    {
+      "mw": "MW1FEMC040016",
+      "iiif": "https://iiif.bdrc.io/bdr:I1FEMC030016::I1FEMC030016_0001.jpg",
+      "file": "plate-03.jpg",
+      "width": 1600
+    },
+    {
+      "mw": "MW1FEMC011323",
+      "iiif": "https://iiif.bdrc.io/bdr:I1FEMC011323::I1FEMC011323_0001.jpg",
+      "file": "plate-04.jpg",
+      "width": 1600
+    },
+    {
+      "mw": "MW1FEMC011323",
+      "iiif": "https://iiif.bdrc.io/bdr:I1FEMC011323::I1FEMC011323_0004.jpg",
+      "region": "pct:0,0,40,100",
+      "file": "plate-05.jpg",
+      "width": 1600
+    },
+    {
+      "mw": "MW1FEMC040012",
+      "iiif": "https://iiif.bdrc.io/bdr:I1FEMC030012::I1FEMC030012_0006.jpg",
+      "region": "pct:34,25,40,50",
+      "file": "plate-06.jpg",
+      "width": 2000
+    }
+  ]
+}

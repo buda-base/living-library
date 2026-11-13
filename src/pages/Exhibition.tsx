@@ -14,10 +14,16 @@ import {
   rich,
   skillingContent,
   type ExhT,
-  type Fact,
-  type Row,
-  type Sequence,
 } from "../exhibition/content"
+import {
+  Crumbs as SharedCrumbs,
+  Facts,
+  HeroChevrons,
+  Meta,
+  OpeningSequence as SharedSequence,
+  type Sequence,
+} from "../exhibition/parts"
+import useDocumentTitle from "../hooks/useDocumentTitle"
 import "../exhibition/exhibition.css"
 
 /*
@@ -45,92 +51,14 @@ const TITLE_KEY: Record<Page, string> = {
   skilling: "exhibition.skillingTitle",
 }
 
-function useDocumentTitle(title: string | null) {
-  useEffect(() => {
-    if (title === null) return
-    const previous = document.title
-    document.title = title
-    return () => {
-      document.title = previous
-    }
-  }, [title])
-}
-
-function Facts({ facts }: { facts: Fact[] }) {
-  return (
-    <div className="exh-facts">
-      {facts.map((fact) => (
-        <span key={fact.label}>
-          <span className="value">{fact.value}</span>
-          <span className="label">{fact.label}</span>
-        </span>
-      ))}
-    </div>
-  )
-}
-
-function Meta({ rows }: { rows: Row[] }) {
-  return (
-    <div className="exh-meta">
-      {rows.map((row) => (
-        <div key={row.label}>
-          <span className="label">{row.label}</span>
-          <span className="value">{row.value}</span>
-        </div>
-      ))}
-    </div>
-  )
-}
-
-/** Breadcrumb over a chapter, with the way on to the next one. */
+/** Breadcrumb over a chapter, under the exhibition's entry page. */
 function Crumbs({ here, next }: { here: string; next: { href: string; label: string } }) {
   const { t } = useTranslation()
-  return (
-    <div className="exh-crumbs">
-      <div className="wrap">
-        <nav aria-label={t("nav.breadcrumb")}>
-          <AppLink href="/">BDRC</AppLink>
-          <span>/</span>
-          <AppLink href={EXH}>{t("exhibition.title")}</AppLink>
-          <span>/</span>
-          <span aria-current="page">{here}</span>
-        </nav>
-        <AppLink href={next.href} className="next">
-          {next.label}
-        </AppLink>
-      </div>
-    </div>
-  )
+  return <SharedCrumbs parent={{ href: EXH, label: t("exhibition.title") }} here={here} next={next} />
 }
 
-/*
- * A full-bleed opening sequence: the archive's own first images of one object, in
- * the order it photographs them, each captioned on its own. The picture runs edge
- * to edge; the caption stays on the page gutter with everything else.
- */
 function OpeningSequence({ t, sequence }: { t: ExhT; sequence: Sequence }) {
-  return (
-    <section className="exh-seq">
-      {sequence.images.map((image) => (
-        <figure key={image.num}>
-          <AppLink href={record(sequence.mw)}>
-            <img src={image.src} alt={image.alt} loading="lazy" />
-          </AppLink>
-          <figcaption>
-            <span>{image.caption}</span>
-            <span className="cote">
-              {sequence.mw}&nbsp;·&nbsp;{t("common.image", { num: image.num })}
-            </span>
-          </figcaption>
-        </figure>
-      ))}
-      <div className="wrap">
-        <AppLink href={record(sequence.mw)} className="all">
-          {sequence.all}
-        </AppLink>
-      </div>
-    </section>
-  )
+  return <SharedSequence sequence={sequence} imageLabel={(num) => t("common.image", { num })} />
 }
 
 /* ---- entry page --------------------------------------------------------- */
@@ -142,9 +70,10 @@ function Entry({ t }: { t: ExhT }) {
 
   return (
     <>
-      <section className="exh-hero">
+      <section className="exh-hero has-chev">
         <img src="/assets/fpl/hero-wrapper.jpg" alt={t("entry.hero.alt")} />
         <span className="veil" />
+        <HeroChevrons current="fpl" />
         <div className="wrap">
           <span className="kicker">{t("entry.hero.kicker")}</span>
           <h1>{tApp("exhibition.title")}</h1>

@@ -1,0 +1,82 @@
+{
+  "comment": "Images of the Bardo Thödol exhibition (src/exhibition/collections.ts, slug bardo), downloaded by `node scripts/exh-assets.mjs bardo`. The editions are the instances of the work bdr:WA00EGS1017040; w = image instance, volume = the volume used, page = 1-based position in it.",
+  "images": [
+    {
+      "w": "W1NLM2820",
+      "volume": "I1NLM2820_001",
+      "page": 3,
+      "file": "hero.jpg",
+      "width": 2400
+    },
+    {
+      "w": "W1NLM2820",
+      "volume": "I1NLM2820_001",
+      "page": 3,
+      "file": "slide.jpg",
+      "width": 1600
+    },
+    {
+      "w": "W8LS17782",
+      "volume": "I8LS17806",
+      "page": 3,
+      "file": "seq-1.jpg",
+      "width": 2400
+    },
+    {
+      "w": "W8LS17782",
+      "volume": "I8LS17806",
+      "page": 5,
+      "file": "seq-2.jpg",
+      "width": 2400
+    },
+    {
+      "w": "W8LS17782",
+      "volume": "I8LS17806",
+      "page": 7,
+      "file": "seq-3.jpg",
+      "width": 2400
+    },
+    {
+      "w": "W3KG376",
+      "volume": "I3KG588",
+      "page": 1,
+      "file": "plate-01.jpg",
+      "width": 2000
+    },
+    {
+      "w": "W1LT0908",
+      "volume": "I1LT0908",
+      "page": 3,
+      "file": "plate-02.jpg",
+      "width": 2000
+    },
+    {
+      "w": "W1PD127771",
+      "volume": "I1KG17047",
+      "page": 6,
+      "file": "plate-03.jpg",
+      "width": 2000
+    },
+    {
+      "w": "W2PD19899",
+      "volume": "I2PD20671",
+      "page": 6,
+      "file": "plate-04.jpg",
+      "width": 2000
+    },
+    {
+      "w": "W29145",
+      "volume": "I1PD30285",
+      "page": 3,
+      "file": "plate-05.jpg",
+      "width": 1200
+    },
+    {
+      "w": "W3CN5555",
+      "volume": "I3CN5557",
+      "page": 3,
+      "file": "plate-06.jpg",
+      "width": 1200
+    }
+  ]
+}

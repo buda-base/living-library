@@ -1,0 +1,216 @@
+{
+  "hero": {
+    "alt": "A manuscript page outlined in red, a drawn figure at either end",
+    "kicker": "Online exhibition · Open now",
+    "standfirst": "<i>Byang chub sems dpa'i spyod pa la 'jug pa</i>, Entering the Way of the Bodhisattva: Śāntideva's poem in ten chapters on the mind set on awakening, recited, memorised and commented on across the Tibetan and Mongolian world."
+  },
+  "facts": {
+    "editions": {
+      "value": "23",
+      "label": "Editions and copies in the library"
+    },
+    "tengyurs": {
+      "value": "6",
+      "label": "Tengyurs, printed and written in gold"
+    },
+    "mongolia": {
+      "value": "7",
+      "label": "Copies at the National Library of Mongolia"
+    },
+    "chapters": {
+      "value": "10",
+      "label": "Chapters of the poem"
+    }
+  },
+  "sequence": {
+    "img1": {
+      "alt": "A title page with the library's stamp and a handwritten slip",
+      "caption": "A woodblock print from the Tashi Chöphel college in Mongolia, as catalogued at the National Library."
+    },
+    "img2": {
+      "alt": "A printed page: lines of Tibetan between three framed figures",
+      "caption": "The poem opens between printed figures of buddhas and masters."
+    },
+    "img3": {
+      "alt": "Another printed page with framed figures",
+      "caption": "Each opening of the book honours its lineage."
+    }
+  },
+  "note": {
+    "eyebrow": "Curatorial note",
+    "lede": "A poem of the bodhisattva's path that monks and laypeople have learned by heart for a thousand years.",
+    "p1": "Śāntideva, a monk of Nālandā in the eighth century, wrote the <i>Bodhicaryāvatāra</i> in verse: the arising of the mind of awakening, patience, diligence, meditation, and in its ninth chapter the wisdom of emptiness. Translated into Tibetan, it entered the Tengyur, the collection of Indian treatises.",
+    "p2": "So it can be followed through the Tengyurs: the Peking edition of 1724, the Narthang of the eighteenth century, the Derge, a Tengyur written in gold, and the collated edition of today.",
+    "p3": "It was also printed on its own. The National Library of Mongolia holds prints from the Tashi Chöphel college and from Buryatia, and a manuscript outlined in red; prints came from Tashilhunpo and elsewhere in Tibet. Modern editions followed in Xining, Delhi, Bylakuppe and Dharamsala.",
+    "p4": "Twenty-three editions and copies; twenty-two are opened below."
+  },
+  "credits": {
+    "work": {
+      "label": "Work",
+      "value": "Byang chub sems dpa'i spyod pa la 'jug pa (bdr:WA0RT3216), by Śāntideva"
+    },
+    "editions": {
+      "label": "Editions",
+      "value": "Six Tengyurs, woodblock prints from Mongolia and Tibet, modern editions"
+    },
+    "sources": {
+      "label": "Dates",
+      "value": "Those the library's records give"
+    },
+    "footnote": "Text: first draft by BDRC — to be reviewed."
+  },
+  "genres": {
+    "kicker": "Twenty-two copies",
+    "title": "From the Tengyurs to Dharamsala",
+    "open": "Open the copy →",
+    "footnote": "Dates are given where the records give one. Copies in a Tengyur open at the poem itself.",
+    "items": {
+      "peking": {
+        "name": "Peking Tengyur",
+        "role": "Beijing · 1724",
+        "note": "The imperial edition."
+      },
+      "narthang": {
+        "name": "Narthang Tengyur",
+        "role": "Narthang · 18th century",
+        "note": "Woodblock edition."
+      },
+      "narthang2": {
+        "name": "Narthang Tengyur, second set",
+        "role": "Narthang",
+        "note": "Another set of the same blocks."
+      },
+      "gold": {
+        "name": "Gold-written Tengyur",
+        "role": "Tibet · 17th century",
+        "note": "A Tengyur written in gold."
+      },
+      "derge": {
+        "name": "Derge Tengyur",
+        "role": "Derge · reprinted Delhi 1982–1985",
+        "note": "Woodblock edition."
+      },
+      "dpebsdur": {
+        "name": "Collated Tengyur",
+        "role": "Beijing · 1994–2008",
+        "note": "The modern edition comparing the Tengyurs."
+      },
+      "tashichophel": {
+        "name": "Tashi Chöphel print",
+        "role": "Mongolia",
+        "note": "From the college of Tashi Chöphel."
+      },
+      "tashichophel2": {
+        "name": "Tashi Chöphel print, second copy",
+        "role": "Mongolia",
+        "note": "Another impression of the same blocks."
+      },
+      "buryat": {
+        "name": "Lhun grub bde chen gling print",
+        "role": "Buryatia",
+        "note": "Printed in the Buryat lands."
+      },
+      "nlmms": {
+        "name": "Red-ruled manuscript",
+        "role": "Mongolia",
+        "note": "Outlined in red, with drawn figures."
+      },
+      "nlm708": {
+        "name": "Mongolian print",
+        "role": "Mongolia",
+        "note": "A woodblock print."
+      },
+      "nlm3945": {
+        "name": "Mongolian print",
+        "role": "Mongolia",
+        "note": "A woodblock print."
+      },
+      "nlm4153": {
+        "name": "Mongolian print",
+        "role": "Mongolia",
+        "note": "With printed figures."
+      },
+      "tashilhunpo": {
+        "name": "Tashilhunpo print",
+        "role": "Shigatse",
+        "note": "From the Tashilhunpo printery."
+      },
+      "lokesh": {
+        "name": "Print from Lokesh Chandra's collection",
+        "role": "Woodblock print",
+        "note": "Scanned from his collection."
+      },
+      "print1801": {
+        "name": "Woodblock print",
+        "role": "Tibet",
+        "note": "With painted figures."
+      },
+      "print43901": {
+        "name": "Woodblock print",
+        "role": "Tibet",
+        "note": "With printed figures."
+      },
+      "xining": {
+        "name": "Xining edition",
+        "role": "Xining · 1989, 1994",
+        "note": "Qinghai Nationalities Publishing House."
+      },
+      "delhi1985": {
+        "name": "Delhi edition",
+        "role": "1985",
+        "note": "A modern edition."
+      },
+      "bylakuppe": {
+        "name": "Sera Jey edition",
+        "role": "Bylakuppe · 2009",
+        "note": "Sera Jey library."
+      },
+      "delhi2011": {
+        "name": "Delhi edition",
+        "role": "Delhi · 2011",
+        "note": "A modern edition."
+      },
+      "dharamsala2020": {
+        "name": "Gyuto edition",
+        "role": "Dharamsala · 2020",
+        "note": "Gyuto library."
+      }
+    }
+  },
+  "plates": {
+    "kicker": "From the copies",
+    "title": "Tengyurs and prints",
+    "browse": "All the copies →",
+    "items": {
+      "MW1KG13126_5272": {
+        "alt": "A pale printed page with framed figures, a yellow cloth edge above",
+        "caption": "Peking Tengyur, 1724: the poem's opening."
+      },
+      "MW2KG5015_4061": {
+        "alt": "A woodblock page with a framed figure at the left",
+        "caption": "Narthang Tengyur, eighteenth century."
+      },
+      "MW4CZ301801": {
+        "alt": "A long woodblock page with two painted figures",
+        "caption": "A woodblock print with its figures painted in."
+      },
+      "MW1NLM2091": {
+        "alt": "A woodblock page with three framed figures",
+        "caption": "Mongolia: the Tashi Chöphel print."
+      },
+      "MW8LS43901": {
+        "alt": "A dense woodblock page with framed figures",
+        "caption": "A woodblock print from Tibet."
+      },
+      "MW23703_3871": {
+        "alt": "A printed title page crowned with an ornament",
+        "caption": "Derge Tengyur, reprinted in Delhi."
+      }
+    }
+  },
+  "end": {
+    "title": "Read them in full",
+    "text": "Every copy is online, page by page, in the BDRC library.",
+    "open": "See all the copies"
+  }
+}

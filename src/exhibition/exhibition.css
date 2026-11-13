@@ -108,6 +108,37 @@
   padding-top: 150px;
   padding-bottom: 76px;
 }
+/* Chevrons to the previous and next exhibition, on the hero's two edges */
+.exh-hero.has-chev .wrap {
+  padding-left: 96px;
+  padding-right: 96px;
+}
+.exh-hero a.exh-chev {
+  position: absolute;
+  top: 50%;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 112px;
+  transform: translateY(-50%);
+  color: var(--color-cream);
+  background: rgba(28, 10, 8, 0.38);
+  backdrop-filter: blur(2px);
+  transition: background 0.3s;
+}
+.exh-hero a.exh-chev:hover {
+  background: var(--color-brand);
+}
+.exh-hero a.exh-chev.prev {
+  left: 0;
+  border-radius: 0 3px 3px 0;
+}
+.exh-hero a.exh-chev.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
 .exh-hero .kicker {
   display: flex;
   align-items: center;
@@ -167,7 +198,8 @@
 .exh-facts {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
+  /* top, so values stay level when a long label wraps */
+  align-items: flex-start;
   gap: 36px 44px;
   padding-top: 32px;
   border-top: 1px solid rgba(251, 244, 232, 0.22);
@@ -186,6 +218,9 @@
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.16em;
+  line-height: 1.5;
+  /* a long label goes onto two lines instead of stretching the row */
+  max-width: 22em;
   color: rgba(229, 168, 50, 0.9);
 }
 
@@ -367,7 +402,7 @@
 }
 .exh-chapters .wrap {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   padding-top: 56px;
   padding-bottom: 56px;
 }
@@ -887,6 +922,45 @@
   line-height: 1.65;
   color: var(--exh-body);
 }
+/* A picture at the top of a genre cell (an edition's first page of text) */
+.exh-genres .thumb {
+  display: block;
+  height: 150px;
+  margin: -30px -30px 22px;
+  overflow: hidden;
+  border-bottom: 1px solid var(--exh-line);
+  background: var(--exh-band);
+}
+.exh-genres .thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top right;
+  transition: transform 1.2s;
+}
+.exh-genres a.cell:hover .thumb img {
+  transform: scale(1.04);
+}
+/* A cell that links to an example of its genre in BUDA */
+.exh-genres a.cell {
+  display: block;
+  color: var(--exh-dark);
+  transition: background 0.3s;
+}
+.exh-genres a.cell:hover {
+  background: var(--exh-band);
+}
+.exh-genres .example {
+  display: block;
+  margin-top: 16px;
+  font-size: 13.5px;
+  font-style: italic;
+  color: var(--color-brand);
+}
+.exh-genres a.cell:hover .example {
+  text-decoration: underline;
+}
 .exh-genres .footnote {
   margin-top: 14px;
   font-size: 13px;
@@ -1367,4 +1441,35 @@
   .exh-end .band {
     padding: 40px 28px;
   }
+}
+
+@media (max-width: 720px) {
+  .exh-hero.has-chev .wrap {
+    padding-left: 56px;
+    padding-right: 56px;
+  }
+  .exh-hero a.exh-chev {
+    top: 38%;
+    width: 40px;
+    height: 84px;
+  }
+}
+
+/* The doors' header: kicker on the left, "View all exhibitions" on the right */
+.exh-readon .exh-readon-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px 24px;
+}
+.exh-readon .exh-readon-head .all {
+  margin-bottom: 18px;
+  padding-bottom: 3px;
+  border-bottom: 1px solid rgba(139, 30, 43, 0.4);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  text-decoration: none;
 }

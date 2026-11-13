@@ -1,0 +1,151 @@
+{
+  "hero": {
+    "alt": "A bundle of palm leaves seen from above, gilded at the edges, a band of red cloth across the middle, threaded with green and red cords",
+    "kicker": "Online exhibition · Open now",
+    "standfirst": "<i>Mahāvessantarajātaka</i>, the Great Birth: the last life of the Buddha-to-be before his final one, the prince who gave everything away. In Cambodia it was copied more than any other story."
+  },
+  "facts": {
+    "copies": {
+      "value": "159",
+      "label": "Palm-leaf manuscripts of the story in the library"
+    },
+    "online": {
+      "value": "113",
+      "label": "Of them online, leaf by leaf"
+    },
+    "sections": {
+      "value": "13",
+      "label": "Sections, each often a bundle of its own"
+    },
+    "twice": {
+      "value": "12",
+      "label": "Photographed twice: on film, then in colour"
+    }
+  },
+  "sequence": {
+    "img1": {
+      "alt": "A long lacquered wooden board with paper labels: a shelf mark, a round FEMC sticker and the title in Khmer",
+      "caption": "The bundle's lacquered cover carries its title, <i>Mahāvessantarajātaka</i>, and the labels of the cataloguers of the FEMC."
+    },
+    "img2": {
+      "alt": "A blank palm leaf with two round stickers at the left and two short lines of Khmer near the middle",
+      "caption": "Its first leaf, marked “1/13”: the first bundle of thirteen. Two incised lines name the section, the Ten Boons."
+    },
+    "img3": {
+      "alt": "A palm leaf incised with five lines of Khmer script, two string holes in the text",
+      "caption": "Then the story itself, incised with a stylus and blackened, five lines to the leaf."
+    }
+  },
+  "note": {
+    "eyebrow": "Curatorial note",
+    "lede": "Prince Vessantara gives away the white elephant that brings rain, then his wealth, his children and his wife. It is the Buddha's last life before the one in which he awakens: the perfection of generosity.",
+    "p1": "The <i>Vessantara Jātaka</i> closes the collection of the Buddha's former lives in the Pali canon. In mainland Southeast Asia it outgrew the collection: called the Great Birth, <i>Mahājātaka</i>, it is told in thirteen sections, from the ten boons the prince's mother receives to his return to the city.",
+    "p2": "Across Theravāda Southeast Asia it is recited in full at a yearly festival, the sections shared among the monks, and having a set copied and given to a monastery was itself an act of merit. That is why so many copies survive: a set of thirteen bundles, or one bundle for one section.",
+    "p3": "In the BDRC library, among the manuscripts of the Fonds pour l'Édition des Manuscrits du Cambodge (FEMC), 159 are copies of the story: more than of any other narrative. All are palm leaves, written in Khmer script, two of them in Pali. Their records give no date or place of copying.",
+    "p4": "Most were photographed on film by an earlier documentation project of the EFEO and the FEMC, and digitized from the negatives; others were photographed in colour by BDRC in Cambodia. Twelve manuscripts were taken both ways, decades apart. 113 are online."
+  },
+  "credits": {
+    "work": {
+      "label": "Work",
+      "value": "Mahāvessantarajātaka (bdr:WA1FEMC050001)"
+    },
+    "copies": {
+      "label": "Copies",
+      "value": "159 palm-leaf manuscripts of the Fonds pour l'Édition des Manuscrits du Cambodge (FEMC)"
+    },
+    "partners": {
+      "label": "Digitization",
+      "value": "BDRC with Digital Divide Data, Brechin Imaging Services and the FEMC, under the auspices of the Ministry of Culture and Fine Arts, Cambodia; film negatives with the permission of the EFEO. Supported by A Khmer Buddhist Foundation"
+    },
+    "footnote": "The names of the sections follow the titles the cataloguers recorded. Text: first draft by BDRC — to be reviewed."
+  },
+  "genres": {
+    "kicker": "Nine copies",
+    "title": "Sets, bundles and sections",
+    "open": "Open the manuscript →",
+    "items": {
+      "set12": {
+        "name": "The Great Birth",
+        "role": "FEMC 12 · in colour",
+        "note": "Titled Mahājātaka, the first bundle marked 1/13, under a lacquered cover."
+      },
+      "set13": {
+        "name": "Bundle with green cords",
+        "role": "FEMC 13 · in colour",
+        "note": "Tied with white string, its cords threaded through the leaves."
+      },
+      "set14": {
+        "name": "Bundle with purple cords",
+        "role": "FEMC 14 · in colour",
+        "note": "Red-edged leaves under a lacquered cover."
+      },
+      "colour19": {
+        "name": "Copy photographed in colour",
+        "role": "BDRC photography",
+        "note": "Its bundle, cover and every leaf."
+      },
+      "film": {
+        "name": "Copy on film",
+        "role": "EFEO–FEMC film negative",
+        "note": "Digitized from a 35 mm negative of the earlier survey."
+      },
+      "pali1": {
+        "name": "In Pali",
+        "role": "Pali in Khmer script",
+        "note": "Filmed with its catalogue card."
+      },
+      "pali2": {
+        "name": "In Pali, a second copy",
+        "role": "Pali in Khmer script",
+        "note": "One of the two copies in Pali."
+      },
+      "himavanta": {
+        "name": "A section on its own",
+        "role": "Catalogued as Sraṭīykāna hēmpūbāna",
+        "note": "Apparently the Himalaya section, copied as a bundle by itself."
+      },
+      "sixroyals": {
+        "name": "Another section",
+        "role": "Catalogued as Kāncharkhastra",
+        "note": "Apparently the section of the Six Royals, leaves 1–8."
+      }
+    },
+    "footnote": "Each copy opens in the BDRC library. Section names are read from the catalogue titles and are to be confirmed."
+  },
+  "plates": {
+    "kicker": "From the copies",
+    "title": "Incised, tied and labelled",
+    "browse": "All the copies →",
+    "items": {
+      "leaf": {
+        "alt": "Five lines of Khmer script incised on a palm leaf, a string hole at the right",
+        "caption": "The script, close: letters incised with a stylus, then rubbed with black."
+      },
+      "MW1FEMC040014": {
+        "alt": "A bundle of red-edged palm leaves tied with white string, purple cords looped across",
+        "caption": "A bundle with purple cords, tied with white string."
+      },
+      "MW1FEMC040016": {
+        "alt": "A bundle of palm leaves crossed by wavy purple cords",
+        "caption": "Another bundle of the same series, its cords loose."
+      },
+      "card": {
+        "alt": "Two catalogue cards with printed headings and handwritten entries, photographed in black and white",
+        "caption": "Before the leaves, the film shows the manuscript's FEMC catalogue cards."
+      },
+      "pali": {
+        "alt": "A palm leaf in black and white, the leaf number written large at the left, lines of script",
+        "caption": "One of the two copies in Pali, from the film negative."
+      },
+      "title": {
+        "alt": "Two lines of Khmer script incised in the middle of a pale palm leaf",
+        "caption": "The first leaf of a set: the story's name, the section, and a year of the Buddhist era."
+      }
+    }
+  },
+  "end": {
+    "title": "Read them in full",
+    "text": "Every copy online can be read leaf by leaf in the BDRC library.",
+    "open": "See all the copies"
+  }
+}

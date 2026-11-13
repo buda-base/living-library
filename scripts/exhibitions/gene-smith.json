@@ -1,0 +1,183 @@
+{
+  "comment": "Images of the Gene Smith exhibition (src/exhibition/collections.ts, slug gene-smith), downloaded by `node scripts/exh-assets.mjs gene-smith`. w = image instance, page = 1-based position in its volume. The W3KG… texts are the last traditional books of Gene Smith's library, scanned at the Boston Public Library in 2025 before their return; the process-*.jpg photographs are BDRC's, from its blog, and are not downloaded by this script.",
+  "images": [
+    {
+      "w": "W3KG427",
+      "page": 1,
+      "file": "hero.jpg",
+      "width": 2400,
+      "region": "pct:0,0,55,100"
+    },
+    {
+      "w": "W3KG389",
+      "page": 1,
+      "file": "seq-1.jpg",
+      "width": 2000
+    },
+    {
+      "w": "W3KG389",
+      "page": 2,
+      "file": "seq-2.jpg",
+      "width": 2000
+    },
+    {
+      "w": "W3KG389",
+      "page": 3,
+      "file": "seq-3.jpg",
+      "width": 2000
+    },
+    {
+      "w": "W3KG393",
+      "page": 1,
+      "file": "plate-01.jpg",
+      "width": 2000
+    },
+    {
+      "w": "W3KG421",
+      "page": 2,
+      "file": "plate-02.jpg",
+      "width": 1600
+    },
+    {
+      "w": "W3KG477",
+      "page": 2,
+      "file": "plate-03.jpg",
+      "width": 1600
+    },
+    {
+      "w": "W3KG492",
+      "page": 2,
+      "file": "plate-04.jpg",
+      "width": 1600
+    },
+    {
+      "w": "W3KG542",
+      "page": 1,
+      "file": "plate-05.jpg",
+      "width": 1400
+    },
+    {
+      "w": "W3KG393",
+      "page": 3,
+      "file": "plate-06.jpg",
+      "width": 1600
+    },
+    {
+      "w": "W3KG590",
+      "page": 9,
+      "file": "desk-hero.jpg",
+      "width": 2400
+    },
+    {
+      "w": "W3KG538",
+      "page": 1,
+      "file": "desk-seq-1.jpg",
+      "width": 2000,
+      "region": "pct:0,10,100,32"
+    },
+    {
+      "w": "W3KG538",
+      "page": 6,
+      "file": "desk-seq-2.jpg",
+      "width": 2000,
+      "region": "pct:0,3,100,36"
+    },
+    {
+      "w": "W3KG538",
+      "page": 13,
+      "file": "desk-seq-3.jpg",
+      "width": 2000,
+      "region": "pct:0,3,100,40"
+    },
+    {
+      "w": "W3KG539",
+      "page": 3,
+      "file": "desk-01.jpg",
+      "width": 1200
+    },
+    {
+      "w": "W3KG541",
+      "page": 13,
+      "file": "desk-02.jpg",
+      "width": 1200
+    },
+    {
+      "w": "W3KG590",
+      "page": 13,
+      "file": "desk-03.jpg",
+      "width": 1200
+    },
+    {
+      "w": "W3KG541",
+      "page": 1,
+      "file": "desk-04.jpg",
+      "width": 1200
+    },
+    {
+      "w": "W3KG542",
+      "page": 3,
+      "file": "desk-05.jpg",
+      "width": 1600
+    },
+    {
+      "w": "W3KG590",
+      "page": 1,
+      "file": "desk-06.jpg",
+      "width": 1200
+    },
+    {
+      "w": "W3KG477",
+      "page": 3,
+      "file": "trust-01.jpg",
+      "width": 1600
+    },
+    {
+      "w": "W3KG427",
+      "page": 2,
+      "file": "trust-02.jpg",
+      "width": 1600
+    },
+    {
+      "w": "W3KG431",
+      "page": 1,
+      "file": "trust-03.jpg",
+      "width": 1600
+    },
+    {
+      "w": "W3KG421",
+      "page": 3,
+      "file": "trust-04.jpg",
+      "width": 1600
+    },
+    {
+      "w": "W3KG492",
+      "page": 3,
+      "file": "trust-05.jpg",
+      "width": 1600
+    },
+    {
+      "w": "W3KG366",
+      "page": 4,
+      "file": "trust-06.jpg",
+      "width": 1600
+    },
+    {
+      "w": "W3KG366",
+      "page": 1,
+      "file": "trust-seq-1.jpg",
+      "width": 2000
+    },
+    {
+      "w": "W3KG366",
+      "page": 2,
+      "file": "trust-seq-2.jpg",
+      "width": 2000
+    },
+    {
+      "w": "W3KG366",
+      "page": 3,
+      "file": "trust-seq-3.jpg",
+      "width": 2000
+    }
+  ]
+}

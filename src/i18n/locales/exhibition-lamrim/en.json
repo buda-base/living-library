@@ -1,0 +1,196 @@
+{
+  "hero": {
+    "alt": "A woodblock page on brown paper: three printed figures of buddhas between blocks of Tibetan text",
+    "kicker": "Online exhibition · Open now",
+    "standfirst": "<i>Byang chub lam gyi rim pa chen mo</i>, the Great Treatise on the Stages of the Path to Enlightenment, written by Tsongkhapa in 1402: the whole path, step by step, and the book every Geluk monastery from Lhasa to Urga kept."
+  },
+  "facts": {
+    "editions": {
+      "value": "34",
+      "label": "Editions and copies in the library"
+    },
+    "earliest": {
+      "value": "15th c.",
+      "label": "The earliest, printed at Ganden"
+    },
+    "mongolian": {
+      "value": "4",
+      "label": "Copies of the Mongolian translation"
+    },
+    "latest": {
+      "value": "2023",
+      "label": "The latest, from Lhasa"
+    }
+  },
+  "sequence": {
+    "img1": {
+      "alt": "A title page in Mongolian script, a handwritten note in English below",
+      "caption": "The Lam rim chen mo in Mongolian, a blockprint from the collection of Lokesh Chandra: its title page, with his note in English."
+    },
+    "img2": {
+      "alt": "A printed page of vertical Mongolian script between three framed figures",
+      "caption": "Mongolian is written in vertical lines: the page is printed like a Tibetan one, long and narrow, with the script turned to read down it."
+    },
+    "img3": {
+      "alt": "Another printed page of Mongolian script between two framed figures",
+      "caption": "Tsongkhapa's words, in the language of the monasteries that studied him most."
+    }
+  },
+  "note": {
+    "eyebrow": "Curatorial note",
+    "lede": "One book for the whole path: no Tibetan treatise was printed more widely.",
+    "p1": "Tsongkhapa (1357–1419) completed the <i>Lam rim chen mo</i> in 1402 at Reting. Following Atiśa's <i>Lamp for the Path</i>, it sets out the stages of practice for persons of small, middle and great capacity, and ends with long chapters on calm abiding and insight. It became the foundation of the Geluk school.",
+    "p2": "Wherever the Geluk went, the book followed. The library holds a print from the blocks of Ganden, Tsongkhapa's own monastery, dated to the fifteenth century; nineteenth-century prints; a Beijing edition printed from copper plates; prints from Mongolian monasteries, some with their figures painted in afterwards; and the volumes of his collected works in several editions.",
+    "p3": "It was translated into Mongolian, and printed in vertical Mongolian script between the same framed buddhas as the Tibetan. In exile, it was carved again in Dharamsala in 1964; in China it has been republished from Xining in 1985 to Lhasa in 2023.",
+    "p4": "Thirty-four editions and copies: eighteen are opened below. Two of the oldest, the Ganden print and the Dharamsala blocks of 1964, are catalogued but their images are not yet online."
+  },
+  "credits": {
+    "work": {
+      "label": "Work",
+      "value": "Byang chub lam gyi rim pa chen mo (bdr:WA466), by Tsongkhapa Blo bzang grags pa (1357–1419)"
+    },
+    "editions": {
+      "label": "Editions",
+      "value": "Woodblock prints from Tibet, Mongolia and Beijing, the Mongolian translation, collected works, modern editions"
+    },
+    "sources": {
+      "label": "Mongolian copies",
+      "value": "From the collection of Lokesh Chandra"
+    },
+    "footnote": "Dates are those the library's records give. Text: first draft by BDRC — to be reviewed."
+  },
+  "genres": {
+    "kicker": "Eighteen copies",
+    "title": "From Ganden to Lhasa, by way of Urga",
+    "open": "Open the edition →",
+    "footnote": "Dates are given where the records give one. The Ganden print and the Dharamsala edition of 1964 have no images online yet.",
+    "items": {
+      "lhasa15": {
+        "name": "Ganden print",
+        "role": "Lhasa · 15th century",
+        "note": "From the blocks of 'Brog ri bo dge ldan, Tsongkhapa's monastery. Images not yet online."
+      },
+      "khri19a": {
+        "name": "Khri Ngag dbang chos 'phel print",
+        "role": "19th century",
+        "note": "Woodblock print, its ink faded to blue."
+      },
+      "khri19b": {
+        "name": "Khri Ngag dbang chos 'phel print, second copy",
+        "role": "19th century",
+        "note": "The same blocks, another impression."
+      },
+      "copper": {
+        "name": "Copper-plate edition",
+        "role": "Beijing",
+        "note": "Printed from copper plates, zangs par, with framed buddhas."
+      },
+      "nlm1213": {
+        "name": "Mongolian print, painted",
+        "role": "Mongolia",
+        "note": "Its printed figures coloured by hand."
+      },
+      "nlm1269": {
+        "name": "Mongolian print",
+        "role": "Mongolia",
+        "note": "A woodblock print with framed figures."
+      },
+      "nlm1452": {
+        "name": "Mongolian print, worn",
+        "role": "Mongolia",
+        "note": "A well-used copy."
+      },
+      "ltwa": {
+        "name": "Library of Tibetan Works and Archives",
+        "role": "Dharamsala",
+        "note": "A woodblock print, its cover in red cloth."
+      },
+      "mongol1": {
+        "name": "Mongolian translation",
+        "role": "Mongolian script",
+        "note": "Blockprint, from the collection of Lokesh Chandra."
+      },
+      "mongol2": {
+        "name": "Mongolian translation, red",
+        "role": "Mongolian script",
+        "note": "Printed in red."
+      },
+      "gsungbum": {
+        "name": "Collected works of Tsongkhapa",
+        "role": "Volume 13",
+        "note": "The treatise in a set of his collected writings."
+      },
+      "dharamsala": {
+        "name": "Dharamsala blocks",
+        "role": "Dharamsala · 1964",
+        "note": "Carved in exile. Images not yet online."
+      },
+      "xining": {
+        "name": "Xining edition",
+        "role": "Xining · 1985",
+        "note": "Qinghai Nationalities Publishing House."
+      },
+      "beijing2010": {
+        "name": "Tibetan and Chinese",
+        "role": "Beijing · 2010",
+        "note": "A bilingual edition."
+      },
+      "chengdu": {
+        "name": "Chengdu edition",
+        "role": "Chengdu · 2015",
+        "note": "A modern edition."
+      },
+      "newjersey": {
+        "name": "New Jersey edition",
+        "role": "New Jersey · 2016",
+        "note": "Published in the United States."
+      },
+      "beijing2017": {
+        "name": "Beijing edition",
+        "role": "Beijing · 2017",
+        "note": "Nationalities Publishing House."
+      },
+      "lhasa2023": {
+        "name": "Lhasa edition",
+        "role": "Lhasa · 2023",
+        "note": "Tibet People's Publishing House."
+      }
+    }
+  },
+  "plates": {
+    "kicker": "From the copies",
+    "title": "Print, colour and script",
+    "browse": "All the editions →",
+    "items": {
+      "MW2EE2": {
+        "alt": "A long page printed in red: vertical Mongolian script between two framed figures",
+        "caption": "The Mongolian translation, printed in red."
+      },
+      "MW1NLM1269": {
+        "alt": "A woodblock page with three framed figures between blocks of text",
+        "caption": "A print kept at the National Library of Mongolia."
+      },
+      "MW4CZ74177": {
+        "alt": "A woodblock page on pinkish paper with three framed figures",
+        "caption": "Nineteenth century, from the blocks of Khri Ngag dbang chos 'phel."
+      },
+      "MW4CZ74526": {
+        "alt": "A woodblock page whose ink has turned blue-green",
+        "caption": "Another impression of the same blocks, its ink gone blue."
+      },
+      "MW22273_9607C7": {
+        "alt": "A woodblock page with three framed figures on yellowed paper",
+        "caption": "The treatise in volume 13 of Tsongkhapa's collected works."
+      },
+      "MW3CN7814": {
+        "alt": "A page printed in black within red frames, a seated figure at either end",
+        "caption": "A recent woodblock edition, its frames printed in red."
+      }
+    }
+  },
+  "end": {
+    "title": "Read them in full",
+    "text": "Every edition with images is online, page by page, in the BDRC library.",
+    "open": "See all the editions"
+  }
+}

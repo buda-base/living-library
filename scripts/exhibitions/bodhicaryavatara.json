@@ -1,0 +1,71 @@
+{
+  "comment": "Images of the Bodhicaryāvatāra exhibition (slug bodhicaryavatara), downloaded by `node scripts/exh-assets.mjs bodhicaryavatara`, from mockups/exhibitions/bodhicaryavatara/editions.ndjson.",
+  "images": [
+    {
+      "mw": "MW1NLM2157",
+      "iiif": "https://iiif.bdrc.io/bdr:I1NLM2157_001::I1NLM2157_0010002.jpg",
+      "file": "hero.jpg",
+      "width": 2400
+    },
+    {
+      "mw": "MW1NLM2814",
+      "iiif": "https://iiif.bdrc.io/bdr:I1NLM2814_001::I1NLM2814_0010002.jpg",
+      "file": "slide.jpg",
+      "width": 1800
+    },
+    {
+      "mw": "MW1NLM3964",
+      "iiif": "https://iiif.bdrc.io/bdr:I1NLM3964_001::I1NLM3964_0010001.jpg",
+      "file": "seq-1.jpg",
+      "width": 2000
+    },
+    {
+      "mw": "MW1NLM3964",
+      "iiif": "https://iiif.bdrc.io/bdr:I1NLM3964_001::I1NLM3964_0010002.jpg",
+      "file": "seq-2.jpg",
+      "width": 2000
+    },
+    {
+      "mw": "MW1NLM3964",
+      "iiif": "https://iiif.bdrc.io/bdr:I1NLM3964_001::I1NLM3964_0010003.jpg",
+      "file": "seq-3.jpg",
+      "width": 2000
+    },
+    {
+      "mw": "MW1KG13126_5272",
+      "iiif": "https://iiif.bdrc.io/bdr:I1KG13283::I1KG132830006.jpg",
+      "file": "plate-01.jpg",
+      "width": 2000
+    },
+    {
+      "mw": "MW2KG5015_4061",
+      "iiif": "https://iiif.bdrc.io/bdr:I2KG212398::I2KG2123980004.jpg",
+      "file": "plate-02.jpg",
+      "width": 2000
+    },
+    {
+      "mw": "MW4CZ301801",
+      "iiif": "https://iiif.bdrc.io/bdr:I4CZ364170::I4CZ3641700004.jpg",
+      "file": "plate-03.jpg",
+      "width": 2000
+    },
+    {
+      "mw": "MW1NLM2091",
+      "iiif": "https://iiif.bdrc.io/bdr:I1NLM2091_001::I1NLM2091_0010003.jpg",
+      "file": "plate-04.jpg",
+      "width": 1600
+    },
+    {
+      "mw": "MW8LS43901",
+      "iiif": "https://iiif.bdrc.io/bdr:I8LS43903::I8LS439030004.jpg",
+      "file": "plate-05.jpg",
+      "width": 1600
+    },
+    {
+      "mw": "MW23703_3871",
+      "iiif": "https://iiif.bdrc.io/bdr:I1421::14210003.tif",
+      "file": "plate-06.jpg",
+      "width": 2000
+    }
+  ]
+}

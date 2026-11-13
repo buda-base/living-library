@@ -1,0 +1,83 @@
+{
+  "comment": "Images of the Chinese Canon exhibition (src/exhibition/collections.ts, slug chinese-canon), downloaded by `node scripts/exh-assets.mjs chinese-canon`. w = image instance, page = 1-based position in the volume named (the one BDRC uses for the thumbnail). The editions are the instances of bdr:WA0BC003, all in modern reproductions.",
+  "images": [
+    {
+      "w": "W3CN27191",
+      "page": 20,
+      "file": "hero.jpg",
+      "width": 2400,
+      "volume": "I5CN1977"
+    },
+    {
+      "w": "W3CN27194",
+      "volume": "I5CN1982",
+      "page": 6,
+      "file": "slide.jpg",
+      "width": 1600
+    },
+    {
+      "w": "W3CN27191",
+      "page": 1,
+      "file": "seq-1.jpg",
+      "width": 2400,
+      "volume": "I5CN1977"
+    },
+    {
+      "w": "W3CN27191",
+      "page": 8,
+      "file": "seq-2.jpg",
+      "width": 2400,
+      "volume": "I5CN1977"
+    },
+    {
+      "w": "W3CN27191",
+      "page": 21,
+      "file": "seq-3.jpg",
+      "width": 2400,
+      "volume": "I5CN1977"
+    },
+    {
+      "w": "W3CN27015",
+      "page": 8,
+      "file": "plate-01.jpg",
+      "width": 1400,
+      "region": "pct:20,18,62,66",
+      "volume": "I5CN1296"
+    },
+    {
+      "w": "W3CN27011",
+      "page": 8,
+      "file": "plate-02.jpg",
+      "width": 1400,
+      "volume": "I3CN27022"
+    },
+    {
+      "w": "W3CN27194",
+      "page": 4,
+      "file": "plate-03.jpg",
+      "width": 1400,
+      "volume": "I5CN1982"
+    },
+    {
+      "w": "W3CN27014",
+      "page": 4,
+      "file": "plate-04.jpg",
+      "width": 1200,
+      "volume": "I3CN27374"
+    },
+    {
+      "w": "W3CN27192",
+      "page": 1,
+      "file": "plate-05.jpg",
+      "width": 2000,
+      "volume": "I5CN1980"
+    },
+    {
+      "w": "W3CN27012",
+      "page": 4,
+      "file": "plate-06.jpg",
+      "width": 1200,
+      "volume": "I3CN27201"
+    }
+  ]
+}

@@ -1,14 +1,14 @@
 {
   "common": {
     "documentTitle": "{{title}} — Fragile Palm Leaves",
-    "image": "img.\u00a0{{num}}",
+    "image": "img. {{num}}",
     "allImages": "All {{count}} images of {{mw}} →",
     "next": "Next: {{title}} →",
     "previous": "← Previous: {{title}}",
-    "chapter3": "Chapter III",
-    "chapter4": "Chapter IV",
-    "enterChapter3": "Enter chapter III",
-    "enterChapter4": "Enter chapter IV",
+    "chapter3": "Chapter II",
+    "chapter4": "Chapter III",
+    "enterChapter3": "Enter chapter II",
+    "enterChapter4": "Enter chapter III",
     "photo2017": "Photo BDRC, 2017",
     "photo2018": "Photo BDRC, 2018",
     "teamAlt": "The Fragile Palm Leaves digitization team with a sample of documents",
@@ -88,10 +88,6 @@
         "title": "Making a bundle",
         "blurb": "Palm, stylus, gilding, cord."
       },
-      "plates": {
-        "title": "The plates",
-        "blurb": "Twelve objects, as photographed."
-      },
       "pali": {
         "title": "Pali in Burmese script",
         "blurb": "Root texts and their nissaya."
@@ -151,7 +147,7 @@
       "button": "Open all 489 images in BUDA"
     },
     "plates": {
-      "kicker": "Chapter II · The plates",
+      "kicker": "The plates",
       "title": "Twelve objects, shown as scanned",
       "browse": "Browse all 11,192 bundles →",
       "team": "The Fragile Palm Leaves digitization team, with a sample of the documents they photograph.",
@@ -332,7 +328,7 @@
       }
     },
     "door": {
-      "num": "Next · Chapter IV",
+      "num": "Next · Chapter III",
       "blurb": "Thirty years of gathering, and what happens to a private library when it becomes public."
     }
   },

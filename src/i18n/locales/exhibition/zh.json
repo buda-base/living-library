@@ -5,10 +5,10 @@
     "allImages": "{{mw}} 的全部 {{count}} 张图像 →",
     "next": "下一篇：{{title}} →",
     "previous": "← 上一篇：{{title}}",
-    "chapter3": "第三章",
-    "chapter4": "第四章",
-    "enterChapter3": "进入第三章",
-    "enterChapter4": "进入第四章",
+    "chapter3": "第二章",
+    "chapter4": "第三章",
+    "enterChapter3": "进入第二章",
+    "enterChapter4": "进入第三章",
     "photo2017": "摄影：BDRC，2017 年",
     "photo2018": "摄影：BDRC，2018 年",
     "teamAlt": "Fragile Palm Leaves 数字化团队与部分文献样本",
@@ -88,10 +88,6 @@
         "title": "制作一函经",
         "blurb": "贝叶、铁笔、贴金、绳索。"
       },
-      "plates": {
-        "title": "图版",
-        "blurb": "十二件藏品，如实拍摄。"
-      },
       "pali": {
         "title": "缅甸文字书写的巴利文",
         "blurb": "根本典籍及其逐词释义本（nissaya）。"
@@ -151,7 +147,7 @@
       "button": "在 BUDA 中打开全部 489 张图像"
     },
     "plates": {
-      "kicker": "第二章 · 图版",
+      "kicker": "图版",
       "title": "十二件藏品，如扫描所见",
       "browse": "浏览全部 11,192 函 →",
       "team": "Fragile Palm Leaves 数字化团队，以及他们所拍摄文献的部分样本。",
@@ -332,7 +328,7 @@
       }
     },
     "door": {
-      "num": "下一章 · 第四章",
+      "num": "下一章 · 第三章",
       "blurb": "三十年的搜集，以及一座私人图书馆走向公众之后的故事。"
     }
   },

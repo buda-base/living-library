@@ -1,0 +1,71 @@
+{
+  "comment": "Images of the Lam rim chen mo exhibition (slug lamrim), downloaded by `node scripts/exh-assets.mjs lamrim`. Each `iiif` is a page of the text in that edition, from mockups/exhibitions/lamrim/editions.ndjson.",
+  "images": [
+    {
+      "mw": "MW4CZ52587",
+      "iiif": "https://iiif.bdrc.io/bdr:I4CZ52592::I4CZ525920004.jpg",
+      "file": "hero.jpg",
+      "width": 2400
+    },
+    {
+      "mw": "MW1NLM1213",
+      "iiif": "https://iiif.bdrc.io/bdr:I1NLM1213_001::I1NLM1213_0010002.jpg",
+      "file": "slide.jpg",
+      "width": 1800
+    },
+    {
+      "mw": "MW1EE32",
+      "iiif": "https://iiif.bdrc.io/bdr:I1KG16856::I1KG168560003.jpg",
+      "file": "seq-1.jpg",
+      "width": 2000
+    },
+    {
+      "mw": "MW1EE32",
+      "iiif": "https://iiif.bdrc.io/bdr:I1KG16856::I1KG168560004.jpg",
+      "file": "seq-2.jpg",
+      "width": 2000
+    },
+    {
+      "mw": "MW1EE32",
+      "iiif": "https://iiif.bdrc.io/bdr:I1KG16856::I1KG168560005.jpg",
+      "file": "seq-3.jpg",
+      "width": 2000
+    },
+    {
+      "mw": "MW2EE2",
+      "iiif": "https://iiif.bdrc.io/bdr:I1KG16874::I1KG168740004.jpg",
+      "file": "plate-01.jpg",
+      "width": 2000
+    },
+    {
+      "mw": "MW1NLM1269",
+      "iiif": "https://iiif.bdrc.io/bdr:I1NLM1269_001::I1NLM1269_0010002.jpg",
+      "file": "plate-02.jpg",
+      "width": 2000
+    },
+    {
+      "mw": "MW4CZ74177",
+      "iiif": "https://iiif.bdrc.io/bdr:I4CZ74225::I4CZ742250004.jpg",
+      "file": "plate-03.jpg",
+      "width": 2000
+    },
+    {
+      "mw": "MW4CZ74526",
+      "iiif": "https://iiif.bdrc.io/bdr:I4CZ74528::I4CZ745280005.jpg",
+      "file": "plate-04.jpg",
+      "width": 2000
+    },
+    {
+      "mw": "MW3CN7814",
+      "iiif": "https://iiif.bdrc.io/bdr:I3CN7816::I3CN78160004.tif",
+      "file": "plate-05.jpg",
+      "width": 2000
+    },
+    {
+      "mw": "MW22273_9607C7",
+      "iiif": "https://iiif.bdrc.io/bdr:I1KG2248::I1KG22480006.jpg",
+      "file": "plate-06.jpg",
+      "width": 2000
+    }
+  ]
+}

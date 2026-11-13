@@ -1,0 +1,288 @@
+{
+  "hero": {
+    "alt": "The opening page of a manuscript of the Diamond Sutra: red Tibetan script between a drawn Buddha and a seated monk, framed by scrolls and auspicious emblems",
+    "kicker": "Online exhibition · Open now",
+    "standfirst": "Tibetan was the liturgical language of Mongolian Buddhism. Its books — saved from the purges, gathered by the National Library — are being catalogued and photographed one by one."
+  },
+  "facts": {
+    "works": {
+      "value": "10,322",
+      "label": "Texts in the collection"
+    },
+    "volumes": {
+      "value": "10,860",
+      "label": "Volumes to read online"
+    },
+    "library": {
+      "value": "31,000+",
+      "label": "Tibetan volumes in the Library"
+    },
+    "founded": {
+      "value": "1921",
+      "label": "Founded as the Institute of Sutras and Scripts"
+    }
+  },
+  "sequence": {
+    "img1": {
+      "alt": "A title page with two red library stamps at its left edge, a handwritten number beside them",
+      "caption": "A manuscript of the Diamond Sutra, the <i>Vajracchedikā</i>, as it reached the Library: its title page carries the Library's stamps and number."
+    },
+    "img2": {
+      "alt": "A page of red Tibetan script between a painted Buddha on a blue ground and Mañjuśrī raising a sword",
+      "caption": "It opens between a Buddha touching the earth and Mañjuśrī, his sword raised, the title written out in red: <i>rgya gar skad du … vajracchedikā</i>."
+    },
+    "img3": {
+      "alt": "A page of Tibetan script between two painted figures on blue grounds",
+      "caption": "The next page keeps the same frame of paintings: the copyist and the painter worked the book together."
+    }
+  },
+  "note": {
+    "eyebrow": "Curatorial note",
+    "lede": "Mongolia read its Buddhism in Tibetan. This library is what remained of it.",
+    "p1": "Tibetan Buddhism flourished in Mongolia under the Yuan emperors, again from the sixteenth century under Altan Khan, and through the centuries when thousands of Mongolian monks trained in Tibet. Tibetan was its liturgical language, and Mongolian monasteries read, copied and printed Tibetan books.",
+    "p2": "In the purges of the 1930s, many monks were killed and some three-quarters of the monasteries destroyed. The National Library — founded in 1921 as the Institute of Sutras and Scripts — holds what survived: the private collection of the last Khan, and texts saved by ordinary people, given to the Library in the 1940s, the 1970s and the 1980s. Its Tibetan holdings, over 31,000 volumes, were never catalogued.",
+    "p3": "From 2006 to 2012 the Asian Classics Input Project (ACIP) digitized and catalogued nearly 11,000 volumes. In 2018 ACIP and BDRC returned with the Library's staff, led by its director Ichinkhorloo Bayarkhuu, and with support from Khyentse Foundation, to finish the work.",
+    "p4": "This collection holds 10,322 of those texts so far, in 10,860 volumes: 6,116 manuscripts and 4,144 woodblock prints, in Tibetan script of every hand."
+  },
+  "credits": {
+    "collection": {
+      "label": "Collection",
+      "value": "National Library of Mongolia (bdr:PR1NLM00)"
+    },
+    "partners": {
+      "label": "Partners",
+      "value": "National Library of Mongolia · Asian Legacy Library (formerly Asian Classics Input Project)"
+    },
+    "sponsor": {
+      "label": "Supported by",
+      "value": "Khyentse Foundation"
+    },
+    "photos": {
+      "label": "Photographs",
+      "value": "Osiris Luciano, courtesy ACIP · Karma Gongde, BDRC"
+    },
+    "footnote": "Figures are counted over the collection's 10,322 catalogue records; the history comes from BDRC's reports of 2018 and 2020. Text: first draft by BDRC — to be reviewed."
+  },
+  "plates": {
+    "kicker": "From the collection",
+    "title": "A selection",
+    "browse": "The whole collection →",
+    "items": {
+      "MW1NLM1427": {
+        "alt": "A page of Tibetan script in black ink inside a double red frame",
+        "caption": "Another copy of the Diamond Sutra, in a careful headed script within red rules: the collection holds at least 47 copies of it, in manuscript and print."
+      },
+      "MW1NLM1332": {
+        "alt": "A page of Tibetan script written in red ink inside a ruled red frame",
+        "caption": "A manuscript copied all in red, the ink of the opening pages, here kept for the whole text."
+      },
+      "MW1NLM1610": {
+        "alt": "A page of Tibetan script with a library stamp and number in the margin",
+        "caption": "<i>Bzang spyod smon lam</i>, the Prayer of Good Conduct, and other texts, in a small, even hand."
+      },
+      "MW1NLM2112": {
+        "alt": "A cover of printed cotton: blue and pink flowers on a grey ground",
+        "caption": "Some books came with covers of printed cotton."
+      },
+      "MW1NLM2124": {
+        "alt": "A cover of printed cotton with large red and brown flowers",
+        "caption": "Another, in a cloth of large red and brown flowers."
+      },
+      "MW1NLM115": {
+        "alt": "A title page with a drawn emblem above the title line, a library stamp at the left",
+        "caption": "A title crowned with a drawn emblem, and at the left the library's stamp."
+      }
+    }
+  },
+  "chaptersIndex": {
+    "first": {
+      "title": "The Collection",
+      "blurb": "What the National Library kept, and a selection."
+    }
+  },
+  "chaptersDoor": {
+    "kicker": "Continue",
+    "kickerMore": "Also in this exhibition",
+    "go": "Enter the chapter"
+  },
+  "chapters": {
+    "printeries": {
+      "num": "Chapter II",
+      "blurb": "Mongolia, Beijing, Amdo, Lhasa: where the woodblocks were carved.",
+      "hero": {
+        "alt": "Four woodblock-printed title pages one above the other, from Mongolia, Beijing, Lhasa and Derge",
+        "standfirst": "Mongolian monasteries needed Tibetan books by the thousand. Some were printed in Mongolia itself; others came from Beijing, from Amdo, from Lhasa."
+      },
+      "facts": {
+        "mongolia": {
+          "value": "247",
+          "label": "Prints from Mongolian printeries"
+        },
+        "beijing": {
+          "value": "91",
+          "label": "Printed in Beijing"
+        },
+        "amdo": {
+          "value": "126",
+          "label": "Printed in Amdo, at Kumbum and Labrang"
+        },
+        "lhasa": {
+          "value": "48",
+          "label": "Printed in Lhasa"
+        }
+      },
+      "sequence": {
+        "img1": {
+          "alt": "A yellow paper cover with a framed Tibetan title, a Chinese character at its end, a red library stamp and a handwritten number",
+          "caption": "The root tantra of Guhyasamāja, printed in Beijing in the eighteenth century: its yellow cover, the Library's stamp, and at the end of the title a Chinese character."
+        },
+        "img2": {
+          "alt": "A woodblock-printed page of large Tibetan letters in a double frame, Chinese characters in the margin",
+          "caption": "The first page. In the margins, the volume and the folio are marked in Chinese."
+        },
+        "img3": {
+          "alt": "The last printed page, five lines of Tibetan in a frame, Chinese characters in the margin",
+          "caption": "The end of the volume, folio three hundred and twenty-three in the Chinese of the margin."
+        }
+      },
+      "essay": {
+        "lede": "A woodblock print carries its place with it — in its colophon, in its margins, in its paper.",
+        "p1": "Mongolian monasteries read, chanted and studied in Tibetan, and needed books in numbers. Some came from the great printeries of Tibet and Amdo — Lhasa, Tashilhunpo, Derge, Kumbum, Labrang. Others were carved closer to home: in Mongolia itself, at the monasteries of the capital, Ikh Khüree, and in Beijing, where the Qing court and the capital's temples printed Tibetan books.",
+        "p2": "The volume shown above is one of them, a root text of the Guhyasamāja Tantra printed in Beijing. A note in it says that the translation was reviewed by Tsongkhapa (b. 1357), at Ganden. Whether Tsongkhapa knew Sanskrit is still debated; as BDRC's 2020 report put it, this text from the National Library complicates that debate.",
+        "p3": "Of the 4,144 woodblock prints in this collection, 610 name the place they were printed: 247 in Mongolia, 126 at Kumbum and Labrang in Amdo, 91 in Beijing, 48 in Lhasa, the rest at Tashilhunpo, Derge and elsewhere. One print from each, below."
+      },
+      "objects": {
+        "title": "One print from each",
+        "hint": "Where the catalogue names the printery",
+        "items": {
+          "MW1NLM1248": {
+            "name": "Chos 'dul ba rgya mtsho'i dgongs don gsal bar byed pa",
+            "meta": "Khüree chen mo, Mongolia",
+            "alt": "A woodblock-printed title page in a double frame, a library stamp at the left"
+          },
+          "MW1NLM1271": {
+            "name": "Lam rim chung ngu",
+            "meta": "Beijing, Yongzheng era",
+            "alt": "A yellow title page with a framed line of Tibetan"
+          },
+          "MW1NLM1250": {
+            "name": "Mtha' dpyod, chapters two to eight",
+            "meta": "Kumbum, Amdo",
+            "alt": "A woodblock-printed title page in a double frame"
+          },
+          "MW1KG15913": {
+            "name": "'Dul ba mdo rtsa'i rnam bshad",
+            "meta": "Labrang, Amdo",
+            "alt": "A green-tinted printed page with three printed figures between the text"
+          },
+          "MW1KG12954": {
+            "name": "Be'u bum sngon po'i 'grel pa",
+            "meta": "Zhol printery, Lhasa",
+            "alt": "A woodblock-printed title page in a double frame"
+          },
+          "MW1NLM2726": {
+            "name": "Brgyad stong pa",
+            "meta": "Derge, Kham",
+            "alt": "A printed page with a yellow frame, two printed figures at either end"
+          }
+        }
+      },
+      "figure": {
+        "alt": "The right edge of a woodblock-printed page, three Chinese characters printed in the margin",
+        "caption": "The margin of the Beijing Guhyasamāja's first page, enlarged: 車 上 一 — volume 車, first part, folio one."
+      }
+    },
+    "catalogue": {
+      "num": "Chapter III",
+      "blurb": "Thirty thousand volumes never catalogued: the stamp, the number, the missing pages, one book at a time.",
+      "hero": {
+        "alt": "A storeroom heaped with cloth-wrapped Tibetan books, a librarian in a grey coat and mask lifting one",
+        "standfirst": "Most of the Library's Tibetan books had never been listed. Each now gets a stamp, a number, a record of what is missing — and a fresh cloth."
+      },
+      "facts": {
+        "uncatalogued": {
+          "value": "31,000+",
+          "label": "Volumes never catalogued, in 2018"
+        },
+        "acip": {
+          "value": "≈11,000",
+          "label": "Volumes catalogued by ACIP, 2006–2012"
+        },
+        "numbers": {
+          "value": "5,215",
+          "label": "Records here with their Library number"
+        },
+        "missing": {
+          "value": "5,440",
+          "label": "Records noting missing or misnumbered pages"
+        }
+      },
+      "essay": {
+        "lede": "A stamp, a number, a list of what is missing: the first catalogue of the Library's Tibetan books is being written one book at a time.",
+        "p1": "In the Library's storerooms, Tibetan books lay heaped in their old wrappings, most of them never listed. As part of the digitization, the Library's staff are writing a complete catalogue of the collection for the first time. Each text is cleaned, wrapped in a fresh cloth and shelved in order, so that it can be found again.",
+        "p2": "Each title page receives the Library's stamp — <i>Монгол Улсын Үндэсний Номын Сан, Төвд номын фонд</i>, the National Library of Mongolia, Tibetan book collection — and a handwritten number. The same number is the text's record in the Library's catalogue: M0059858 is the Guhyasamāja printed in Beijing.",
+        "p3": "The cataloguers also write down what is missing. More than half of the records here note pages lost or misnumbered — <i>Final pages are missing</i>, <i>Missing page from 11A–11B</i>, <i>page 23 was double numbered</i> — a quiet inventory of what the books came through."
+      },
+      "figure": {
+        "alt": "A man lifts a long wrapped book from a shelf in a dark, narrow stack lined with books",
+        "caption": "BDRC's head librarian, Karma Gongde, among the Library's Tibetan books.",
+        "credit": "Photo Osiris Luciano, courtesy ACIP"
+      },
+      "objects": {
+        "title": "Stamped and numbered",
+        "hint": "The left edge of six title pages",
+        "items": {
+          "MW1NLM1408": {
+            "name": "M0059326",
+            "meta": "Stamp and number",
+            "alt": "A red rectangular stamp in Cyrillic and a handwritten number on the edge of a title page"
+          },
+          "MW1NLM1046": {
+            "name": "M0058959",
+            "meta": "A manuscript",
+            "alt": "A red rectangular stamp in Cyrillic and a handwritten number"
+          },
+          "MW1NLM2241": {
+            "name": "M0060159",
+            "meta": "Stamp over the title frame",
+            "alt": "A stamp overlapping a printed title frame, a number written beside it"
+          },
+          "MW1NLM1940": {
+            "name": "M0059858",
+            "meta": "The Guhyasamāja printed in Beijing",
+            "alt": "A stamp and number on a yellow cover"
+          },
+          "MW1NLM1112": {
+            "name": "M0059025",
+            "meta": "Beside an older octagonal seal",
+            "alt": "A rectangular stamp beside a round red seal"
+          },
+          "MW1NLM1977": {
+            "name": "M0059895",
+            "meta": "Beside an older square seal",
+            "alt": "A rectangular stamp beside an older square red seal"
+          }
+        }
+      },
+      "sequence": {
+        "img1": {
+          "alt": "A woodblock-printed title page with the Library's rectangular stamp at the left and older round red seals",
+          "caption": "M0059025, a woodblock print on logic, as catalogued: the Library's stamp and number at the left, older red seals on the title."
+        },
+        "img2": {
+          "alt": "The first printed page, Tibetan text in a double frame",
+          "caption": "The first page. Its record notes what the cataloguers found missing: <i>Missing page from 11A–11B</i>, <i>Final pages are missing 24A</i>."
+        },
+        "img3": {
+          "alt": "A printed page of Tibetan text in a double frame",
+          "caption": "The pages that are there, photographed one by one."
+        }
+      }
+    }
+  },
+  "end": {
+    "title": "Read them in full",
+    "text": "Every text of the collection with images is online, page by page, in the BDRC library.",
+    "open": "Open the collection"
+  }
+}

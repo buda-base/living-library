@@ -1,0 +1,75 @@
+{
+  "comment": "Images of the Matho fragments exhibition (slug matho), downloaded by `node scripts/exh-assets.mjs matho`. All from bdr:W1BL9 (one instance, 433 volumes, one per fragment or group); `volume` names the fragment. The process-*.jpg photographs are from BDRC's blog of 2024-01-10 and are not downloaded by this script. Images CC BY-SA 4.0, Tibetan Manuscript Project Vienna.",
+  "images": [
+    {
+      "w": "W1BL9",
+      "volume": "I1BL833",
+      "page": 1,
+      "file": "hero.jpg",
+      "width": 2400
+    },
+    {
+      "w": "W1BL9",
+      "volume": "I1BL829",
+      "page": 1,
+      "file": "seq-1.jpg",
+      "width": 1800
+    },
+    {
+      "w": "W1BL9",
+      "volume": "I1BL829",
+      "page": 2,
+      "file": "seq-2.jpg",
+      "width": 1800
+    },
+    {
+      "w": "W1BL9",
+      "volume": "I1BL829",
+      "page": 3,
+      "file": "seq-3.jpg",
+      "width": 1800
+    },
+    {
+      "w": "W1BL9",
+      "volume": "I1BL461",
+      "page": 1,
+      "file": "plate-01.jpg",
+      "width": 1600
+    },
+    {
+      "w": "W1BL9",
+      "volume": "I1BL845",
+      "page": 1,
+      "file": "plate-02.jpg",
+      "width": 1400
+    },
+    {
+      "w": "W1BL9",
+      "volume": "I1BL841",
+      "page": 1,
+      "file": "plate-03.jpg",
+      "width": 1400
+    },
+    {
+      "w": "W1BL9",
+      "volume": "I1BL873",
+      "page": 1,
+      "file": "plate-04.jpg",
+      "width": 1400
+    },
+    {
+      "w": "W1BL9",
+      "volume": "I1BL717",
+      "page": 1,
+      "file": "plate-05.jpg",
+      "width": 2000
+    },
+    {
+      "w": "W1BL9",
+      "volume": "I1BL825",
+      "page": 1,
+      "file": "plate-06.jpg",
+      "width": 1400
+    }
+  ]
+}

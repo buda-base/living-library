@@ -1,0 +1,192 @@
+{
+  "hero": {
+    "alt": "A long page in red ink between two painted panels of deities, a strip of green silk above",
+    "kicker": "Online exhibition · Open now",
+    "standfirst": "<i>Mañjuśrī-nāmasaṃgīti</i>, Chanting the Names of Mañjuśrī: a short tantra praising the bodhisattva of wisdom, recited by Newar Buddhists in the Kathmandu Valley, set at the head of the tantras in the Tibetan canon, and printed again and again in Mongolia."
+  },
+  "facts": {
+    "editions": {
+      "value": "40",
+      "label": "Editions and copies, in Sanskrit and Tibetan"
+    },
+    "scripts": {
+      "value": "4",
+      "label": "Scripts: Newar, Rañjanā, Devanagari, Tibetan"
+    },
+    "kangyurs": {
+      "value": "19",
+      "label": "Kangyur sets, printed, written and reprinted"
+    },
+    "mongolia": {
+      "value": "78",
+      "label": "Volumes at the National Library of Mongolia that name it"
+    }
+  },
+  "sequence": {
+    "img1": {
+      "alt": "A paper cover in red and pale green, a framed title in Tibetan at its centre, a library stamp at the left",
+      "caption": "A Mongolian print of the <i>Mtshan brjod</i>, as the Tibetan title is shortened: its cover in red and green paper."
+    },
+    "img2": {
+      "alt": "A woodcut of Mañjuśrī seated among mountains and clouds, raising a sword, a book on a lotus at his shoulder",
+      "caption": "Inside, a woodcut of Mañjuśrī: the sword that cuts through ignorance, the book of the Perfection of Wisdom."
+    },
+    "img3": {
+      "alt": "A printed page: four lines of Tibetan inside a frame, worn at the edges",
+      "caption": "Then the first page, which gives the title in Sanskrit before the Tibetan: <i>ārya mañjuśrīnāmasaṃgīti</i>."
+    }
+  },
+  "note": {
+    "eyebrow": "Curatorial note",
+    "lede": "A text of a few folios, made of names: Mañjuśrī praised as the wisdom of all the buddhas, name after name.",
+    "p1": "The <i>Nāmasaṃgīti</i> is a tantra in verse. It was composed in Sanskrit in India and has never stopped being recited in Nepal, where Newar Buddhists copy it, chant it and teach it to this day. BDRC holds seven Sanskrit copies: three manuscripts from Nepalese families, in Newar script, Devanagari and Rañjanā, and four catalogued with the British Library's Endangered Archives Programme, dated from 1865 to 1947.",
+    "p2": "In Tibetan it is the <i>'Jam dpal mtshan brjod</i>, and in most Kangyurs it stands first in the section of the tantras, at the opening of its first volume — which is why, in the Peking edition, it begins on a page painted with deities.",
+    "p3": "In Mongolia it was printed and copied to be recited every day, alone or bound with other prayers: at the National Library of Mongolia, seventy-eight volumes name it in their title, and sixty-seven of them open with it.",
+    "p4": "BDRC links the Sanskrit and the Tibetan as one text in two languages: forty editions and copies. Seventeen are opened below, each at the text itself."
+  },
+  "credits": {
+    "work": {
+      "label": "Work",
+      "value": "Mañjuśrījñānasattvasya paramārtha nāmasaṃgīti (bdr:WA22003), in Tibetan 'Jam dpal ye shes sems dpa'i don dam pa'i mtshan yang dag par brjod pa (bdr:WA0RK0360)"
+    },
+    "editions": {
+      "label": "Editions",
+      "value": "Sanskrit manuscripts from Nepal, nineteen Kangyur sets, copies printed or written on their own"
+    },
+    "sources": {
+      "label": "Dates",
+      "value": "Those the library's records give; carving dates of the Kangyurs follow their standard histories"
+    },
+    "footnote": "The manuscripts of the British Library's Endangered Archives Programme are catalogued in BDRC but not reproduced here: their images may not be copied. Text: first draft by BDRC — to be reviewed."
+  },
+  "genres": {
+    "kicker": "Seventeen copies",
+    "title": "From the Kathmandu Valley to Mongolia",
+    "open": "Open at the text →",
+    "record": "See the record →",
+    "items": {
+      "newar": {
+        "name": "Newar manuscript",
+        "role": "Nepal · Sanskrit in Newar script",
+        "note": "From the collection of Kiran Shakya, bound with other hymns."
+      },
+      "devanagari": {
+        "name": "Devanagari manuscript",
+        "role": "Nepal · Sanskrit in Devanagari",
+        "note": "From the collection of Yagya Ratna Shakya."
+      },
+      "ranjana": {
+        "name": "Rañjanā booklet",
+        "role": "Nepal · Sanskrit",
+        "note": "Its cover drawn with a many-armed Mañjuśrī."
+      },
+      "eap1865": {
+        "name": "Manuscript of 1865",
+        "role": "Nepal · Nepal Samvat 985",
+        "note": "Written by Jñānavajra Vajrācārya, with five paintings of the Pañcarakṣā goddesses. Images at the British Library."
+      },
+      "lithang": {
+        "name": "Lithang Kangyur",
+        "role": "Lithang · 17th century",
+        "note": "Woodblock edition, printed in red."
+      },
+      "narthang": {
+        "name": "Narthang Kangyur",
+        "role": "Narthang · 18th century",
+        "note": "Woodblock edition."
+      },
+      "derge": {
+        "name": "Derge Kangyur",
+        "role": "Derge · 18th century",
+        "note": "Woodblock edition: the first text of the tantras."
+      },
+      "peking": {
+        "name": "Peking Kangyur",
+        "role": "Beijing",
+        "note": "The imperial edition, its opening page painted."
+      },
+      "urga": {
+        "name": "Urga Kangyur",
+        "role": "Urga, Mongolia · 1900–1920",
+        "note": "The Mongolian woodblock edition."
+      },
+      "chone": {
+        "name": "Choné Kangyur",
+        "role": "Choné · 1926",
+        "note": "Woodblock edition, Amdo."
+      },
+      "lhasa": {
+        "name": "Lhasa Kangyur",
+        "role": "Lhasa · 1940s",
+        "note": "The Zhol woodblock edition."
+      },
+      "stog": {
+        "name": "Stog Palace manuscript",
+        "role": "Ladakh · reproduced 1975–1980",
+        "note": "The manuscript Kangyur of the Stog palace."
+      },
+      "phugdrag": {
+        "name": "Phugdrag manuscript",
+        "role": "Phugdrag monastery",
+        "note": "A manuscript Kangyur."
+      },
+      "shelkar": {
+        "name": "Shelkar manuscript",
+        "role": "Shelkar · c. 1930",
+        "note": "A manuscript Kangyur."
+      },
+      "bardan": {
+        "name": "Bardan monastery",
+        "role": "Zanskar",
+        "note": "Among tantras and sutras kept at Bardan, the first text of the first volume."
+      },
+      "nlm1927": {
+        "name": "Mongolian print",
+        "role": "Mongolia",
+        "note": "Two different prints, the first opening on a woodcut of Mañjuśrī."
+      },
+      "nlm2124": {
+        "name": "Mongolian manuscript",
+        "role": "Mongolia",
+        "note": "Wrapped in flowered cloth."
+      }
+    },
+    "footnote": "Each copy opens at the text itself. Dates are those of the carving or of the copy, where known."
+  },
+  "plates": {
+    "kicker": "From the copies",
+    "title": "Three scripts, one text",
+    "browse": "All the editions →",
+    "items": {
+      "MW1NPL186": {
+        "alt": "A worn paper leaf with five lines of Sanskrit in Newar script, the verses numbered",
+        "caption": "Nepal: the Sanskrit in Newar script, each verse numbered."
+      },
+      "MW1NPL132": {
+        "alt": "A yellow booklet cover with the title and a line drawing of a many-armed seated deity",
+        "caption": "A booklet from Nepal, its cover drawn with Mañjuśrī."
+      },
+      "MW1NPL30": {
+        "alt": "A leaf of Sanskrit in large letters, one line marked in red",
+        "caption": "Nepal again, in Devanagari, a line marked in red."
+      },
+      "MW4CZ7445_0349": {
+        "alt": "A long page printed in red between two framed figures, a strip of green silk above",
+        "caption": "Lithang Kangyur, seventeenth century: the opening of the tantras."
+      },
+      "MW1NLM2124": {
+        "alt": "A manuscript page of Tibetan, the edges of a flowered cloth wrapper around it",
+        "caption": "Mongolia: a manuscript in its flowered wrapper."
+      },
+      "MW3CN20612_0360": {
+        "alt": "A page printed in bright red, two small figures at the ends",
+        "caption": "Derge, the blocks printed in red in 1985."
+      }
+    }
+  },
+  "end": {
+    "title": "Read them in full",
+    "text": "Every edition opens at the text itself in the BDRC library.",
+    "open": "See all the editions"
+  }
+}

@@ -6,6 +6,9 @@ import type { TFunction } from "i18next"
 import { Trans } from "react-i18next"
 
 import { img } from "./links"
+import type { Fact, Row, Sequence } from "./parts"
+
+export type { Fact, Row, Sequence }
 
 /*
  * Content of the Fragile Palm Leaves exhibition, ported from
@@ -47,20 +50,6 @@ const MARKUP: Record<string, ReactElement> = { strong: <strong />, em: <em />, i
 export const rich = (t: ExhT, key: string, components?: Record<string, ReactElement>) => (
   <Trans t={t} i18nKey={key} components={{ ...MARKUP, ...components }} />
 )
-
-export type Fact = { value: string; label: string }
-export type Row = { label: string; value: string }
-
-/** One frame of a full-bleed opening sequence. */
-export type SeqImage = { src: string; alt: string; caption: ReactNode; num: number }
-
-export type Sequence = {
-  mw: string
-  /** Comment for maintainers, not rendered. */
-  note: string
-  images: SeqImage[]
-  all: string
-}
 
 export type Plate = {
   mw: string
@@ -110,9 +99,8 @@ export const entryContent = (t: ExhT) => ({
 
   chapters: [
     { num: "I", key: "making", href: "#chapter-1" },
-    { num: "II", key: "plates", href: "#chapter-2" },
-    { num: "III", key: "pali", href: "/exhibition/pali" },
-    { num: "IV", key: "skilling", href: "/exhibition/skilling" },
+    { num: "II", key: "pali", href: "/exhibition/pali" },
+    { num: "III", key: "skilling", href: "/exhibition/skilling" },
   ].map(({ num, key, href }) => ({
     num,
     title: t(`entry.chapters.${key}.title`),

@@ -1,0 +1,344 @@
+{
+  "hero": {
+    "alt": "A painted page of a folding paper book: three figures in red robes stand on a blue ground, the middle one on a lotus, between borders of red flames",
+    "kicker": "Online exhibition · Open now",
+    "standfirst": "Palm-leaf bundles and painted folding books from Cambodia's monasteries — documented by the EFEO and the FEMC from 1990, then filmed, photographed and brought online by BDRC in 2019–2021."
+  },
+  "facts": {
+    "online": {
+      "value": "12,179",
+      "label": "Manuscripts to read online"
+    },
+    "images": {
+      "value": "1.4 million",
+      "label": "Images"
+    },
+    "works": {
+      "value": "708",
+      "label": "Different works identified so far"
+    },
+    "pali": {
+      "value": "1,649",
+      "label": "In Pali, the rest in Khmer"
+    }
+  },
+  "sequence": {
+    "img1": {
+      "alt": "A black lacquered cover with red rosettes, a small FEMC label in the corner",
+      "caption": "A <i>krāṃṅ</i>: not palm leaf but a long sheet of paper folded like a fan, between lacquered covers. This one is a manual of meditation, <i>kbuon braḥ kammaṭṭhān</i>."
+    },
+    "img2": {
+      "alt": "Five crowned figures in red and gold seated in a row above a red and blue building",
+      "caption": "Between the pages of text, the painter worked in red, gold and blue: here five crowned figures seated in a row above a building."
+    },
+    "img3": {
+      "alt": "A seated figure in red on a throne, Khmer text written around, a dark figure and another kneeling at either side",
+      "caption": "Text and painting share the page: the lines of Khmer run round a figure seated on a throne."
+    }
+  },
+  "note": {
+    "eyebrow": "Curatorial note",
+    "lede": "A Cambodian monastery kept its books on palm leaf, tied in bundles between boards. This is what remains of those libraries.",
+    "p1": "Manuscripts were copied, read and recited in Cambodia's monasteries for centuries, and many were lost in the war years of the 1970s. One rural library came through whole: at Vatt Phum Thmei in Kampong Cham province, some 2,500 fascicles, <i>the only complete palm-leaf library surviving from pre-war rural Cambodia</i>, in the words of BDRC's 2020 report on it.",
+    "p2": "From 1990 the Fonds pour l'Édition des Manuscrits du Cambodge (FEMC), a programme of the École française d'Extrême-Orient (EFEO), went from monastery to monastery: it restored and catalogued the bundles, gave them wooden covers with labels, and photographed them leaf by leaf on 35 mm film.",
+    "p3": "Between 2019 and 2021 BDRC brought that work online, with Digital Divide Data, Brechin Imaging Services and the FEMC: 6,724 manuscripts photographed again, in colour, in the field, and 5,455 recovered from the FEMC's films and from copies held by the EFEO.",
+    "p4": "Most of them are in Khmer, 1,649 in Pali. The catalogue has identified 708 different works so far, some copied again and again: the seven books of the Abhidhamma, recited at funerals, in 220 copies; the story of Prince Vessantara in 159."
+  },
+  "credits": {
+    "collection": {
+      "label": "Collection",
+      "value": "Khmer Manuscript Heritage Project collection (bdr:PR1KDPP00)"
+    },
+    "partners": {
+      "label": "Partners",
+      "value": "École française d'Extrême-Orient (EFEO) · Fonds pour l'Édition des Manuscrits du Cambodge (FEMC) · Digital Divide Data · Brechin Imaging Services"
+    },
+    "sponsor": {
+      "label": "Supported by",
+      "value": "A Khmer Buddhist Foundation"
+    },
+    "auspices": {
+      "label": "Under the auspices of",
+      "value": "The Ministry of Culture and Fine Arts, Cambodia"
+    },
+    "footnote": "Figures are counted over the collection's 16,374 catalogue records, 12,179 of them with images online. Text: first draft by BDRC, from its catalogue, the FEMC record cards and its 2020 report — to be reviewed by a specialist."
+  },
+  "genres": {
+    "kicker": "What the collection holds",
+    "title": "Doctrine, novels and codes",
+    "items": {
+      "doctrinal": {
+        "name": "Saddhamm",
+        "role": "Doctrinal texts",
+        "note": "Texts on the Buddha's teaching, among them the most copied of all."
+      },
+      "novels": {
+        "name": "Classical novels",
+        "role": "Verse romances",
+        "note": "Long stories in verse, read aloud for pleasure as much as for instruction."
+      },
+      "codes": {
+        "name": "Cpāp'",
+        "role": "Codes of conduct",
+        "note": "Short codes in verse, learned by heart. See the chapter Learned by Heart."
+      },
+      "anisamsa": {
+        "name": "Ānisaṃsa",
+        "role": "Rewards of merit",
+        "note": "Sermons telling the fruit of a good deed: an ordination, a funeral, a gift to the monks."
+      },
+      "jataka": {
+        "name": "Jātaka",
+        "role": "Past lives",
+        "note": "Lives of the Buddha before he was the Buddha, Vessantara first among them."
+      },
+      "abhidhamma": {
+        "name": "Abhidhamma",
+        "role": "Higher teaching",
+        "note": "Few works, many copies: the seven books alone in 220."
+      },
+      "sutta": {
+        "name": "Sutta",
+        "role": "Discourses",
+        "note": "The Buddha's sermons, often with their commentary."
+      },
+      "chronicles": {
+        "name": "Chronicles",
+        "role": "Traditional prose",
+        "note": "Accounts of the past, sacred and royal."
+      },
+      "vinaya": {
+        "name": "Vinaya",
+        "role": "Monastic discipline",
+        "note": "The rules of the order, from the Pāṭimokkha on."
+      }
+    },
+    "footnote": "Genres are the FEMC's own classification, as the catalogue records it; each count is that of the list it opens in the library, over the 708 works identified so far."
+  },
+  "plates": {
+    "kicker": "From the collection",
+    "title": "A selection",
+    "browse": "All the manuscripts →",
+    "items": {
+      "kraing1": {
+        "alt": "A painted page: a figure in red and gold seated on a mat, women in red kneeling with bowls before a flowering tree, lines of Khmer above",
+        "caption": "From the same folding book: figures kneel with bowls before a seated figure, under a tree in flower."
+      },
+      "kraing2": {
+        "alt": "A painted page: a figure seated with joined hands on a raised seat, four kneeling figures in red and white around it",
+        "caption": "A figure seated on a raised seat, hands joined, four others kneeling around it."
+      },
+      "kraing3": {
+        "alt": "A painted page: a crowned figure in red seated on a throne, a dark figure and a small one kneeling at its foot",
+        "caption": "Toward the end of the book the text stops and the pages hold paintings alone."
+      },
+      "MW1FEMC030466": {
+        "alt": "A palm-leaf bundle seen from the side, between two wooden boards, tied with white cord and wound with a woven ribbon",
+        "caption": "A bundle as a library keeps it: the leaves between two boards, tied with cord and wound with a woven ribbon. Vatt Phum Thmei."
+      },
+      "MW1FEMC010001": {
+        "alt": "Two FEMC record cards side by side, in Khmer and in French, filled in by hand",
+        "caption": "The FEMC's record card, in Khmer and French: where the manuscript lives, what it is, its state, and the film it was photographed on. See Film and Field."
+      },
+      "MW1FEMC031050": {
+        "alt": "A palm leaf written in columns, short lines in large letters followed by finer writing",
+        "caption": "<i>Mūlakaccāyana</i>, the Pali grammar, its rules set out in columns. One of 1,649 manuscripts in Pali."
+      },
+      "MW1FEMC030477": {
+        "alt": "Four wooden covers one above the other, each with three paper labels: a code, a title in Khmer, and a name",
+        "caption": "Four covers from the field: each FEMC board carries a location code on the left, the title in the middle and, on the right, the monastery's name."
+      }
+    }
+  },
+  "chaptersDoor": {
+    "kicker": "Continue",
+    "kickerMore": "Also in this exhibition",
+    "go": "Enter the chapter"
+  },
+  "chapters": {
+    "cpap": {
+      "num": "Chapter II",
+      "blurb": "Codes in verse that novices copied as they learned to write — mistakes and all.",
+      "hero": {
+        "alt": "A composite of five images from Vatt Phum Thmei, one above the other: a tied bundle, three labelled wooden covers, and a leaf of text",
+        "standfirst": "Short codes of conduct in verse, the <i>cpāp'</i>, were among the first texts a young monk learned by heart — and among the first he learned to inscribe."
+      },
+      "facts": {
+        "copies": {
+          "value": "446",
+          "label": "Copies of codes of conduct"
+        },
+        "codes": {
+          "value": "97",
+          "label": "Different codes"
+        },
+        "kram": {
+          "value": "61",
+          "label": "Copies of the most copied, the Cpāp' kram"
+        },
+        "oldSayings": {
+          "value": "4",
+          "label": "Copies of the Code of Old Sayings at Vatt Phum Thmei"
+        }
+      },
+      "sequence": {
+        "img1": {
+          "alt": "A bundle of palm leaves between wooden boards, tied with white cord, a woven red and green ribbon wound round it",
+          "caption": "Five manuscripts from Vatt Phum Thmei kept as one bundle, tied with cord and wound with its woven ribbon."
+        },
+        "img2": {
+          "alt": "A red-brown wooden cover with four labels: B.01.06.01.I.1, FEMC 463-467, a title in Khmer, and Phum Thmei",
+          "caption": "Its cover, as the FEMC labelled it: location and class code, the FEMC numbers 463–467, the title <i>Cpāp' bāky cās'</i>, the Code of Old Sayings, and the monastery, Phum Thmei."
+        },
+        "img3": {
+          "alt": "A long palm leaf incised with four lines of Khmer script",
+          "caption": "Inside, the code itself, incised line after line in Khmer script."
+        }
+      },
+      "essay": {
+        "lede": "A cpāp' is not a story. It is advice, line after line, meant to be remembered.",
+        "p1": "The Code of Old Sayings, one of the oldest <i>cpāp'</i> transmitted in Cambodia, opens with a run of proverbs against selfishness: <i>“You're blind to your own faults, / yet make mountains out of the minor flaws of others. / Deep in the wild forest, you forage all together, / but when the honey's found, you eat it all yourself.”</i> Some colophons attribute it to a Braḥ Sugandh, a title for a high-ranking monk between the sixteenth and eighteenth centuries.",
+        "p2": "Because these were among the first texts a student learned to inscribe on palm leaf, the copies are rarely fine. The four at Vatt Phum Thmei, mostly from the early twentieth century, show uneven hands: most of their scribes were novice monks just beginning to learn the ornate Khmer letters.",
+        "p3": "One of them, Keṅ, could barely write his own name. On the leaf shown here, he first left out the vowel of <i>Keṅ</i>; trying again above, he misspelled the word for novice. For long scriptures, skilled copyists took over; for a <i>cpāp'</i>, the task often fell to the least experienced — and the leaves keep the trace of their learning."
+      },
+      "figure": {
+        "alt": "A palm leaf with a short incised line in the middle, then the same line enlarged",
+        "caption": "The novice Keṅ's colophon, and its middle enlarged. Quotations and reading from Trent Walker, “Treasures from Cambodia”, BDRC, 2020."
+      },
+      "objects": {
+        "title": "The codes most copied",
+        "hint": "One copy of each, photographed at the monastery that keeps it",
+        "items": {
+          "MW1FEMC030346": {
+            "name": "Cpāp' kram",
+            "meta": "The Code · 61 copies",
+            "alt": "A palm leaf with five lines of Khmer script"
+          },
+          "MW1FEMC030427": {
+            "name": "Cpāp' ker kāl",
+            "meta": "Code of the Heritage · 59 copies",
+            "alt": "A palm leaf with lines of Khmer script"
+          },
+          "MW1FEMC030370": {
+            "name": "Kram cpāp'",
+            "meta": "Code of Rules · 39 copies",
+            "alt": "A palm leaf with lines of Khmer script"
+          },
+          "MW1FEMC030398": {
+            "name": "Cpāp' kūn cau tūc",
+            "meta": "Code for Young Children · 34 copies",
+            "alt": "A palm leaf with lines of Khmer script"
+          },
+          "MW1FEMC030491": {
+            "name": "Cpāp' srī tūc",
+            "meta": "Minor Code for Women · 22 copies",
+            "alt": "A short palm leaf with lines of Khmer script"
+          },
+          "MW1FEMC030467": {
+            "name": "Cpāp' bāky cās'",
+            "meta": "Code of Old Sayings · 14 copies",
+            "alt": "A palm leaf with lines of Khmer script"
+          }
+        }
+      }
+    },
+    "film-and-field": {
+      "num": "Chapter III",
+      "blurb": "The FEMC filmed the manuscripts in the 1990s; BDRC photographed them again in the monasteries.",
+      "hero": {
+        "alt": "Four black-and-white film frames one above the other, each a palm leaf of Khmer text beside a card numbered 3, 7, 11 and 15",
+        "standfirst": "The manuscripts reached the library in two ways: on the black-and-white films the FEMC made from 1990, and in colour, photographed by BDRC in the monasteries themselves."
+      },
+      "facts": {
+        "film": {
+          "value": "3,796",
+          "label": "Scanned from FEMC film negatives"
+        },
+        "field": {
+          "value": "6,724",
+          "label": "Photographed in the monasteries, 2019–2021"
+        },
+        "copies": {
+          "value": "1,659",
+          "label": "From copies lent by the EFEO"
+        },
+        "date": {
+          "value": "1-2-92",
+          "label": "Date on record card no. 1"
+        }
+      },
+      "sequence": {
+        "img1": {
+          "alt": "A FEMC record card in Khmer and French: province Phnom Penh, Vat Srah Chak, photographer Tom Saroeun, date 1-2-92, film no. 42",
+          "caption": "Every filmed manuscript begins with its card. This one, <i>Fiche n° 1</i>: Phnom Penh, Vat Srah Chak; type <i>satra</i>, palm leaf; photographer Tom Saroeun, 1 February 1992, film no. 42."
+        },
+        "img2": {
+          "alt": "A grey palm leaf on film, a short title written in the middle",
+          "caption": "Then the title leaf, as the film recorded it."
+        },
+        "img3": {
+          "alt": "A palm leaf of Khmer text on film, a card with the number 3 laid beside it",
+          "caption": "Then the leaves, in order, each with a number laid beside it so the frames could be put back together."
+        }
+      },
+      "essay": {
+        "lede": "A negative, a card, a number beside each leaf: the FEMC's films are a record of the manuscripts, and a record of the work.",
+        "p1": "From 1990 to 2004 the FEMC documented manuscripts in monasteries across Cambodia. Each was described on a printed card, in Khmer and French — where it was kept, what it held, its state, the cleaning, oiling or re-inking it received — and photographed leaf by leaf on 35 mm black-and-white film.",
+        "p2": "For the Khmer Manuscript Heritage Project, BDRC scanned those negatives — 3,796 manuscripts in this collection come from them — and, with the FEMC, went back to the monasteries to photograph the manuscripts themselves, in colour: 6,724 more. Another 1,659 were digitized from copies held by the EFEO.",
+        "p3": "Many texts now exist both ways. The pairs below set a filmed copy beside one photographed in the field: the same text, in two copies and two eras of photography."
+      },
+      "figure": {
+        "alt": "A young woman lays a palm leaf flat under the camera of a scanning station",
+        "caption": "Photographing in the field for the Khmer Manuscript Heritage Project.",
+        "credit": "Photo BDRC"
+      },
+      "objects": {
+        "title": "The same text, twice",
+        "hint": "On film, then in the field",
+        "items": {
+          "MW1FEMC010001": {
+            "name": "Mahā Vessantara jātaka",
+            "meta": "On film, 1992",
+            "alt": "A palm leaf of Khmer text on black-and-white film, the number 7 beside it"
+          },
+          "MW1FEMC030013": {
+            "name": "Mahā Vessantara jātaka",
+            "meta": "In the field",
+            "alt": "A palm leaf of Khmer text in colour"
+          },
+          "MW1FEMC010347": {
+            "name": "Cpāp' kram",
+            "meta": "On film",
+            "alt": "A palm leaf of Khmer text on black-and-white film"
+          },
+          "MW1FEMC030347": {
+            "name": "Cpāp' kram",
+            "meta": "In the field",
+            "alt": "A damaged palm leaf of Khmer text in colour"
+          },
+          "MW1FEMC010208": {
+            "name": "Abhidhamma, the seven books",
+            "meta": "On film",
+            "alt": "A palm leaf of text on black-and-white film"
+          },
+          "MW1FEMC030030": {
+            "name": "Abhidhamma, the seven books",
+            "meta": "In the field",
+            "alt": "A palm leaf of text in colour"
+          }
+        }
+      }
+    }
+  },
+  "end": {
+    "title": "Read them in full",
+    "text": "Every manuscript with images is online, leaf by leaf, in the BDRC library.",
+    "open": "Open the collection"
+  },
+  "chaptersIndex": {
+    "first": {
+      "title": "The Collection",
+      "blurb": "What Cambodia's monasteries kept, genre by genre, and a selection."
+    }
+  }
+}

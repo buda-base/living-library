@@ -1,0 +1,156 @@
+{
+  "hero": {
+    "alt": "A page of Tibetan cursive script, a few words marked in orange",
+    "kicker": "Online exhibition · Open now",
+    "standfirst": "<i>Bar do thos grol chen mo</i>, the Great Liberation through Hearing in the Intermediate State: a text read aloud to the dying and the dead, and copied wherever Tibetan Buddhism went."
+  },
+  "facts": {
+    "copies": {
+      "value": "10",
+      "label": "Copies of the text in the library"
+    },
+    "manuscripts": {
+      "value": "6",
+      "label": "Of them written by hand"
+    },
+    "places": {
+      "value": "6",
+      "label": "Regions, from Zanskar to Mongolia"
+    },
+    "terton": {
+      "value": "14th c.",
+      "label": "Karma Lingpa reveals the cycle"
+    }
+  },
+  "sequence": {
+    "img1": {
+      "alt": "A plain brown cover with a short line of Tibetan cursive in the middle",
+      "caption": "A copy in cursive script, kept in Tibetan areas of China. Its cover carries a short title, in the same hand."
+    },
+    "img2": {
+      "alt": "A title page: a line of Tibetan cursive inside a frame painted orange, with blue squares at either end",
+      "caption": "The title page, <i>bar do thos grol chen mo</i>, set in a frame painted orange and blue."
+    },
+    "img3": {
+      "alt": "A long page of Tibetan cursive script between panels painted orange and blue",
+      "caption": "The text opens between the same painted panels: the instructions to be read to the dead, in a fluent cursive hand."
+    }
+  },
+  "note": {
+    "eyebrow": "Curatorial note",
+    "lede": "A text meant to be heard: read beside the dying and the dead, to guide them through what comes after.",
+    "p1": "The <i>Bar do thos grol chen mo</i> belongs to the cycle <i>Zab chos zhi khro dgongs pa rang grol</i>, the Self-Liberated Wisdom of the Peaceful and Wrathful Deities, which the treasure-revealer Karma Lingpa brought to light in the fourteenth century. It describes the intermediate states, the <i>bar do</i>, between death and rebirth, and is read aloud so that the one who has died may recognise them.",
+    "p2": "Translated into English in 1927 by Kazi Dawa Samdup and published by W. Y. Evans-Wentz as <i>The Tibetan Book of the Dead</i>, it became one of the best-known Tibetan texts in the West. In the Himalaya and Mongolia it was, above all, a book in use — copied, carried and read in villages and monasteries.",
+    "p3": "The library holds ten copies, from six regions: two manuscripts from Stagrimo in Zanskar, one of them of the nineteenth century; two versions in a collection of manuscripts from monasteries in Bhutan; copies kept in Dharamsala, in Mongolia and in Tibetan areas of China; a woodblock print from Lhasa that belonged to Gene Smith; and three modern editions.",
+    "p4": "Each is the same text and a different book: in its hand or its blocks, its corrections, its missing pages. The grid below opens each one in the library."
+  },
+  "credits": {
+    "work": {
+      "label": "Work",
+      "value": "Bar do thos grol chen mo (bdr:WA00EGS1017040), revealed by Karma Lingpa"
+    },
+    "copies": {
+      "label": "Copies from",
+      "value": "University of Vienna, Cultural History of the Western Himalaya · Loden Foundation · Library of Tibetan Works and Archives · National Library of Mongolia · BDRC"
+    },
+    "sources": {
+      "label": "Translation",
+      "value": "Kazi Dawa Samdup and W. Y. Evans-Wentz, The Tibetan Book of the Dead (1927)"
+    },
+    "footnote": "Places and dates are those the library's records give; most manuscripts are undated. Text: first draft by BDRC — to be reviewed."
+  },
+  "genres": {
+    "kicker": "Ten copies",
+    "title": "One text, many books",
+    "open": "Open the copy →",
+    "items": {
+      "zanskar19": {
+        "name": "Stagrimo I",
+        "role": "Zanskar · 19th century",
+        "note": "A manuscript from Stagrimo, digitized by the University of Vienna."
+      },
+      "zanskar": {
+        "name": "Stagrimo II",
+        "role": "Zanskar",
+        "note": "A second manuscript preserved in the Stagrimo area."
+      },
+      "bhutan": {
+        "name": "Spyi zhing and O rgyan chos gling",
+        "role": "Bhutan",
+        "note": "Two versions, in a collection of manuscripts digitized by the Loden Foundation."
+      },
+      "ltwa": {
+        "name": "Library of Tibetan Works and Archives",
+        "role": "Dharamsala",
+        "note": "A manuscript in headed script, lines marked over in purple."
+      },
+      "mongolia": {
+        "name": "National Library of Mongolia",
+        "role": "Mongolia",
+        "note": "A manuscript missing its first eleven folios."
+      },
+      "cursive": {
+        "name": "Cursive manuscript",
+        "role": "Tibetan areas of China",
+        "note": "In cursive script, its pages framed in orange and blue."
+      },
+      "lhasa": {
+        "name": "Lhasa woodblock print",
+        "role": "Lhasa",
+        "note": "The whole Zhi khro cycle, one of the last books of Gene Smith's library."
+      },
+      "padma": {
+        "name": "Padma 'phrin las edition",
+        "role": "2003",
+        "note": "A modern edition scanned at TBRC in New York."
+      },
+      "hongkong": {
+        "name": "Hong Kong edition",
+        "role": "Hong Kong · 2003",
+        "note": "A modern book edition."
+      },
+      "lhasa2016": {
+        "name": "Lhasa edition",
+        "role": "Lhasa · 2016",
+        "note": "Published by the Tibet People's Publishing House."
+      }
+    },
+    "footnote": "Dates are given where the library's records give one; most manuscripts carry none. The number is the copy's images in the library."
+  },
+  "plates": {
+    "kicker": "From the copies",
+    "title": "Hand, block and type",
+    "browse": "All the copies →",
+    "items": {
+      "MW3KG376": {
+        "alt": "A woodblock-printed title page, a framed line of Tibetan in the middle",
+        "caption": "The title page of the Lhasa woodblock print of the cycle, one of the 150 books of Gene Smith's library scanned in Boston in 2025 before their return to Asia."
+      },
+      "MW1LT0908": {
+        "alt": "A worn manuscript page with lines struck over in purple",
+        "caption": "The copy of the Library of Tibetan Works and Archives, Dharamsala: some lines marked over in purple by a later reader."
+      },
+      "MW1PD127771": {
+        "alt": "A page of Tibetan script in a ruled frame, black on white",
+        "caption": "Stagrimo, Zanskar, nineteenth century: scanned from a photocopy, black on white."
+      },
+      "MW2PD19899": {
+        "alt": "A dark page of Tibetan script between red rules, a red dot of ink in the middle",
+        "caption": "Bhutan: one of two versions in a collection of manuscripts from Spyi zhing and O rgyan chos gling."
+      },
+      "MW29145": {
+        "alt": "A red book cover with a gold title and a painted emblem",
+        "caption": "Hong Kong, 2003: the cover of a modern edition."
+      },
+      "MW3CN5555": {
+        "alt": "A yellow book cover with a Tibetan title and an emblem",
+        "caption": "Lhasa, 2016: the Tibet People's Publishing House edition."
+      }
+    }
+  },
+  "end": {
+    "title": "Read them in full",
+    "text": "Every copy is online, page by page, in the BDRC library.",
+    "open": "See all the copies"
+  }
+}

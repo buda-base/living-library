@@ -1,0 +1,180 @@
+{
+  "hero": {
+    "alt": "A section of a yellow paper scroll printed with columns of Chinese characters",
+    "kicker": "Online exhibition · Open now",
+    "standfirst": "The Buddhist scriptures in Chinese were the first great body of text ever printed. Over a thousand years they were carved again and again — in wood, in stone, in type — and each edition is a chapter in that history."
+  },
+  "facts": {
+    "editions": {
+      "value": "14",
+      "label": "Editions of the canon in the library"
+    },
+    "span": {
+      "value": "971–1997",
+      "label": "From the first carved blocks to the latest set"
+    },
+    "volumes": {
+      "value": "1,507",
+      "label": "Volumes in the library"
+    },
+    "first": {
+      "value": "971",
+      "label": "The Kaibao blocks begin to be carved, at Chengdu"
+    }
+  },
+  "sequence": {
+    "img1": {
+      "alt": "The opening of a yellow scroll: a title column, the translator's name, then columns of text",
+      "caption": "The Kaibao canon, the first printed edition of the Buddhist canon, carved at Chengdu from 971. This scroll opens on the nineteenth fascicle of the <i>Fo benxing jijing</i>, the Collection of the Buddha's Past Deeds."
+    },
+    "img2": {
+      "alt": "A continuous section of a yellow scroll printed in even columns of characters",
+      "caption": "The text runs on in even columns, each sheet pasted to the next to make the scroll."
+    },
+    "img3": {
+      "alt": "Another section of the yellow scroll, columns of characters to its edge",
+      "caption": "Further on. The library holds this canon in a modern facsimile of the surviving scrolls."
+    }
+  },
+  "note": {
+    "eyebrow": "Curatorial note",
+    "lede": "The Chinese canon is not one book but a long line of editions, each copied, corrected and carved from those before it.",
+    "p1": "The first printed canon was carved at Chengdu from 971, by order of the Song emperor, and printed in the capital: thousands of blocks for some five thousand fascicles. Its scrolls were sent to Korea and Japan, where they became the models for new editions.",
+    "p2": "Others followed, carved by monasteries and by courts. Two came from Fuzhou in the twelfth century, the Chongning and the Pilu; the Qisha and the Puning from the region of Suzhou and Hangzhou; in Korea, the Koryŏ canon, whose 81,000 blocks are still kept at Haein-sa. The Ming emperors carved the Yongle canon in Beijing, and the Qing emperors the Qianlong canon. Near Beijing, at Fangshan, monks spent centuries carving the scriptures in stone.",
+    "p3": "Modern editions collated the old ones. Japan published the Manji canon in Kyoto at the start of the twentieth century and the Taishō in Tokyo in 1924–1934, still the edition most scholars cite; China the Pinjia in Shanghai and, from 1984, the Zhonghua canon, which reproduces the Jin dynasty Zhaocheng edition and notes the variants of the others.",
+    "p4": "BDRC holds fourteen of these editions, in modern reproductions, as part of its Sanskrit and Chinese Buddhist Library Network: 1,507 volumes, each one opened from the grid below."
+  },
+  "credits": {
+    "work": {
+      "label": "Work",
+      "value": "Chinese Buddhist Canon, 大藏经 (bdr:WA0BC003)"
+    },
+    "editions": {
+      "label": "Editions",
+      "value": "Fourteen, from the Kaibao (971–983) to the Zhonghua (1984–1997), in modern reproductions"
+    },
+    "network": {
+      "label": "Programme",
+      "value": "Sanskrit and Chinese Buddhist Library Network, supported by The Robert H. N. Ho Family Foundation, with Zhejiang University"
+    },
+    "sources": {
+      "label": "Dates",
+      "value": "Carving and publication dates follow the standard histories of the canon; the library's records give the date of each reproduction"
+    },
+    "footnote": "Volume counts are those of each edition in the library. Text: first draft by BDRC — dates and attributions to be reviewed by a specialist."
+  },
+  "genres": {
+    "kicker": "Fourteen editions",
+    "title": "A thousand years of the canon",
+    "open": "Open the edition →",
+    "items": {
+      "kaibao": {
+        "name": "开宝藏 Kaibao",
+        "role": "Chengdu, 971–983",
+        "note": "The first printed canon, carved under the Song. Surviving scrolls, in facsimile."
+      },
+      "chongning": {
+        "name": "崇宁藏 Chongning",
+        "role": "Fuzhou, 1080–1112",
+        "note": "Carved at the Dongchan monastery, in folded-book format."
+      },
+      "pilu": {
+        "name": "毗卢藏 Pilu",
+        "role": "Fuzhou, 1112–1151",
+        "note": "Carved at the Kaiyuan monastery, on the model of the Chongning."
+      },
+      "koryo": {
+        "name": "高丽藏 Koryŏ",
+        "role": "Korea, 1236–1251",
+        "note": "The Tripiṭaka Koreana, whose wooden blocks survive at Haein-sa."
+      },
+      "qisha": {
+        "name": "碛砂藏 Qisha",
+        "role": "Suzhou, c. 1231–1322",
+        "note": "Carved at the Qisha monastery over the thirteenth and fourteenth centuries."
+      },
+      "puning": {
+        "name": "普宁藏 Puning",
+        "role": "Hangzhou, 1277–1290",
+        "note": "Carved at the Puning monastery under the Yuan."
+      },
+      "yongle": {
+        "name": "永乐北藏 Yongle Northern",
+        "role": "Beijing, 1421–1440",
+        "note": "The Ming court's canon, carved in the capital."
+      },
+      "qianlong": {
+        "name": "乾隆藏 Qianlong",
+        "role": "Beijing, 1735–1738",
+        "note": "The Qing imperial canon, the Dragon Canon."
+      },
+      "fangshan": {
+        "name": "房山石经 Fangshan",
+        "role": "Fangshan, 7th–17th century",
+        "note": "Scriptures carved on stone slabs and hidden in caves, here as rubbings."
+      },
+      "manji": {
+        "name": "卍正藏 Manji",
+        "role": "Kyoto, 1902–1905",
+        "note": "Japan's collated edition, in movable type."
+      },
+      "pinjia": {
+        "name": "频伽藏 Pinjia",
+        "role": "Shanghai, 1909–1913",
+        "note": "A modern typeset canon, based on the Japanese Shukusatsu edition."
+      },
+      "taisho": {
+        "name": "大正藏 Taishō",
+        "role": "Tokyo, 1924–1934",
+        "note": "The standard scholarly edition, cited by number the world over."
+      },
+      "songzang": {
+        "name": "宋藏遗珍 Song Treasures",
+        "role": "Beijing, 1934",
+        "note": "Rare texts found in the Jin dynasty Zhaocheng canon, published from photographs."
+      },
+      "zhonghua": {
+        "name": "中华藏 Zhonghua",
+        "role": "Beijing, 1984–1997",
+        "note": "Reproduces the Zhaocheng canon and records the variants of eight others."
+      }
+    },
+    "footnote": "Dates are those of the carving or first publication; the number is the edition's volumes in the library. The library also holds a second set of the Taishō, in 88 volumes."
+  },
+  "plates": {
+    "kicker": "From the editions",
+    "title": "Wood, stone and paper",
+    "browse": "All the editions →",
+    "items": {
+      "MW3CN27015": {
+        "alt": "A black ink rubbing of a stone slab densely carved with Chinese characters",
+        "caption": "Fangshan: a rubbing of one of the stone slabs on which, from the seventh century, monks carved the canon to keep it safe."
+      },
+      "MW3CN27011": {
+        "alt": "A page printed on paper decorated with pale clouds and dragons, a preface in two registers",
+        "caption": "Qianlong canon: the preface of the Tang emperor Taizong, <i>Datang sanzang shengjiao xu</i>, printed on paper decorated with clouds."
+      },
+      "MW3CN27194": {
+        "alt": "A pale page of Chinese text ending with a date line",
+        "caption": "Puning canon: the end of a donor's dedication, with its date — the first year of the Huangqing era, 1312."
+      },
+      "MW3CN27192": {
+        "alt": "An unfolded page of a folded book, columns of Chinese characters, a title at the right",
+        "caption": "Chongning canon, Fuzhou: the opening of the third fascicle of the <i>Dasheng beifentuoli jing</i>, the Great Compassion White Lotus Sūtra."
+      },
+      "MW3CN27014": {
+        "alt": "An orange cloth cover with a vertical title in black: 高麗大藏經",
+        "caption": "The cover of the Koryŏ canon in facsimile: <i>Koryŏ taejanggyŏng</i>."
+      },
+      "MW3CN27012": {
+        "alt": "A title page with large brush characters inside a black frame: 磧砂大藏經",
+        "caption": "The title page of the Qisha canon's reproduction, in brush calligraphy."
+      }
+    }
+  },
+  "end": {
+    "title": "Read them in full",
+    "text": "Every edition is online, volume by volume, in the BDRC library.",
+    "open": "See all the editions"
+  }
+}

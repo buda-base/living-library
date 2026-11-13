@@ -12,6 +12,7 @@
     "breadcrumb": "Breadcrumb",
     "gettingStarted": "Getting started",
     "collections": "Collections",
+    "exhibitions": "Exhibitions",
     "reading": "Reading Room",
     "tools": "Tools",
     "programs": "Programs",
@@ -96,6 +97,184 @@
     "paliDesc": "Canonical and non-canonical texts.",
     "skillingTitle": "The Skilling Collection",
     "skillingDesc": "A legacy of preservation."
+  },
+  "exhibitions": {
+    "common": {
+      "bandLabel": "Online exhibitions",
+      "bandEyebrow": "Online exhibition · {{tag}}",
+      "slideOf": "{{num}} of {{count}}",
+      "prev": "Previous exhibition",
+      "next": "Next exhibition",
+      "enter": "Enter the exhibition",
+      "others": "Other online exhibitions",
+      "image": "img. {{num}}",
+      "allImages": "All {{count}} images of {{mw}} →",
+      "documentTitle": "{{title}} — BDRC online exhibition",
+      "back": "Back to the exhibitions",
+      "example": "e.g. {{title}} →",
+      "seeAll": "All {{count}} in the library →",
+      "nextChapter": "Next: {{title}} →",
+      "backToEntry": "Back to the exhibition",
+      "viewAll": "View all exhibitions",
+      "allTitle": "Online exhibitions",
+      "allStandfirst": "Collections of the BDRC library, told one at a time: where the books came from, who kept them, and what they hold.",
+      "allHeroAlt": "Jann Ronis, then BDRC's Executive Director, speaking on a stage at the Rubin Museum, under a screen with a painted monk working at a laptop",
+      "allHeroCredit": "BDRC's 25th anniversary, Rubin Museum of Art, New York, 2024. Photo: Filip Wolak",
+      "chaptersLabel": "Chapters",
+      "collectionEyebrow": "Collections",
+      "collectionTitle": "A library, a fonds, a founder",
+      "collectionIntro": "Each of these follows one body of books: who gathered and kept them, how they reached the library, and what they hold.",
+      "workEyebrow": "Works",
+      "workTitle": "One text, many books",
+      "workIntro": "Each of these follows a single work through its editions and copies: the same text, carved, printed and written out again and again."
+    },
+    "fpl": {
+      "eyebrow": "Pali · Myanmar",
+      "lead": "Eleven thousand palm-leaf bundles, catalogued in Nonthaburi and photographed leaf by leaf."
+    },
+    "nepal": {
+      "eyebrow": "Sanskrit · Nepal",
+      "title": "Sanskrit Manuscripts of Nepal",
+      "lead": "Two hundred Buddhist manuscripts from Newar family collections, photographed in Kathmandu.",
+      "body": "Ritual manuals, stories, hymns and sūtras in Sanskrit, written in Newa and Devanagari script and copied between the seventeenth and the twentieth century, from a tradition that kept Sanskrit Buddhism alive when it had died out in India.",
+      "alt": "A scanning technician at his laptop beside a camera stand, a manuscript laid flat under the lens between two softbox lights",
+      "credit": "Photo BDRC, 2018 · The scanning station at the Nagarjuna Institute, Kathmandu"
+    },
+    "khmer": {
+      "eyebrow": "Khmer & Pali · Cambodia",
+      "title": "Khmer Manuscripts",
+      "lead": "Twelve thousand palm-leaf manuscripts from Cambodia's monasteries, read online.",
+      "body": "Doctrine and verse, codes of conduct and classical novels, the Vessantara and the seven books of the Abhidhamma, copied on palm leaf and folding paper: what Cambodia's monasteries kept, photographed in the field and recovered from the films of the 1990s.",
+      "alt": "A young woman lays a palm leaf flat under the camera of a scanning station, a stack of leaves and a keyboard beside her",
+      "credit": "Photo BDRC · Scanning Khmer manuscripts in Cambodia",
+      "chapters": {
+        "cpap": {
+          "title": "Learned by Heart",
+          "desc": "The cpāp', codes in verse that novices copied as they learned to write."
+        },
+        "film-and-field": {
+          "title": "Film and Field",
+          "desc": "Two ways the manuscripts reached the library."
+        }
+      }
+    },
+    "gene-smith": {
+      "eyebrow": "Tibetan · India",
+      "title": "Gene Smith's Library",
+      "lead": "The personal collection of BDRC's founder: the books he gathered, reprinted and read in South Asia.",
+      "body": "Manuscripts and woodblock prints from Tibet and the Himalaya, the reprints Gene Smith helped publish in India from 1965, his notebooks and card files — the library that became the seed of BDRC.",
+      "alt": "Gene Smith and a Tibetan lama in robes look together at a long loose-leaf text",
+      "credit": "Photo BDRC · Gene Smith at Menri Monastery",
+      "chapters": {
+        "desk": {
+          "title": "Gene's Desk",
+          "desc": "Delhi, the reprints, and the notebooks of a bibliophile."
+        },
+        "trust": {
+          "title": "Returning the Trust",
+          "desc": "How the paper books went back to Asia, and the last 150 were scanned first."
+        }
+      }
+    },
+    "mongolia": {
+      "eyebrow": "Tibetan · Mongolia",
+      "title": "The National Library of Mongolia",
+      "lead": "Ten thousand Tibetan texts from Mongolia's oldest library, catalogued for the first time.",
+      "body": "Manuscripts and woodblock prints in Tibetan, the liturgical language of Mongolian Buddhism — from the collection of the last Khan and from families who hid them through the purges of the 1930s.",
+      "alt": "Library staff in blue coats at four scanning stations, cameras and softboxes over the desks",
+      "credit": "Photo courtesy ACIP, Osiris Luciano · Scanning at the National Library of Mongolia, 2019",
+      "chapters": {
+        "printeries": {
+          "title": "Where the Books Were Printed",
+          "desc": "Mongolia, Beijing, Amdo, Lhasa: the printeries behind the woodblock prints."
+        },
+        "catalogue": {
+          "title": "Stamped and Numbered",
+          "desc": "Thirty thousand volumes catalogued for the first time, one book at a time."
+        }
+      }
+    },
+    "chinese-canon": {
+      "eyebrow": "Chinese · China, Korea, Japan",
+      "title": "The Chinese Buddhist Canon",
+      "lead": "One canon, fourteen editions: a thousand years of carving, printing and reprinting the Buddhist scriptures in Chinese.",
+      "body": "From the Kaibao canon, the first ever printed, to the Taishō of the 1920s — scrolls, folded books, stone rubbings and modern sets, each edition reproduced in the BDRC library.",
+      "alt": "A page of large printed Chinese characters, a fascicle title at the right, a red seal stamped over it",
+      "credit": "Puning canon, Hangzhou · the Fo benxing jijing, fascicle 31",
+      "chapters": {}
+    },
+    "bardo": {
+      "eyebrow": "Tibetan · Himalaya and Mongolia",
+      "title": "The Bardo Thödol",
+      "lead": "The “Tibetan Book of the Dead”, copied by hand and printed from the Himalaya to Mongolia.",
+      "body": "Ten copies of one text, read to the dying and the dead: manuscripts from Zanskar, Bhutan, Dharamsala and Mongolia, a woodblock print from Lhasa, and modern editions from Hong Kong and Lhasa.",
+      "alt": "A page of Tibetan cursive script, a few words marked in orange",
+      "credit": "National Library of Mongolia, M0060738",
+      "chapters": {}
+    },
+    "diamond": {
+      "eyebrow": "Tibetan · Tibet, Ladakh, Mongolia, China",
+      "title": "The Diamond Sutra",
+      "lead": "One short sutra in every Kangyur: carved, written and printed from Lithang to Urga.",
+      "body": "The Vajracchedikā, the Diamond Cutter, in seventeen of its Tibetan homes: the great printed Kangyurs, palace and monastery manuscripts, Mongolian prints and copies, and the collated editions of today.",
+      "alt": "A woodblock-printed page: lines of Tibetan between two printed figures of seated buddhas",
+      "credit": "National Library of Mongolia, M0059871",
+      "chapters": {}
+    },
+    "lamrim": {
+      "eyebrow": "Tibetan & Mongolian · Tibet, Mongolia, India",
+      "title": "The Great Stages of the Path",
+      "lead": "Tsongkhapa's Lam rim chen mo, from a fifteenth-century print to the editions of today.",
+      "body": "The founding work of the Geluk school in thirty-four editions: woodblock prints from Tibet and Mongolia, a Beijing edition printed from copper, its Mongolian translation, the volumes of Tsongkhapa's collected works, and modern books from Xining to New Jersey.",
+      "alt": "A woodblock page with three printed figures painted in red, green and gold between the lines of text",
+      "credit": "National Library of Mongolia, M0059131",
+      "chapters": {}
+    },
+    "brgyad-stong": {
+      "eyebrow": "Tibetan · Ladakh to Beijing",
+      "title": "The Eight Thousand Lines",
+      "lead": "The Perfection of Wisdom in Eight Thousand Lines, written in gold and copied by hand from Ladakh to Mongolia.",
+      "body": "The sutra most often made into a precious book: manuscripts in gold on black paper, pages painted with buddhas, Beijing prints on yellow paper, and the editions of today.",
+      "alt": "An illuminated manuscript page: three painted buddhas in red, gold and blue between lines of red Tibetan",
+      "credit": "National Library of Mongolia, M0060648",
+      "chapters": {}
+    },
+    "bodhicaryavatara": {
+      "eyebrow": "Tibetan · Tibet, Mongolia, India",
+      "title": "The Way of the Bodhisattva",
+      "lead": "Śāntideva's Bodhicaryāvatāra, in six Tengyurs, in Mongolian prints and in today's editions.",
+      "body": "The best-loved poem of the Mahāyāna, on the mind set on awakening: its place in the Peking, Narthang, Derge and gold-written Tengyurs, woodblock prints from Mongolia and Tibet, and modern editions from Xining to Dharamsala.",
+      "alt": "A woodblock page: lines of Tibetan between two framed printed figures",
+      "credit": "National Library of Mongolia, M0060732",
+      "chapters": {}
+    },
+    "vessantara": {
+      "eyebrow": "Khmer · Cambodia",
+      "title": "The Great Birth",
+      "lead": "The Vessantara Jātaka, the prince who gave everything away, in 159 Cambodian palm-leaf manuscripts.",
+      "body": "The last life of the Buddha-to-be before his awakening, told in thirteen sections and recited in full every year: lacquered bundles tied with coloured cords, incised leaves, copies in Pali, and the same manuscripts filmed decades ago and photographed again in colour.",
+      "alt": "A palm leaf incised with five lines of Khmer script",
+      "credit": "FEMC, Cambodia · MW1FEMC040012",
+      "chapters": {}
+    },
+    "namasamgiti": {
+      "eyebrow": "Sanskrit & Tibetan · Nepal to Mongolia",
+      "title": "Chanting the Names of Mañjuśrī",
+      "lead": "The Nāmasaṃgīti, one short tantra in Newar manuscripts, at the head of the Kangyur's tantras, and in Mongolian prints.",
+      "body": "A hymn of names to the bodhisattva of wisdom: Sanskrit copies from the Kathmandu Valley in three scripts, its place at the opening of the tantras in ten Kangyurs, and the prints and manuscripts Mongolian readers recited every day.",
+      "alt": "A worn paper leaf with lines of Sanskrit in Newar script between red rules",
+      "credit": "Nepal · MW1NPL186",
+      "chapters": {}
+    },
+    "matho": {
+      "eyebrow": "Tibetan · Ladakh",
+      "title": "The Matho Fragments",
+      "lead": "The oldest manuscripts found in Ladakh: twelfth-century fragments saved from stupas destroyed in 2014.",
+      "body": "Pages of scripture, drawn deities and diagrams, birch bark and tiny booklets, interred for eight centuries in the stupas of Matho, rescued by villagers, monks and the Matho Museum, and photographed by the Tibetan Manuscript Project Vienna.",
+      "alt": "A man kneels at a laptop on a green floor, manuscript fragments laid out around him on cloths and in blue folders",
+      "credit": "Photo Tibetan Manuscript Project Vienna · Photographing the fragments at Matho",
+      "chapters": {}
+    }
   },
   "impact": {
     "eyebrow": "Our global impact since 1999",

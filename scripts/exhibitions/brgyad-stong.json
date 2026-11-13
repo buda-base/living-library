@@ -1,0 +1,71 @@
+{
+  "comment": "Images of the Eight Thousand Lines exhibition (slug brgyad-stong), downloaded by `node scripts/exh-assets.mjs brgyad-stong`, from mockups/exhibitions/brgyad-stong/editions.ndjson.",
+  "images": [
+    {
+      "mw": "MW4CZ45310",
+      "iiif": "https://iiif.bdrc.io/bdr:I4CZ75169::I4CZ751690004.jpg",
+      "file": "hero.jpg",
+      "width": 2400
+    },
+    {
+      "mw": "MW1NLM2730",
+      "iiif": "https://iiif.bdrc.io/bdr:I1NLM2730_001::I1NLM2730_0010003.jpg",
+      "file": "slide.jpg",
+      "width": 1800
+    },
+    {
+      "mw": "MW1NLM2723",
+      "iiif": "https://iiif.bdrc.io/bdr:I1NLM2723_001::I1NLM2723_0010001.jpg",
+      "file": "seq-1.jpg",
+      "width": 2000
+    },
+    {
+      "mw": "MW1NLM2723",
+      "iiif": "https://iiif.bdrc.io/bdr:I1NLM2723_001::I1NLM2723_0010002.jpg",
+      "file": "seq-2.jpg",
+      "width": 2000
+    },
+    {
+      "mw": "MW1NLM2723",
+      "iiif": "https://iiif.bdrc.io/bdr:I1NLM2723_001::I1NLM2723_0010003.jpg",
+      "file": "seq-3.jpg",
+      "width": 2000
+    },
+    {
+      "mw": "MW1LT2289",
+      "iiif": "https://iiif.bdrc.io/bdr:I1LT2301::I1LT23010003.jpg",
+      "file": "plate-01.jpg",
+      "width": 2000
+    },
+    {
+      "mw": "MW1NLM937",
+      "iiif": "https://iiif.bdrc.io/bdr:I1NLM937_001::I1NLM937_0010002.jpg",
+      "file": "plate-02.jpg",
+      "width": 2000
+    },
+    {
+      "mw": "MW1NLM2724",
+      "iiif": "https://iiif.bdrc.io/bdr:I1NLM2724_001::I1NLM2724_0010002.jpg",
+      "file": "plate-03.jpg",
+      "width": 2000
+    },
+    {
+      "mw": "MW1NLM2754",
+      "iiif": "https://iiif.bdrc.io/bdr:I1NLM2754_001::I1NLM2754_0010002.jpg",
+      "file": "plate-04.jpg",
+      "width": 1600
+    },
+    {
+      "mw": "MW1KG15578",
+      "iiif": "https://iiif.bdrc.io/bdr:I1KG21261::I1KG212610003.jpg",
+      "file": "plate-05.jpg",
+      "width": 2000
+    },
+    {
+      "mw": "MW3KG1136",
+      "iiif": "https://iiif.bdrc.io/bdr:I3KG4041::I3KG40410002.jpg",
+      "file": "plate-06.jpg",
+      "width": 2000
+    }
+  ]
+}

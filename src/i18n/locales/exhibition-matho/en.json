@@ -1,0 +1,108 @@
+{
+  "hero": {
+    "alt": "A long fragment with drawings of deities and figures in circles, notes in Tibetan at the end",
+    "kicker": "Online exhibition · Open now",
+    "standfirst": "For eight centuries they lay inside the stupas of Matho, a village of Ladakh. When the stupas were torn down in 2014, a few people kept what they could: the oldest manuscripts ever found in the region."
+  },
+  "facts": {
+    "fragments": {
+      "value": "433",
+      "label": "Texts and groups of fragments"
+    },
+    "stupas": {
+      "value": "49",
+      "label": "Stupas, on four sites"
+    },
+    "century": {
+      "value": "12th c.",
+      "label": "When the stupas were built"
+    },
+    "found": {
+      "value": "2014",
+      "label": "When they were opened"
+    }
+  },
+  "sequence": {
+    "img1": {
+      "alt": "A torn fragment with two drawn deities, each before a circle filled with letters",
+      "caption": "One fragment: two drawn deities, each holding before it a circle of syllables — a protective diagram, drawn and written by hand."
+    },
+    "img2": {
+      "alt": "The back of the fragment, lines of Tibetan script",
+      "caption": "Its other side, written in lines of an early hand."
+    },
+    "img3": {
+      "alt": "A detail of the drawing in black and white",
+      "caption": "A detail, photographed again in black and white to bring out the lines."
+    }
+  },
+  "note": {
+    "eyebrow": "Curatorial note",
+    "lede": "A time capsule from almost a thousand years ago, saved by a few people in a single summer.",
+    "p1": "Matho, on the edge of the Tibetan plateau in Ladakh, had some fifty stupas on the outskirts of the village. Local legends tied them to the war of 1680, or to an older time when there were still kings at Matho. They proved to be far older: they date to the twelfth century, and some of what they held was older still.",
+    "p2": "In 2014, after a religious authority judged them inauspicious, the villagers dismantled the stupas. Much of what was inside was thrown into the Indus. But some villagers, the monks of Matho and the art restorer Nelly Rieuf kept what they could — a twelfth-century Kashmiri thangka, ritual objects, and manuscripts, above all from the two stupas known as the King's and the Queen's.",
+    "p3": "Helmut Tauscher and Bruno Lainé of the Tibetan Manuscript Project Vienna photographed the fragments in 2014 and 2015: 433 texts or groups, some on birch bark, some small booklets, few longer than a few damaged pages. BDRC published them in 2023, cropped with its AI tool SCAM.",
+    "p4": "Scholars have already found among them unknown translations from Sanskrit and canonical texts lost before the Kangyur was fixed. They are the oldest manuscripts discovered in Ladakh."
+  },
+  "credits": {
+    "collection": {
+      "label": "Collection",
+      "value": "Matho stupa fragments (bdr:MW1BL9), Matho Monastery Museum"
+    },
+    "photographs": {
+      "label": "Photographed by",
+      "value": "Helmut Tauscher and Bruno Lainé, Tibetan Manuscript Project Vienna, 2014–2015"
+    },
+    "license": {
+      "label": "License",
+      "value": "Images CC BY-SA 4.0"
+    },
+    "sources": {
+      "label": "Further reading",
+      "value": "Helmut Tauscher, “Manuscript Fragments from Matho”, Revue d'Etudes Tibétaines 51 (2019)"
+    },
+    "footnote": "The history follows BDRC's report of January 2024 and the catalogue. Text: first draft by BDRC — to be reviewed."
+  },
+  "plates": {
+    "kicker": "From the fragments",
+    "title": "What the stupas kept",
+    "browse": "All the fragments →",
+    "items": {
+      "site": {
+        "alt": "A heap of stones on a bare plain below mountains, a yellow prayer flag above it",
+        "caption": "Where a stupa stood: a heap of stones below the mountains of Ladakh.",
+        "credit": "Photo BDRC blog, 2024"
+      },
+      "rubble": {
+        "alt": "Manuscript leaves among broken stones",
+        "caption": "Leaves of manuscripts among the rubble of the stupas.",
+        "credit": "Photo BDRC blog, 2024"
+      },
+      "early": {
+        "alt": "A torn page of Tibetan script, photographed in black and white",
+        "caption": "A torn page in an early headed script."
+      },
+      "diagram": {
+        "alt": "A drawn diagram: concentric circles with Tibetan letters around a red centre",
+        "caption": "A diagram of concentric circles, letters written around its rings."
+      },
+      "booklet": {
+        "alt": "A small page of large Tibetan letters",
+        "caption": "A page from one of the small booklets."
+      },
+      "cursive": {
+        "alt": "A page of Tibetan in a running cursive hand",
+        "caption": "A running cursive hand, its words linked by long strokes."
+      },
+      "long": {
+        "alt": "A long page of close, faded Tibetan script",
+        "caption": "A longer leaf, closely written."
+      }
+    }
+  },
+  "end": {
+    "title": "Read them in full",
+    "text": "Every fragment is online, image by image, in the BDRC library.",
+    "open": "Open the collection"
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "hero": {
+    "alt": "A page written in gold on black paper",
+    "kicker": "Online exhibition · Open now",
+    "standfirst": "<i>'Phags pa shes rab kyi pha rol tu phyin pa brgyad stong pa</i>: the Perfection of Wisdom in Eight Thousand Lines, and the book Buddhists most often made precious — copied in gold, painted, wrapped and honoured as the Buddha's presence."
+  },
+  "facts": {
+    "editions": {
+      "value": "25",
+      "label": "Editions and copies in the library"
+    },
+    "manuscripts": {
+      "value": "9",
+      "label": "Of them written by hand"
+    },
+    "gold": {
+      "value": "1",
+      "label": "Written in gold on black paper, at Stagna"
+    },
+    "mongolia": {
+      "value": "13",
+      "label": "Kept at the National Library of Mongolia"
+    }
+  },
+  "sequence": {
+    "img1": {
+      "alt": "A worn manuscript cover with traces of colour",
+      "caption": "A manuscript kept at the National Library of Mongolia: its first leaf, worn by handling."
+    },
+    "img2": {
+      "alt": "A manuscript page: a large title in black between two painted figures in red robes",
+      "caption": "The opening, the title written large between two painted masters."
+    },
+    "img3": {
+      "alt": "A manuscript page of Tibetan script between two painted figures",
+      "caption": "The text begins between the same painted figures."
+    }
+  },
+  "note": {
+    "eyebrow": "Curatorial note",
+    "lede": "Copying this sutra was itself a meritorious act; owning one was having the Buddha's word in the house.",
+    "p1": "The Perfection of Wisdom in Eight Thousand Lines is one of the oldest Mahāyāna sutras, and the root of the Perfection of Wisdom literature: the teaching of emptiness and of the bodhisattva's path, set out in thirty-two chapters. The text itself praises the merit of copying and honouring it.",
+    "p2": "So it was copied with care. The library holds a manuscript from Stagna in Ladakh written in gold ink on black paper, a very rare copy as its catalogue note says; manuscripts from the National Library of Mongolia whose opening pages are painted with buddhas and masters; and manuscripts kept at the Library of Tibetan Works and Archives in Dharamsala, one opening on a title in gold.",
+    "p3": "It was printed too: in Beijing, on yellow paper, at the Yellow Temple and by a guoshi's monastery; at Derge and Labrang; and in Lhasa. Modern editions followed, from New Delhi in 1973 to Taiwan in 2010 and California in 2016.",
+    "p4": "Twenty-five editions and copies; nineteen are opened below."
+  },
+  "credits": {
+    "work": {
+      "label": "Work",
+      "value": "'Phags pa shes rab kyi pha rol tu phyin pa brgyad stong pa (bdr:WA1KG15578), the Aṣṭasāhasrikā Prajñāpāramitā"
+    },
+    "editions": {
+      "label": "Copies from",
+      "value": "Stagna, Ladakh · Library of Tibetan Works and Archives · National Library of Mongolia · Beijing, Derge, Labrang and Lhasa printeries"
+    },
+    "sources": {
+      "label": "Dates",
+      "value": "Those the library's records give; most manuscripts are undated"
+    },
+    "footnote": "Text: first draft by BDRC — to be reviewed."
+  },
+  "genres": {
+    "kicker": "Nineteen copies",
+    "title": "Gold, paint and print",
+    "open": "Open the copy →",
+    "footnote": "Dates are given where the records give one. Each copy opens at its first pages.",
+    "items": {
+      "stagna": {
+        "name": "Stagna gold manuscript",
+        "role": "Ladakh",
+        "note": "Written in gold on black paper. A very rare copy."
+      },
+      "ltwa2289": {
+        "name": "Dharamsala manuscript I",
+        "role": "Library of Tibetan Works and Archives",
+        "note": "Its title in gold, between painted buddhas."
+      },
+      "ltwa2278": {
+        "name": "Dharamsala manuscript II",
+        "role": "Library of Tibetan Works and Archives",
+        "note": "A manuscript, its title in red."
+      },
+      "ltwa2291": {
+        "name": "Dharamsala manuscript III",
+        "role": "Library of Tibetan Works and Archives",
+        "note": "A manuscript in a fine headed hand."
+      },
+      "nlm2723": {
+        "name": "Painted manuscript",
+        "role": "Mongolia",
+        "note": "Its opening framed by painted masters."
+      },
+      "nlm2730": {
+        "name": "Illuminated manuscript",
+        "role": "Mongolia",
+        "note": "Three painted buddhas on its opening page."
+      },
+      "nlm937": {
+        "name": "Manuscript in gold frame",
+        "role": "Mongolia",
+        "note": "A title on black, a painted buddha beside it."
+      },
+      "nlm2724": {
+        "name": "Red manuscript",
+        "role": "Mongolia",
+        "note": "Written in red, with drawn buddhas."
+      },
+      "nlm2739": {
+        "name": "Ri khrod manuscript",
+        "role": "Mongolia",
+        "note": "From a hermitage's library."
+      },
+      "pekingyellow": {
+        "name": "Yellow Temple print",
+        "role": "Beijing · 18th century",
+        "note": "Printed at the Yellow Temple, Huangsi."
+      },
+      "pekinggushri": {
+        "name": "Guoshi manuscript",
+        "role": "Beijing",
+        "note": "Copied for the monk Shes rab rgya mtsho, guoshi."
+      },
+      "pekingprint": {
+        "name": "Beijing print",
+        "role": "Beijing",
+        "note": "A woodblock print, its title in red."
+      },
+      "peking74190": {
+        "name": "Beijing print, yellow cover",
+        "role": "Beijing",
+        "note": "Printed on yellow paper."
+      },
+      "derge": {
+        "name": "Derge print",
+        "role": "Derge",
+        "note": "Printed in red, from the Zhe chen blocks."
+      },
+      "labrang": {
+        "name": "Labrang print",
+        "role": "Labrang",
+        "note": "From the Labrang printery."
+      },
+      "lhasa": {
+        "name": "Lhasa print",
+        "role": "Lhasa · 1990s",
+        "note": "A recent impression, its title framed by ornaments."
+      },
+      "delhi": {
+        "name": "New Delhi edition",
+        "role": "New Delhi · 1973",
+        "note": "A reproduction."
+      },
+      "taiwan": {
+        "name": "Taiwan edition",
+        "role": "Taiwan · 2010",
+        "note": "A modern edition."
+      },
+      "dharma": {
+        "name": "Dharma Publishing edition",
+        "role": "California · 2016",
+        "note": "In three scripts."
+      }
+    }
+  },
+  "plates": {
+    "kicker": "From the copies",
+    "title": "A precious book",
+    "browse": "All the copies →",
+    "items": {
+      "MW1LT2289": {
+        "alt": "A black page with a title in large gold letters between two painted buddhas",
+        "caption": "Dharamsala: the title in gold on black, between painted buddhas."
+      },
+      "MW1NLM937": {
+        "alt": "A title page on black with a painted buddha, framed in gold and yellow",
+        "caption": "Mongolia: a title page on black, framed in gold."
+      },
+      "MW1NLM2724": {
+        "alt": "A page written in red between drawn buddhas",
+        "caption": "Mongolia: written in red, between drawn buddhas."
+      },
+      "MW1NLM2754": {
+        "alt": "A printed page on green-edged paper with two framed figures",
+        "caption": "Beijing, Yellow Temple, eighteenth century."
+      },
+      "MW1KG15578": {
+        "alt": "A printed title page framed by ornaments",
+        "caption": "Lhasa: a recent impression."
+      },
+      "MW3KG1136": {
+        "alt": "A modern page in colour: a row of painted buddhas on dark blue",
+        "caption": "California, 2016: a modern edition opening on painted buddhas."
+      }
+    }
+  },
+  "end": {
+    "title": "Read them in full",
+    "text": "Every copy is online, page by page, in the BDRC library.",
+    "open": "See all the copies"
+  }
+}

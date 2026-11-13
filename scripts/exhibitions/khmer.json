@@ -1,0 +1,262 @@
+{
+  "comment": "Images of the Khmer exhibition (src/exhibition/collections.ts, slug khmer), downloaded by `node scripts/exh-assets.mjs khmer`. w = image instance, page = 1-based position in its volume. Entries with `stack` are composites of several images, top to bottom.",
+  "images": [
+    {
+      "w": "W1FEMC039097",
+      "page": 53,
+      "file": "hero.jpg",
+      "width": 2400
+    },
+    {
+      "w": "W1FEMC039097",
+      "page": 2,
+      "file": "seq-1.jpg",
+      "width": 2000
+    },
+    {
+      "w": "W1FEMC039097",
+      "page": 21,
+      "file": "seq-2.jpg",
+      "width": 2000
+    },
+    {
+      "w": "W1FEMC039097",
+      "page": 49,
+      "file": "seq-3.jpg",
+      "width": 2000
+    },
+    {
+      "w": "W1FEMC039097",
+      "page": 26,
+      "file": "plate-01.jpg",
+      "width": 1400
+    },
+    {
+      "w": "W1FEMC039097",
+      "page": 43,
+      "file": "plate-02.jpg",
+      "width": 1400
+    },
+    {
+      "w": "W1FEMC030466",
+      "page": 1,
+      "file": "plate-03.jpg",
+      "width": 2400
+    },
+    {
+      "w": "W1FEMC010001",
+      "page": 1,
+      "file": "plate-04.jpg",
+      "width": 1400
+    },
+    {
+      "w": "W1FEMC039097",
+      "page": 76,
+      "file": "plate-05.jpg",
+      "width": 1400
+    },
+    {
+      "w": "W1FEMC031050",
+      "page": 9,
+      "file": "plate-06.jpg",
+      "width": 2400
+    },
+    {
+      "file": "plate-07.jpg",
+      "width": 2000,
+      "gap": 18,
+      "stack": [
+        {
+          "w": "W1FEMC030477",
+          "page": 2
+        },
+        {
+          "w": "W1FEMC031760",
+          "page": 2
+        },
+        {
+          "w": "W1FEMC034271",
+          "page": 2
+        },
+        {
+          "w": "W1FEMC036870",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "file": "cpap-hero.jpg",
+      "width": 2400,
+      "gap": 22,
+      "stack": [
+        {
+          "w": "W1FEMC030466",
+          "page": 1
+        },
+        {
+          "w": "W1FEMC030466",
+          "page": 2
+        },
+        {
+          "w": "W1FEMC030938",
+          "page": 2
+        },
+        {
+          "w": "W1FEMC030370",
+          "page": 2
+        },
+        {
+          "w": "W1FEMC030466",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "w": "W1FEMC030466",
+      "page": 1,
+      "file": "cpap-seq-1.jpg",
+      "width": 2000
+    },
+    {
+      "w": "W1FEMC030466",
+      "page": 2,
+      "file": "cpap-seq-2.jpg",
+      "width": 2000
+    },
+    {
+      "w": "W1FEMC030466",
+      "page": 8,
+      "file": "cpap-seq-3.jpg",
+      "width": 2000
+    },
+    {
+      "file": "cpap-keng.jpg",
+      "width": 1400,
+      "gap": 16,
+      "stack": [
+        {
+          "w": "W1FEMC030938",
+          "page": 6
+        },
+        {
+          "w": "W1FEMC030938",
+          "page": 6,
+          "region": "pct:30,0,40,100"
+        }
+      ]
+    },
+    {
+      "w": "W1FEMC030346",
+      "page": 9,
+      "file": "cpap-01.jpg",
+      "width": 1600
+    },
+    {
+      "w": "W1FEMC030427",
+      "page": 10,
+      "file": "cpap-02.jpg",
+      "width": 1600
+    },
+    {
+      "w": "W1FEMC030370",
+      "page": 14,
+      "file": "cpap-03.jpg",
+      "width": 1600
+    },
+    {
+      "w": "W1FEMC030398",
+      "page": 9,
+      "file": "cpap-04.jpg",
+      "width": 1600
+    },
+    {
+      "w": "W1FEMC030491",
+      "page": 9,
+      "file": "cpap-05.jpg",
+      "width": 1600
+    },
+    {
+      "w": "W1FEMC030467",
+      "page": 8,
+      "file": "cpap-06.jpg",
+      "width": 1600
+    },
+    {
+      "file": "film-hero.jpg",
+      "width": 2400,
+      "gap": 22,
+      "stack": [
+        {
+          "w": "W1FEMC010001",
+          "page": 5
+        },
+        {
+          "w": "W1FEMC010001",
+          "page": 9
+        },
+        {
+          "w": "W1FEMC010001",
+          "page": 13
+        },
+        {
+          "w": "W1FEMC010001",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "w": "W1FEMC010001",
+      "page": 1,
+      "file": "film-seq-1.jpg",
+      "width": 2000
+    },
+    {
+      "w": "W1FEMC010001",
+      "page": 2,
+      "file": "film-seq-2.jpg",
+      "width": 2000
+    },
+    {
+      "w": "W1FEMC010001",
+      "page": 5,
+      "file": "film-seq-3.jpg",
+      "width": 2000
+    },
+    {
+      "w": "W1FEMC010001",
+      "page": 9,
+      "file": "film-01.jpg",
+      "width": 1600
+    },
+    {
+      "w": "W1FEMC030013",
+      "page": 14,
+      "file": "film-02.jpg",
+      "width": 1600
+    },
+    {
+      "w": "W1FEMC010347",
+      "page": 6,
+      "file": "film-03.jpg",
+      "width": 1600
+    },
+    {
+      "w": "W1FEMC030347",
+      "page": 8,
+      "file": "film-04.jpg",
+      "width": 1600
+    },
+    {
+      "w": "W1FEMC010208",
+      "page": 6,
+      "file": "film-05.jpg",
+      "width": 1600
+    },
+    {
+      "w": "W1FEMC030030",
+      "page": 8,
+      "file": "film-06.jpg",
+      "width": 1600
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "hero": {
+    "alt": "A page printed in red ink: lines of Tibetan inside a red frame",
+    "kicker": "Online exhibition · Open now",
+    "standfirst": "<i>'Phags pa shes rab kyi pha rol tu phyin pa rdo rje gcod pa</i>, the Diamond Cutter Perfection of Wisdom: a sutra short enough to carry, copied into every Tibetan canon and printed on its own for those who recited it."
+  },
+  "facts": {
+    "editions": {
+      "value": "28",
+      "label": "Editions and copies in the library"
+    },
+    "kangyurs": {
+      "value": "19",
+      "label": "Kangyur sets, printed, written and reprinted"
+    },
+    "mongolia": {
+      "value": "47+",
+      "label": "Copies at the National Library of Mongolia alone"
+    },
+    "span": {
+      "value": "17th c.–2009",
+      "label": "From Lithang to the collated edition"
+    }
+  },
+  "sequence": {
+    "img1": {
+      "alt": "A title page with a printed emblem above the title line, a library stamp at the left",
+      "caption": "A Diamond Sutra printed on its own, at the Tashi Chökhor monastery in Mongolia: its title page, crowned with a printed emblem."
+    },
+    "img2": {
+      "alt": "A printed page: the opening lines between two framed figures of seated buddhas",
+      "caption": "The sutra opens between two printed figures, the title given first in Sanskrit: <i>rgya gar skad du / ārya vajracchedikā</i>."
+    },
+    "img3": {
+      "alt": "A printed page: lines of Tibetan between two stupas, framed by clouds",
+      "caption": "The next page sets the text between two stupas — a book made to be honoured as well as read."
+    }
+  },
+  "note": {
+    "eyebrow": "Curatorial note",
+    "lede": "The Diamond Sutra is short: a few folios. That is why it is everywhere.",
+    "p1": "In the <i>Vajracchedikā</i>, the Buddha teaches Subhūti that a bodhisattva should give rise to a mind that rests on nothing: one of the best-loved sutras of the Perfection of Wisdom, recited across Buddhist Asia. In Tibetan it is translated as <i>Rdo rje gcod pa</i>, the Diamond Cutter.",
+    "p2": "Every Kangyur, the Tibetan collection of the Buddha's word, contains it — and so it can be followed through the Kangyurs themselves: the woodblock editions carved at Lithang in the seventeenth century, at Narthang and Derge in the eighteenth, at Ragya, at Urga in Mongolia, at Choné and Lhasa in the twentieth; the manuscript Kangyurs of Stog palace, Phugdrag and Shelkar; the Peking edition and its modern reprints.",
+    "p3": "It was also printed and copied on its own, small enough for a monk or a family to keep. The National Library of Mongolia alone holds at least forty-seven copies: prints from Mongolian monasteries, framed with buddhas and stupas, and manuscripts written all in red.",
+    "p4": "BDRC holds twenty-eight editions and copies, nineteen of them in Kangyur sets. Seventeen are opened below, each where the text begins."
+  },
+  "credits": {
+    "work": {
+      "label": "Work",
+      "value": "'Phags pa shes rab kyi pha rol tu phyin pa rdo rje gcod pa (bdr:WA0RK0016), the Vajracchedikā"
+    },
+    "editions": {
+      "label": "Editions",
+      "value": "Nineteen Kangyur sets, printed, written and reprinted, and copies printed or written on their own"
+    },
+    "sources": {
+      "label": "Dates",
+      "value": "Those the library's records give; carving dates of the Kangyurs follow their standard histories"
+    },
+    "footnote": "The images open each edition at the sutra itself, as the library's reader does. Text: first draft by BDRC — to be reviewed."
+  },
+  "genres": {
+    "kicker": "Seventeen copies",
+    "title": "The sutra in every Kangyur",
+    "open": "Open at the sutra →",
+    "items": {
+      "lithang": {
+        "name": "Lithang Kangyur",
+        "role": "Lithang · 17th century",
+        "note": "Woodblock edition, printed in red."
+      },
+      "narthang": {
+        "name": "Narthang Kangyur",
+        "role": "Narthang · 18th century",
+        "note": "Woodblock edition."
+      },
+      "derge": {
+        "name": "Derge Kangyur",
+        "role": "Derge · 18th century",
+        "note": "Woodblock edition, on orange paper."
+      },
+      "ragya": {
+        "name": "Ragya Kangyur",
+        "role": "Ragya · 1814–1820",
+        "note": "Woodblock edition."
+      },
+      "peking": {
+        "name": "Peking Kangyur",
+        "role": "Beijing",
+        "note": "The imperial edition, printed in red."
+      },
+      "urga": {
+        "name": "Urga Kangyur",
+        "role": "Urga, Mongolia · 1900–1920",
+        "note": "The Mongolian woodblock edition."
+      },
+      "chone": {
+        "name": "Choné Kangyur",
+        "role": "Choné · 1926",
+        "note": "Woodblock edition, Amdo."
+      },
+      "lhasa": {
+        "name": "Lhasa Kangyur",
+        "role": "Lhasa · 1940s",
+        "note": "The Zhol woodblock edition."
+      },
+      "shelmkhar": {
+        "name": "Shel mkhar manuscript",
+        "role": "Manuscript Kangyur",
+        "note": "A manuscript Kangyur."
+      },
+      "sheldkar": {
+        "name": "Shelkar manuscript",
+        "role": "Shelkar · c. 1930",
+        "note": "A manuscript Kangyur."
+      },
+      "stog": {
+        "name": "Stog Palace manuscript",
+        "role": "Ladakh · reproduced 1975–1980",
+        "note": "The manuscript Kangyur of the Stog palace."
+      },
+      "phugdrag": {
+        "name": "Phugdrag manuscript",
+        "role": "Phugdrag monastery",
+        "note": "A manuscript Kangyur."
+      },
+      "derge1985": {
+        "name": "Derge, red-ink printing",
+        "role": "Derge · 1985",
+        "note": "Printed in red from the Derge blocks."
+      },
+      "dpebsdur": {
+        "name": "Collated Kangyur",
+        "role": "Beijing · 2006–2009",
+        "note": "The modern edition comparing the Kangyurs."
+      },
+      "tashichokhor": {
+        "name": "Tashi Chökhor print",
+        "role": "Mongolia",
+        "note": "Printed on its own at a Mongolian monastery."
+      },
+      "nlmprint": {
+        "name": "Mongolian woodblock print",
+        "role": "Mongolia",
+        "note": "Framed between printed buddhas."
+      },
+      "nlmms": {
+        "name": "Red manuscript",
+        "role": "Mongolia",
+        "note": "A manuscript written all in red."
+      }
+    },
+    "footnote": "Each copy opens at the sutra itself. Dates are those of the carving or of the copy, where known."
+  },
+  "plates": {
+    "kicker": "From the copies",
+    "title": "Red, orange and black",
+    "browse": "All the editions →",
+    "items": {
+      "MW4CZ5369_0016": {
+        "alt": "A woodblock page printed on orange paper",
+        "caption": "Derge Kangyur, eighteenth century: the sutra on orange paper."
+      },
+      "MW4CZ7445_0018": {
+        "alt": "A page printed in red inside a red frame",
+        "caption": "Lithang Kangyur, seventeenth century, printed in red."
+      },
+      "MW1PD96684_0739": {
+        "alt": "A page printed in pale red ink",
+        "caption": "The Peking Kangyur, the imperial edition."
+      },
+      "MW1NLM1680": {
+        "alt": "A manuscript page written in red ink inside a ruled frame",
+        "caption": "Mongolia: a copy written all in red, its title framed."
+      },
+      "MW2KG200150": {
+        "alt": "A woodblock page in a heavy frame, a Chinese character in the margin",
+        "caption": "A woodblock print, its folio marked in the margin in Chinese."
+      },
+      "MW1BL4_0016": {
+        "alt": "A long printed page, its edge dark with use",
+        "caption": "Urga Kangyur, Mongolia, 1900–1920."
+      }
+    }
+  },
+  "end": {
+    "title": "Read them in full",
+    "text": "Every edition opens at the sutra itself in the BDRC library.",
+    "open": "See all the editions"
+  }
+}

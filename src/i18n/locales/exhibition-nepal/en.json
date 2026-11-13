@@ -1,0 +1,183 @@
+{
+  "hero": {
+    "alt": "Opening leaf of a vow-story collection copied in 1837: a crowned, many-armed figure in red on a lotus, painted between two blocks of Sanskrit",
+    "kicker": "Online exhibition · Open now",
+    "standfirst": "Two hundred Buddhist manuscripts in Sanskrit — ritual manuals, stories, hymns and sūtras — lent by Newar families of the Kathmandu Valley and photographed at the Nagarjuna Institute in 2018–2019."
+  },
+  "facts": {
+    "online": {
+      "value": "200",
+      "label": "Manuscripts online"
+    },
+    "dated": {
+      "value": "1624–1981",
+      "label": "Earliest and latest dated copy"
+    },
+    "newa": {
+      "value": "131",
+      "label": "Written in Newa script"
+    },
+    "where": {
+      "value": "Kathmandu",
+      "label": "Where they were photographed"
+    }
+  },
+  "sequence": {
+    "img1": {
+      "alt": "The first folio: Sanskrit in two blocks of six lines on yellow paper, with a painted panel in the middle showing a blue, many-armed deity on a lotus",
+      "caption": "The text opens with a salutation to Heruka — <i>oṃ namaḥ śrī herukavajrāya</i> — and the scribe left the middle of the leaf to a painter."
+    },
+    "img2": {
+      "alt": "A folio of plain buff paper, seven lines of Sanskrit in black ink between double red rules",
+      "caption": "Inside, the leaves are laid out as palm leaves were: long and narrow, written across, the text framed by double red rules."
+    },
+    "img3": {
+      "alt": "A folio of yellow paper, seven lines of Sanskrit, the folio number written in the margins",
+      "caption": "Every other face is yellow. The folio number sits in both margins, in Newa numerals."
+    }
+  },
+  "note": {
+    "eyebrow": "Curatorial note",
+    "lede": "In the Kathmandu Valley, Buddhism in Sanskrit never stopped being practised. These manuscripts are its working library.",
+    "p1": "When Buddhism disappeared from northern India, the Newar communities of the Kathmandu Valley kept it, in Sanskrit, with its priests, its monasteries and its calendar of rites. Their manuscripts are not museum pieces: they were copied to be read aloud, recited and used, and they are still kept in family collections like the ones lent here.",
+    "p2": "In 2018 BDRC set up a scanning station at the Nagarjuna Institute of Buddhist Studies in Kathmandu, with the University of the West. The team chose some two hundred manuscripts that no one had yet studied or catalogued, photographed them on site with a digital camera, and sent the images to BDRC's archive. The manuscripts did not have to leave Nepal.",
+    "p3": "What came back is a picture of practice. Ritual manuals (<i>pūjāvidhi</i>) and stories (<i>kathā</i>, <i>avadāna</i>) make up nearly half of the collection, followed by hymns of praise (<i>stotra</i>); the great sūtras are there, but as a handful of copies among the books people used.",
+    "p4": "Most of the copies are in Newa script, the rest in Devanagari, and two in the ornate Rañjanā. Forty-one give a date, most of them in the Nepal Era, which starts in 879 CE: the oldest, NS 745, is 1624; the most recent were copied in 1980 and 1981, which is to say the tradition of copying never stopped either."
+  },
+  "credits": {
+    "collection": {
+      "label": "Collection",
+      "value": "Nepalese Sanskrit Manuscript Collection (bdr:PR1NEPAL00)"
+    },
+    "partners": {
+      "label": "Partners",
+      "value": "Nagarjuna Institute of Buddhist Studies, Kathmandu · University of the West"
+    },
+    "funding": {
+      "label": "Digitization funded by",
+      "value": "University of the West and Internet Archive"
+    },
+    "owners": {
+      "label": "Lent by",
+      "value": "Yagya Ratna Shakya (150 manuscripts), Kiran Shakya (28), and four other families"
+    },
+    "footnote": "Figures are counted over the 200 catalogue records. Text: first draft by BDRC, from its catalogue and its 2018 reports, to be reviewed by a specialist — in particular the reading of the paintings and drawings."
+  },
+  "genres": {
+    "kicker": "What the collection holds",
+    "title": "Books for doing, telling and praising",
+    "items": {
+      "pujavidhi": {
+        "name": "Pūjāvidhi",
+        "role": "Ritual manuals",
+        "note": "How to perform a worship: the offerings, the order, the words."
+      },
+      "katha": {
+        "name": "Kathā",
+        "role": "Stories",
+        "note": "Narratives told and read aloud, often attached to a vow or a festival."
+      },
+      "stotra": {
+        "name": "Stotra",
+        "role": "Hymns of praise",
+        "note": "Verses addressed to a buddha, a bodhisattva or a deity, for recitation."
+      },
+      "avadana": {
+        "name": "Avadāna",
+        "role": "Edifying tales",
+        "note": "Stories of deeds and their fruit, many set in past lives."
+      },
+      "sutra": {
+        "name": "Sūtra",
+        "role": "Discourses",
+        "note": "Among them two copies of the Kāraṇḍavyūha, the sūtra of Avalokiteśvara, from 1656 and 1699."
+      },
+      "jyotisa": {
+        "name": "Jyotiṣa",
+        "role": "Astrology",
+        "note": "Tables and reckonings to choose the right day for a rite."
+      },
+      "tantra": {
+        "name": "Tantra",
+        "role": "Tantric texts",
+        "note": "Esoteric scriptures, like the illuminated Saṃvarodaya above."
+      },
+      "dharani": {
+        "name": "Dhāraṇī",
+        "role": "Protective formulas",
+        "note": "Spells for protection and blessing, recited or worn."
+      },
+      "caryagita": {
+        "name": "Caryāgīta",
+        "role": "Tantric songs",
+        "note": "Songs sung by Newar Buddhist priests in ritual and dance."
+      }
+    },
+    "footnote": "Counted by the genre each catalogue record gives first; 12 records give none. Astrology and Jyotiṣa are counted together."
+  },
+  "plates": {
+    "kicker": "From the collection",
+    "title": "A selection of manuscripts",
+    "browse": "All 200 manuscripts →",
+    "items": {
+      "MW1NPL48": {
+        "alt": "A long leaf of yellow paper, eight lines of Newa script in black ink, folio marks in both margins",
+        "caption": "The <i>Svayambhū purāṇa</i>, the story of how the Kathmandu Valley came to be, in its book on the sacred bathing places (<i>tīrtha</i>), copied in NS 1058 (1937). It opens with a salutation to the Three Jewels."
+      },
+      "MW1NPL151": {
+        "alt": "A dark, dense leaf of Sanskrit in Newa script, nine lines across",
+        "caption": "The <i>Kāraṇḍavyūha</i>, the sūtra of Avalokiteśvara, the bodhisattva at the heart of Newar Buddhism. Dated NS 777: 1656."
+      },
+      "MW1NPL189": {
+        "alt": "Five lines of large, irregular Newa letters on a worn leaf",
+        "caption": "The oldest dated item, NS 745 (1624), is not scripture but a list kept by a <i>guthi</i> — one of the associations that fund and run a rite, here for Bungadyaḥ, the god whose chariot is pulled through Patan."
+      },
+      "MW1NPL187": {
+        "alt": "A small book cover of brown cloth printed with rows of flowers",
+        "caption": "<i>Cacā munā</i>, a book of <i>caryā</i> songs, sung by Newar Buddhist priests in ritual — in a binding of printed cloth."
+      },
+      "MW1NPL132": {
+        "alt": "An upright page of yellow paper written in the ornate Rañjanā script between red rules",
+        "caption": "The <i>Nāmasaṅgīti</i> in Rañjanā, the decorative script of Newar Buddhist books — one of only two in the collection, written upright like a modern booklet."
+      },
+      "MW1NPL77": {
+        "alt": "A white leaf with a pen sketch of a man in a hat, set in a cover of turquoise cloth printed with flowers",
+        "caption": "A collection of hymns. Someone drew a man in a hat inside its floral cloth cover."
+      },
+      "MW1NPL72": {
+        "alt": "A worn leaf with an ink drawing on a squared grid: a domed structure topped by a spire and parasol, lying on its side",
+        "caption": "Before the story, a drawing on a squared grid: it looks like a <i>caitya</i>, laid on its side across the leaf — dome, spire and parasol."
+      },
+      "MW1NPL86": {
+        "alt": "A leaf of large Newa letters with a small ink drawing of ritual emblems in the middle",
+        "caption": "A ritual manual, its first page opened around a small drawing of ritual emblems."
+      },
+      "MW1NPL199": {
+        "alt": "A title page reading Śrī lakṣacaitya vratakathā ślokaḥ in large black letters between red strokes",
+        "caption": "<i>Śrī lakṣacaitya vratakathā</i>: the story behind the vow of making a hundred thousand small <i>caitya</i>s, a Newar observance."
+      },
+      "MW1NPL60": {
+        "alt": "A leaf of Sanskrit with words and lines smeared with red powder",
+        "caption": "A manual of astrology (<i>jyotiṣa</i>), its lines marked in red."
+      },
+      "MW1NPL5": {
+        "alt": "A long leaf of neat Newa script on brown paper, folio number in both margins",
+        "caption": "The <i>Pañcarakṣā</i>, five protective scriptures, copied in NS 1101 — 1980 or 1981. The copying never stopped."
+      },
+      "MW1NPL108": {
+        "alt": "A bright red cloth wrapper with a title in black ink",
+        "caption": "<i>Sarvārtha siddhi</i>, kept in a red cloth wrapper with its title written across it."
+      },
+      "team": {
+        "alt": "Six people standing in a pink room in front of bookshelves",
+        "caption": "The team at the Nagarjuna Institute in 2018: Rashmi Shakya, Nabin Bajracharya (scanning technician), Milan Shakya (managing director of NIBS), Travis DeTour of BDRC, Miroj Shakya (director of NIBS) and Tejendra Shakya.",
+        "credit": "Photo BDRC, 2018"
+      }
+    }
+  },
+  "end": {
+    "title": "Read them in full",
+    "text": "Every manuscript of the collection is online, page by page, in the BDRC library.",
+    "open": "Open the collection"
+  }
+}

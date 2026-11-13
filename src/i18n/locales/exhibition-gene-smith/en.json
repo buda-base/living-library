@@ -1,0 +1,289 @@
+{
+  "hero": {
+    "alt": "A long page of cursive Tibetan script between two portraits of seated masters",
+    "kicker": "Online exhibition · Open now",
+    "standfirst": "E. Gene Smith (1936–2010) spent twenty years in Delhi helping Tibetans reprint their books. What he gathered — some ten thousand volumes — became the seed of BDRC."
+  },
+  "facts": {
+    "works": {
+      "value": "2,423",
+      "label": "Works in the collection"
+    },
+    "volumes": {
+      "value": "6,820",
+      "label": "Volumes to read online"
+    },
+    "library": {
+      "value": "≈10,000",
+      "label": "Volumes in Gene's library in 1999"
+    },
+    "years": {
+      "value": "1965–1987",
+      "label": "Gene's years in South Asia"
+    }
+  },
+  "sequence": {
+    "img1": {
+      "alt": "A loose leaf with a single line of title inside a frame painted yellow",
+      "caption": "One of the last books of Gene's library: a ritual for the seven Medicine Buddhas, a manuscript. Its title, in a frame of yellow."
+    },
+    "img2": {
+      "alt": "A loose leaf of Tibetan script inside a yellow frame, the first words in red",
+      "caption": "The first page, its opening words in red."
+    },
+    "img3": {
+      "alt": "A loose leaf of Tibetan script in black ink inside a yellow frame",
+      "caption": "Then the text, page after page — scanned in Boston in 2025, before the book went back to Asia."
+    }
+  },
+  "note": {
+    "eyebrow": "Curatorial note",
+    "lede": "Gene Smith was first of all a bibliophile. BDRC began as his library.",
+    "p1": "From 1965 to 1987 Gene Smith lived in Delhi, working for the Library of Congress, where he rose from local field staff to director of its New Delhi office. Through the PL-480 programme he helped curate and distribute more than six thousand volumes of Tibetan writings reprinted in India, Nepal, Sikkim and Bhutan, and wrote for many of them the English prefaces that scholars passed from hand to hand for decades.",
+    "p2": "By 1999, when he founded the Tibetan Buddhist Resource Center, his collection counted some ten thousand volumes: <i>a complete set of the PL-480 reprints of Tibetan materials … original manuscripts, blockprints, and photocopies of scarce Tibetan editions</i>, as one of the Center's first documents described it. He gave it all as the seed of the digital library.",
+    "p3": "This collection is what BDRC has kept of it online: 2,423 works in 6,820 volumes, from all the traditions of Tibetan Buddhism and from the arts and sciences, in manuscript, woodblock print, reprint and modern type.",
+    "p4": "The paper books themselves have gone back to Asia, as Gene wished. The last of them were scanned in 2025, before they left — see Returning the Trust."
+  },
+  "credits": {
+    "collection": {
+      "label": "Collection",
+      "value": "Gene Smith's Personal Collection (bdr:PR3KG13)"
+    },
+    "founder": {
+      "label": "Collected by",
+      "value": "E. Gene Smith (1936–2010), founder of TBRC, now BDRC"
+    },
+    "scanning": {
+      "label": "Scanned by",
+      "value": "TBRC and its partners; the last texts by Internet Archive at the Boston Public Library, 2025"
+    },
+    "sources": {
+      "label": "Further reading",
+      "value": "Kelsang Lhamo, The White Lotus Biography of Jamyang Gene Smith (2023) · Dafna Yachin and Arthur Fischman, Digital Dharma: Recovering Wisdom (2022) · Gene Smith, Among Tibetan Texts (2001)"
+    },
+    "footnote": "Figures are counted over the collection's 2,423 catalogue records; the history comes from the collection's description and BDRC's own reports. Text: first draft by BDRC — to be reviewed."
+  },
+  "plates": {
+    "kicker": "From the collection",
+    "title": "A selection",
+    "browse": "The whole collection →",
+    "items": {
+      "MW3KG393": {
+        "alt": "A title page printed in colour: a red panel with a line of gold script, inside a blue and white border, on an orange ground of scrolls",
+        "caption": "<i>Bstan pa bu gcig gi rgyud</i>, a modern edition, its title page printed in colour inside an ornate frame."
+      },
+      "frame": {
+        "alt": "A page of Tibetan script inside a border of rainbow bands, two words centred above",
+        "caption": "Inside, the same book sets its text between bands of colour, after the painted frames of older books."
+      },
+      "MW3KG421": {
+        "alt": "A loose leaf of large, bold Tibetan cursive script",
+        "caption": "Rites of Padmasambhava, <i>O rgyan pad+ma 'byung gnas kyi las tshogs</i>, in a bold cursive hand (<i>dbu med</i>)."
+      },
+      "MW3KG477": {
+        "alt": "A woodblock-printed title page, its line of text between two panels carved with endless knots",
+        "caption": "The title page of a woodblock print on the intermediate states, <i>Bar do spyi'i don … dran pa'i me long</i>, framed by carved endless knots."
+      },
+      "MW3KG492": {
+        "alt": "A leaf of Tibetan script inside a red frame, some lines covered over in dark red",
+        "caption": "A manuscript of <i>gcod</i> songs, <i>Gcod yul dpa' bo'i thol glu</i>, lines marked over in red by a later hand."
+      },
+      "MW3KG542": {
+        "alt": "A green cloth binder with a title in white capitals: SI TU'I BKA' CHEMS",
+        "caption": "The testament of Si tu Byang chub rgyal mtshan, in a photocopy made from the text kept in the palace at Gangtok, Sikkim."
+      }
+    }
+  },
+  "chaptersIndex": {
+    "first": {
+      "title": "The Collection",
+      "blurb": "What BDRC kept of Gene's library, and a selection."
+    }
+  },
+  "chaptersDoor": {
+    "kicker": "Continue",
+    "kickerMore": "Also in this exhibition",
+    "go": "Enter the chapter"
+  },
+  "chapters": {
+    "desk": {
+      "num": "Chapter II",
+      "blurb": "Delhi, the reprints, and the notebooks of a bibliophile.",
+      "hero": {
+        "alt": "A pink index card typed in English, a note on the lama Skyer-sgang-pa Chos-kyi-sengge",
+        "standfirst": "Diaries of research trips, bibliographic notes, typed cards on Tibetan masters: what Gene Smith wrote down as he read."
+      },
+      "facts": {
+        "pl480": {
+          "value": "6,000+",
+          "label": "Volumes Gene helped curate and distribute through PL-480"
+        },
+        "prefaces": {
+          "value": "116",
+          "label": "Reprints here with a preface in English"
+        },
+        "years": {
+          "value": "1965–1987",
+          "label": "In Delhi"
+        },
+        "notebooks": {
+          "value": "4",
+          "label": "Notebooks and card files, now online"
+        }
+      },
+      "sequence": {
+        "img1": {
+          "alt": "The paper label of a blue notebook, handwritten: København, Stockholm, Oslo",
+          "caption": "Gene Smith's diary of research trips. The label on its blue cover names the cities of one journey: København, Stockholm, Oslo."
+        },
+        "img2": {
+          "alt": "The top of a handwritten page headed August 16, Thursday, the start of a list of volumes and folio ranges",
+          "caption": "<i>August 16, Thursday.</i> A letter to write, then a list: <i>In Oslo there are the following Bon-po books</i> — fragments of a printed Bon Kangyur, volume by volume, folio by folio."
+        },
+        "img3": {
+          "alt": "Handwritten notes: a boxed reminder about Nebesky's doctoral thesis in Vienna, then numbered entries headed Prins Peter",
+          "caption": "Further on, a reminder boxed in ink — Nebesky's thesis on Tibetan books, Vienna, 1949; <i>Ask Trulkula about</i> a title — then, one by one, books of the Prince Peter collection, with their folios."
+        }
+      },
+      "essay": {
+        "lede": "He could point a scholar to the exact page of an obscure text — and then lend the book on the spot.",
+        "p1": "Gene Smith came to Delhi in 1965 for the Library of Congress. Through the PL-480 programme the Library acquired books published in South Asia, and Gene used it to put Tibetan literature back into circulation: lamas and scholars who had brought rare texts out of Tibet had them reprinted, and the Library bought and distributed the copies. Many thousands more were published by Tibetans alone.",
+        "p2": "For many of these reprints he wrote an English preface: who the author was, where the text came from, what it meant. Passed from researcher to researcher for decades, the prefaces were finally gathered as <i>Among Tibetan Texts</i> (2001). His notes show the same work in progress — lists of volumes and folios, cards on single masters, catalogues copied out.",
+        "p3": "His Tibetan biography tells how, in Sikkim, he studied the rare books of a nobleman, the Barmiok Athing, and typed out complete copies of rare catalogues — of the printeries of Zhol and Drepung, of the rare books listed by A khu Ching Shes rab rgya mtsho, of Sakya — then used them to go looking for the texts themselves."
+      },
+      "figure": {
+        "alt": "Gene Smith, smiling, holds up a dalmatian, another at his feet",
+        "caption": "Gene Smith with his dalmatians in India, 1970s.",
+        "credit": "Photo BDRC archive"
+      },
+      "objects": {
+        "title": "From Gene's desk",
+        "hint": "Notebooks and cards from the last books of his library, scanned in 2025",
+        "items": {
+          "MW3KG539": {
+            "name": "Bibliographic notes",
+            "meta": "Notes taken on research trips",
+            "alt": "A lined notebook page of handwritten notes, items circled in red"
+          },
+          "MW3KG541": {
+            "name": "Study notebooks",
+            "meta": "Typed transcriptions, names in red",
+            "alt": "A typed page of transliterated Tibetan, names in red"
+          },
+          "MW3KG590": {
+            "name": "Cards on Tibetan history",
+            "meta": "Typed cards, January 1963",
+            "alt": "A pink index card typed in English"
+          },
+          "MW3KG542": {
+            "name": "Si tu'i bka' chems",
+            "meta": "Photocopy from the palace at Gangtok",
+            "alt": "A photocopied loose leaf of Tibetan script"
+          },
+          "notebookCover": {
+            "name": "Study notebooks",
+            "meta": "The orange binder",
+            "alt": "An orange binder with a small blank label"
+          },
+          "tibetanCard": {
+            "name": "Cards on Tibetan history",
+            "meta": "A card in Tibetan",
+            "alt": "A card with lines of handwritten Tibetan"
+          }
+        }
+      }
+    },
+    "trust": {
+      "num": "Chapter III",
+      "blurb": "How the paper books went back to Asia — and the last 150 were scanned first.",
+      "hero": {
+        "alt": "Rows of Tibetan books wrapped in red, orange, yellow and blue cloth, labels tucked into the wrappings, on a table",
+        "standfirst": "Gene never wanted to be a permanent gatekeeper. In his will he left his Tibetan books to be returned to Tibetans in Asia — and BDRC has now returned them all."
+      },
+      "facts": {
+        "swun": {
+          "value": "≈6,000",
+          "label": "Volumes sent to Southwest University for Nationalities, Chengdu, 2012"
+        },
+        "canada": {
+          "value": "195",
+          "label": "Boxes given to a monastery in Canada, 2017"
+        },
+        "community": {
+          "value": "142",
+          "label": "Boxes given for a community library, 2025"
+        },
+        "last": {
+          "value": "150",
+          "label": "Last traditional texts, scanned, then returned in 2025"
+        }
+      },
+      "essay": {
+        "lede": "Digitize for global preservation; repatriate for local heritage.",
+        "p1": "In his 2006 will Gene Smith bequeathed his whole collection of Tibetan books to the scholar Alak Zenkar Rinpoche, for eventual return to Tibetans in Asia. After his death, BDRC placed the books where they could be used: most of the collection, some six thousand volumes, at the Southwest University for Nationalities in Chengdu in 2012; 195 boxes, among them the Pedurma edition of the Kangyur and Tengyur, at a monastery in Canada in 2017; 142 boxes of published books, in 2025, for a lama's community library.",
+        "p2": "In late 2024 Alak Zenkar Rinpoche's representatives asked for the last 150 traditional texts still in BDRC's office. Before they left, BDRC had them scanned in full colour by Internet Archive at the Boston Public Library — manuscripts, woodblock prints, and Gene's own notebooks among them. The last three volumes went back in December 2025.",
+        "p3": "BDRC no longer holds any of Gene's paper books. <i>The books have found their homes in libraries and monasteries; their digitized contents, however, now belong to the entire world.</i>"
+      },
+      "figure": {
+        "alt": "A long loose leaf held under the glass of a book scanner, its image on the screen behind",
+        "caption": "A page on the scanner at the Boston Public Library, 2025.",
+        "credit": "Photo BDRC"
+      },
+      "objects": {
+        "title": "The last books",
+        "hint": "Scanned in Boston in 2025, before their return",
+        "items": {
+          "MW3KG477": {
+            "name": "Bar do spyi'i don … dran pa'i me long",
+            "meta": "Woodblock print · on the intermediate states",
+            "alt": "A woodblock-printed page framed by carved endless knots"
+          },
+          "MW3KG427": {
+            "name": "Chos kyi gter mdzod chen po kun 'dus rig pa'i sgron me",
+            "meta": "Manuscript, cursive script",
+            "alt": "A page of cursive Tibetan script"
+          },
+          "MW3KG431": {
+            "name": "Bdud 'dul phur ba'i … nam mkha'i bla bre",
+            "meta": "Modern edition",
+            "alt": "A page of Tibetan script in a yellow border"
+          },
+          "MW3KG421": {
+            "name": "O rgyan pad+ma 'byung gnas kyi las tshogs",
+            "meta": "Manuscript, cursive script",
+            "alt": "A page of bold cursive Tibetan"
+          },
+          "MW3KG492": {
+            "name": "Gcod yul dpa' bo'i thol glu",
+            "meta": "Manuscript",
+            "alt": "A page of Tibetan script in a red frame"
+          },
+          "MW3KG366": {
+            "name": "Answers to the Karmapa Mi bskyod rdo rje's letter",
+            "meta": "Manuscript",
+            "alt": "A page of closely written Tibetan script"
+          }
+        }
+      },
+      "sequence": {
+        "img1": {
+          "alt": "A long loose leaf with a single line of title in the middle",
+          "caption": "One of the last books to go back: answers to the questions in a letter of the Eighth Karmapa, Mi bskyod rdo rje — a manuscript. Its title page."
+        },
+        "img2": {
+          "alt": "A page of Tibetan script in a ruled frame, the first words in red",
+          "caption": "The first page, its opening words in red."
+        },
+        "img3": {
+          "alt": "A page of closely written Tibetan script in a ruled frame",
+          "caption": "Then the text. Scanned in Boston in 2025, it went back to Asia with the others."
+        }
+      }
+    }
+  },
+  "end": {
+    "title": "Read them in full",
+    "text": "Every volume of the collection is online, page by page, in the BDRC library.",
+    "open": "Open the collection"
+  }
+}

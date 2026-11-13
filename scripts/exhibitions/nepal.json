@@ -1,0 +1,101 @@
+{
+  "comment": "Images of the Nepal exhibition (src/exhibition/collections.ts, slug nepal), downloaded by `node scripts/exh-assets.mjs nepal`. w = image instance, page = 1-based position in its volume.",
+  "images": [
+    {
+      "w": "W1NPL126",
+      "page": 1,
+      "file": "hero.jpg",
+      "width": 2400
+    },
+    {
+      "w": "W1NPL14",
+      "page": 1,
+      "file": "seq-1.jpg",
+      "width": 2000
+    },
+    {
+      "w": "W1NPL14",
+      "page": 3,
+      "file": "seq-2.jpg",
+      "width": 2000
+    },
+    {
+      "w": "W1NPL14",
+      "page": 4,
+      "file": "seq-3.jpg",
+      "width": 2000
+    },
+    {
+      "w": "W1NPL48",
+      "page": 1,
+      "file": "plate-01.jpg",
+      "width": 2000
+    },
+    {
+      "w": "W1NPL151",
+      "page": 2,
+      "file": "plate-02.jpg",
+      "width": 1200
+    },
+    {
+      "w": "W1NPL189",
+      "page": 3,
+      "file": "plate-03.jpg",
+      "width": 1200
+    },
+    {
+      "w": "W1NPL187",
+      "page": 1,
+      "file": "plate-04.jpg",
+      "width": 900
+    },
+    {
+      "w": "W1NPL132",
+      "page": 3,
+      "file": "plate-05.jpg",
+      "width": 900
+    },
+    {
+      "w": "W1NPL77",
+      "page": 1,
+      "file": "plate-06.jpg",
+      "width": 900
+    },
+    {
+      "w": "W1NPL72",
+      "page": 1,
+      "file": "plate-07.jpg",
+      "width": 1200
+    },
+    {
+      "w": "W1NPL86",
+      "page": 1,
+      "file": "plate-08.jpg",
+      "width": 1200
+    },
+    {
+      "w": "W1NPL199",
+      "page": 1,
+      "file": "plate-09.jpg",
+      "width": 1200
+    },
+    {
+      "w": "W1NPL60",
+      "page": 3,
+      "file": "plate-10.jpg",
+      "width": 1200
+    },
+    {
+      "w": "W1NPL108",
+      "page": 1,
+      "file": "plate-11.jpg",
+      "width": 1200
+    },
+    {
+      "w": "W1NPL5",
+      "page": 4,
+      "file": "plate-12.jpg",
+      "width": 1200
+    }
+  ]
+}

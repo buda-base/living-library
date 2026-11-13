@@ -1,0 +1,71 @@
+{
+  "comment": "Images of the Nāmasaṃgīti exhibition (slug namasamgiti), downloaded by `node scripts/exh-assets.mjs namasamgiti`. `iiif` = image service of a page, from scripts/exh-work.mjs (mockups/exhibitions/namasamgiti/editions.ndjson, works bdr:WA22003 and bdr:WA0RK0360) or from the volume image list (`mw` = the edition). The British Library (EAP676) manuscripts are not reproduced: their images may not be copied or redistributed.",
+  "images": [
+    {
+      "mw": "MW1PD96684_0002",
+      "iiif": "https://iiif.bdrc.io/bdr:I1PD106653::I1PD1066530004.jpg",
+      "file": "hero.jpg",
+      "width": 2400
+    },
+    {
+      "mw": "MW1NPL186",
+      "iiif": "https://iiif.bdrc.io/bdr:I1NPL186::I1NPL1860006.jpg",
+      "file": "slide.jpg",
+      "width": 1600
+    },
+    {
+      "mw": "MW1NLM1927",
+      "iiif": "https://iiif.bdrc.io/bdr:I1NLM1927_001::I1NLM1927_0010001.jpg",
+      "file": "seq-1.jpg",
+      "width": 2000
+    },
+    {
+      "mw": "MW1NLM1927",
+      "iiif": "https://iiif.bdrc.io/bdr:I1NLM1927_001::I1NLM1927_0010002.jpg",
+      "file": "seq-2.jpg",
+      "width": 2000
+    },
+    {
+      "mw": "MW1NLM1927",
+      "iiif": "https://iiif.bdrc.io/bdr:I1NLM1927_001::I1NLM1927_0010003.jpg",
+      "file": "seq-3.jpg",
+      "width": 2000
+    },
+    {
+      "mw": "MW1NPL186",
+      "iiif": "https://iiif.bdrc.io/bdr:I1NPL186::I1NPL1860006.jpg",
+      "file": "plate-01.jpg",
+      "width": 2000
+    },
+    {
+      "mw": "MW1NPL132",
+      "iiif": "https://iiif.bdrc.io/bdr:I1NPL132::I1NPL1320001.jpg",
+      "file": "plate-02.jpg",
+      "width": 1400
+    },
+    {
+      "mw": "MW1NPL30",
+      "iiif": "https://iiif.bdrc.io/bdr:I1NPL30::I1NPL300018.jpg",
+      "file": "plate-03.jpg",
+      "width": 2000
+    },
+    {
+      "mw": "MW4CZ7445_0349",
+      "iiif": "https://iiif.bdrc.io/bdr:I1KG9951::I1KG99510004.jpg",
+      "file": "plate-04.jpg",
+      "width": 2000
+    },
+    {
+      "mw": "MW1NLM2124",
+      "iiif": "https://iiif.bdrc.io/bdr:I1NLM2124_001::I1NLM2124_0010002.jpg",
+      "file": "plate-05.jpg",
+      "width": 2000
+    },
+    {
+      "mw": "MW3CN20612_0360",
+      "iiif": "https://iiif.bdrc.io/bdr:I3CN20690::I3CN206900004.jpg",
+      "file": "plate-06.jpg",
+      "width": 2000
+    }
+  ]
+}

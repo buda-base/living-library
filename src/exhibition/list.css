@@ -1,0 +1,165 @@
+/*
+ * /exhibitions: one full-width entry per exhibition, the whole entry a link.
+ * Sits inside .hub-page (gettingStarted/hub.css) like /publications.
+ */
+/* Credit line of the hero photo */
+.exh-list-page .hero-credit {
+  position: absolute;
+  z-index: 3;
+  left: 16px;
+  bottom: 10px;
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+}
+.exh-list-page main {
+  padding: 56px 0 96px;
+}
+/* hub.css sets its main .wrap in two text columns; this list is one entry per row */
+.exh-list-page main .wrap {
+  columns: auto;
+}
+.exh-list-page .exh-group + .exh-group {
+  margin-top: 72px;
+}
+.exh-list-page .group-intro {
+  max-width: 46em;
+  margin-bottom: 28px;
+}
+.exh-list-page .group-intro h2 {
+  margin: 0 0 10px;
+  font-family: var(--font-serif);
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 1.1;
+}
+.exh-list-page .group-intro p {
+  margin: 0;
+  font-size: 16.5px;
+  line-height: 1.6;
+  color: var(--hub-muted);
+}
+.exh-list-page .exh-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 26px;
+}
+.exh-list-page .exh-entry {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  min-height: 340px;
+  background: var(--hub-card);
+  border: 1px solid var(--hub-line);
+  border-radius: 2px;
+  overflow: hidden;
+  color: var(--color-ink-soft);
+  transition:
+    box-shadow 0.25s,
+    transform 0.25s,
+    border-color 0.25s;
+}
+.exh-list-page .exh-entry:hover {
+  color: var(--color-ink-soft);
+  transform: translateY(-2px);
+  box-shadow: 0 14px 34px rgba(42, 18, 8, 0.13);
+  border-color: rgba(139, 30, 43, 0.35);
+}
+.exh-list-page .pic {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  background: var(--hub-band);
+}
+.exh-list-page .pic img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1.2s;
+}
+.exh-list-page .exh-entry:hover .pic img {
+  transform: scale(1.04);
+}
+.exh-list-page .txt {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 40px 48px;
+}
+.exh-list-page .eyebrow {
+  display: block;
+  margin-bottom: 14px;
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--color-brand);
+}
+.exh-list-page .title {
+  display: block;
+  margin-bottom: 12px;
+  font-family: var(--font-serif);
+  font-size: 36px;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+.exh-list-page .lead {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 16.5px;
+  line-height: 1.55;
+  color: var(--hub-muted);
+}
+.exh-list-page .body {
+  display: block;
+  max-width: 46em;
+  font-size: 15.5px;
+  line-height: 1.65;
+  color: var(--hub-body);
+  text-wrap: pretty;
+}
+.exh-list-page .chapters {
+  display: block;
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--hub-line);
+  font-family: var(--font-serif);
+  font-size: 17px;
+  color: var(--color-ink-soft);
+}
+.exh-list-page .chapters .label {
+  margin-right: 12px;
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--hub-muted);
+}
+.exh-list-page .go {
+  display: inline-block;
+  margin-top: 22px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--color-brand);
+}
+
+@media (max-width: 860px) {
+  .exh-list-page .exh-entry {
+    grid-template-columns: 1fr;
+  }
+  .exh-list-page .pic {
+    height: 240px;
+  }
+  .exh-list-page .txt {
+    padding: 28px 24px 32px;
+  }
+  .exh-list-page .title {
+    font-size: 30px;
+  }
+}
