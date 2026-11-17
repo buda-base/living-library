@@ -6777,11 +6777,15 @@
       "auto": true
     },
     "translation:exhibitions.common.allStandfirst": {
-      "en": "901099be04",
+      "en": "3f5d200c1d",
+      "auto": true
+    },
+    "translation:exhibitions.common.allEyebrow": {
+      "en": "5723290f22",
       "auto": true
     },
     "translation:exhibitions.common.allHeroAlt": {
-      "en": "cd9ffc1335",
+      "en": "7bf097c9d8",
       "auto": true
     },
     "translation:exhibitions.common.chaptersLabel": {
@@ -9673,7 +9677,7 @@
       "auto": true
     },
     "translation:exhibitions.common.allHeroCredit": {
-      "en": "4011c53f52",
+      "en": "5d4e684adb",
       "auto": true
     },
     "translation:nav.exhibitions": {
@@ -16459,11 +16463,15 @@
       "auto": true
     },
     "translation:exhibitions.common.allStandfirst": {
-      "en": "901099be04",
+      "en": "3f5d200c1d",
+      "auto": true
+    },
+    "translation:exhibitions.common.allEyebrow": {
+      "en": "5723290f22",
       "auto": true
     },
     "translation:exhibitions.common.allHeroAlt": {
-      "en": "cd9ffc1335",
+      "en": "7bf097c9d8",
       "auto": true
     },
     "translation:exhibitions.common.chaptersLabel": {
@@ -19355,7 +19363,7 @@
       "auto": true
     },
     "translation:exhibitions.common.allHeroCredit": {
-      "en": "4011c53f52",
+      "en": "5d4e684adb",
       "auto": true
     },
     "translation:nav.exhibitions": {

@@ -26,15 +26,16 @@ export default function Exhibitions() {
             className="hero-img"
             role="img"
             aria-label={t("exhibitions.common.allHeroAlt")}
-            // BDRC's 25th anniversary at the Rubin Museum, New York; photo Filip Wolak (bdrc.io).
-            // Full width and still (no Ken Burns zoom), framed on the speaker.
-            style={{ backgroundImage: "url('/assets/exhibitions/rubin-25.jpg')", backgroundPosition: "center 25%", animation: "none" }}
+            // Tibetan Buddhist Shrine Room, Rubin Museum of Art, New York. Photo Scry Photo,
+            // CC BY-SA 4.0 (commons.wikimedia.org/wiki/File:Rubin_Museum_of_Art_-_2.jpg).
+            // The credit line is required by the licence.
+            style={{ backgroundImage: "url('/assets/exhibitions/rubin-shrine.jpg')", backgroundPosition: "center 40%" }}
           />
           <div className="hero-veil" />
           <span className="hero-credit">{t("exhibitions.common.allHeroCredit")}</span>
           <div className="hero-in">
             <div className="hero-txt">
-              <div className="eyebrow">{t("exhibitions.common.bandLabel")}</div>
+              <div className="eyebrow">{t("exhibitions.common.allEyebrow")}</div>
               <h1>{t("exhibitions.common.allTitle")}</h1>
               <p className="standfirst">{t("exhibitions.common.allStandfirst")}</p>
             </div>

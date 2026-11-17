@@ -396,7 +396,7 @@ export const EXHIBITIONS: CollectionExhibition[] = [
     // lists the editions; each count is the edition's number of volumes.
     slug: "chinese-canon",
     kind: "work",
-    collection: "/osearch/associated/WA0BC003",
+    collection: "/osearch/associated/WA0BC003/search",
     hero: "hero.jpg",
     slide: { file: "slide.jpg", position: "center center" },
     facts: ["editions", "span", "volumes", "first"],
@@ -436,7 +436,7 @@ export const EXHIBITIONS: CollectionExhibition[] = [
     // count is the number of images of the copy.
     slug: "bardo",
     kind: "work",
-    collection: "/osearch/associated/WA00EGS1017040",
+    collection: "/osearch/associated/WA00EGS1017040/search",
     hero: "hero.jpg",
     slide: { file: "slide.jpg", position: "center center" },
     facts: ["copies", "manuscripts", "places", "terton"],
@@ -472,7 +472,7 @@ export const EXHIBITIONS: CollectionExhibition[] = [
     slug: "diamond",
     kind: "work",
     hidden: true,
-    collection: "/osearch/associated/WA0RK0016",
+    collection: "/osearch/associated/WA0RK0016/search",
     hero: "hero.jpg",
     slide: { file: "slide.jpg", position: "center center" },
     facts: ["editions", "kangyurs", "mongolia", "span"],
@@ -515,7 +515,7 @@ export const EXHIBITIONS: CollectionExhibition[] = [
     slug: "lamrim",
     kind: "work",
     hidden: true,
-    collection: "/osearch/associated/WA466",
+    collection: "/osearch/associated/WA466/search",
     hero: "hero.jpg",
     slide: { file: "slide.jpg", position: "center center" },
     facts: ["editions", "earliest", "mongolian", "latest"],
@@ -559,7 +559,7 @@ export const EXHIBITIONS: CollectionExhibition[] = [
     slug: "bodhicaryavatara",
     kind: "work",
     hidden: true,
-    collection: "/osearch/associated/WA0RT3216",
+    collection: "/osearch/associated/WA0RT3216/search",
     hero: "hero.jpg",
     slide: { file: "slide.jpg", position: "center center" },
     facts: ["editions", "tengyurs", "mongolia", "chapters"],
@@ -606,7 +606,7 @@ export const EXHIBITIONS: CollectionExhibition[] = [
     // in scripts/exhibitions/vessantara.json.
     slug: "vessantara",
     kind: "work",
-    collection: "/osearch/associated/WA1FEMC050001",
+    collection: "/osearch/associated/WA1FEMC050001/search",
     hero: "hero.jpg",
     // A leaf of Khmer script, so the band shows the writing
     slide: { file: "slide.jpg", position: "center center" },
@@ -642,7 +642,7 @@ export const EXHIBITIONS: CollectionExhibition[] = [
     // in scripts/exhibitions/namasamgiti.json.
     slug: "namasamgiti",
     kind: "work",
-    collection: "/osearch/associated/WA0RK0360",
+    collection: "/osearch/associated/WA0RK0360/search",
     hero: "hero.jpg",
     // A page of Sanskrit in Newar script, so the band shows the writing
     slide: { file: "slide.jpg", position: "center center" },
@@ -684,7 +684,7 @@ export const EXHIBITIONS: CollectionExhibition[] = [
     // and its 25 instances. Objects in scripts/exhibitions/brgyad-stong.json.
     slug: "brgyad-stong",
     kind: "work",
-    collection: "/osearch/associated/WA1KG15578",
+    collection: "/osearch/associated/WA1KG15578/search",
     hero: "hero.jpg",
     slide: { file: "slide.jpg", position: "center center" },
     facts: ["editions", "manuscripts", "gold", "mongolia"],
