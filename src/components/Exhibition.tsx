@@ -6,12 +6,12 @@ import { LISTED_EXHIBITIONS, exhImg } from "../exhibition/collections";
 
 const SUBLINKS = [
   {
-    href: "/exhibition/pali",
+    href: "/exhibition/fpl/pali",
     titleKey: "exhibition.paliTitle",
     descKey: "exhibition.paliDesc",
   },
   {
-    href: "/exhibition/skilling",
+    href: "/exhibition/fpl/skilling",
     titleKey: "exhibition.skillingTitle",
     descKey: "exhibition.skillingDesc",
   },
@@ -74,7 +74,7 @@ export default function Exhibition() {
   const slides: Slide[] = [
     {
       key: "fpl",
-      href: "/exhibition",
+      href: "/exhibition/fpl",
       image: "/assets/exhibition.jpg",
       alt: "Conservator cleaning palm-leaf manuscripts by lamplight at the FPL office",
       credit: t("exhibition.credit"),

@@ -1,5 +1,6 @@
 import { useTranslation } from "react-i18next"
 import AppLink from "./AppLink"
+import { collectionPage } from "../lib/collectionPage"
 
 const FEATURE = {
   href: "/buda",
@@ -19,7 +20,8 @@ const SIDE = [
     titleKey: "curated.tibetanCanon",
   },
   {
-    href: "/show/bdr:PR1KDPP00",
+    // the Khmer exhibition, not the bare list (see lib/collectionPage)
+    href: collectionPage("PR1KDPP00"),
     image: "/assets/khmer.jpg",
     alt: "Wall of Thai Khoen manuscript bundles",
     titleKey: "curated.khmer",

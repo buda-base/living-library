@@ -16,6 +16,7 @@ import {
   type ExhT,
 } from "../exhibition/content"
 import {
+  AutoNotice,
   Crumbs as SharedCrumbs,
   Facts,
   HeroChevrons,
@@ -27,8 +28,9 @@ import useDocumentTitle from "../hooks/useDocumentTitle"
 import "../exhibition/exhibition.css"
 
 /*
- * The Fragile Palm Leaves exhibition: the entry page at /exhibition and its two
- * chapters at /exhibition/pali and /exhibition/skilling. Ported from
+ * The Fragile Palm Leaves exhibition: the entry page at /exhibition/fpl and its two
+ * chapters at /exhibition/fpl/pali and /exhibition/fpl/skilling (the old
+ * /exhibition, /exhibition/pali and /exhibition/skilling redirect there, see App.tsx). Ported from
  * mockups/FPL Exhibition mockup/; the copy and the object list live in
  * exhibition/content.tsx, the design in exhibition/exhibition.css.
  *
@@ -40,7 +42,7 @@ import "../exhibition/exhibition.css"
  * the chapter titles and the breadcrumb, which the landing page shares.
  */
 
-const EXH = "/exhibition"
+const EXH = "/exhibition/fpl"
 
 type Page = "entry" | "pali" | "skilling"
 
@@ -81,6 +83,7 @@ function Entry({ t }: { t: ExhT }) {
           <Facts facts={content.heroFacts} />
         </div>
       </section>
+      <AutoNotice />
 
       <OpeningSequence t={t} sequence={content.sequence} />
 
@@ -307,6 +310,7 @@ function Pali({ t }: { t: ExhT }) {
           </div>
         </div>
       </section>
+      <AutoNotice />
 
       <OpeningSequence t={t} sequence={content.sequence} />
 
@@ -426,6 +430,7 @@ function Skilling({ t }: { t: ExhT }) {
           <Facts facts={content.facts} />
         </div>
       </section>
+      <AutoNotice />
 
       <OpeningSequence t={t} sequence={content.sequence} />
 

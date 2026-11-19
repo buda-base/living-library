@@ -131,8 +131,8 @@ export default function Header() {
           <span className="hidden min-w-0 flex-1 truncate italic tracking-[0.04em] opacity-85 md:block">
             {t("header.announcement")}
           </span>
-          <div className="flex flex-shrink-0 items-center gap-4 max-md:w-full max-md:justify-between sm:gap-6">
-            <nav aria-label={t("header.sites")} className="flex items-center gap-4 sm:gap-5">
+          <div className="flex flex-shrink-0 items-center gap-[14px] max-md:ml-auto sm:gap-6">
+            <nav aria-label={t("header.sites")} className="flex items-center gap-[14px] sm:gap-5">
               {SITES.map((site) => (
                 <a
                   key={site.key}

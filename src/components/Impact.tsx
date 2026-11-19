@@ -37,7 +37,7 @@ export default function Impact() {
 
         {/* Donation & partnership box */}
         <div className="mt-4 flex max-w-[720px] flex-col items-center gap-5 rounded-[4px] border border-[rgba(229,168,50,0.25)] bg-[rgba(52,16,16,0.4)] px-10 py-8 text-center shadow-[0_12px_32px_rgba(0,0,0,0.15)]">
-          <p className="m-0 text-[17.5px] font-semibold leading-[1.5] text-cream">
+          <p className="m-0 whitespace-pre-line text-[17.5px] font-semibold leading-[1.5] text-cream">
             {t("impact.pitch")}
           </p>
           <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-4">

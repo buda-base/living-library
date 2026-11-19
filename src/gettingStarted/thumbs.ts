@@ -63,9 +63,6 @@ const THUMBS: Record<string, Thumb> = {
   "https://www.bdrc.io/blog/2017/04/26/announcing-the-sanskrit-and-chinese-buddhist-library-network": {
     src: `${WP}2020/01/Sanskrit-and-Chinese-Buddhist-Library-Network-.png`,
   },
-  "https://www.bdrc.io/blog/2017/11/17/meet-bdrcs-new-mobile-app-and-online-library-for-china": {
-    src: `${WP}2020/02/BDRC-Library-App.png`,
-  },
   "https://www.bdrc.io/blog/2018/02/12/the-gilt-manuscripts-of-the-fragile-palm-leaves-collection": {
     src: `${WP}2020/02/Folios-from-a-Kammavaca-manuscript.jpg`,
   },

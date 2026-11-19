@@ -99,8 +99,8 @@ export const entryContent = (t: ExhT) => ({
 
   chapters: [
     { num: "I", key: "making", href: "#chapter-1" },
-    { num: "II", key: "pali", href: "/exhibition/pali" },
-    { num: "III", key: "skilling", href: "/exhibition/skilling" },
+    { num: "II", key: "pali", href: "/exhibition/fpl/pali" },
+    { num: "III", key: "skilling", href: "/exhibition/fpl/skilling" },
   ].map(({ num, key, href }) => ({
     num,
     title: t(`entry.chapters.${key}.title`),

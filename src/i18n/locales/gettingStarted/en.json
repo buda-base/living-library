@@ -4,6 +4,7 @@
     "ctaBdrc": "Read on bdrc.io →",
     "ctaOrientation": "Orientation →",
     "ctaArchives": "Open in the archives →",
+    "ctaExhibition": "Visit the exhibition →",
     "guide": {
       "sidebar": "The sidebar and result cards are explained in <guide>Reading a BUDA results page</guide>.",
       "cards": "The cards and filters are explained in <guide>Reading a BUDA results page</guide>.",
@@ -562,10 +563,6 @@
     },
     "reading": {
       "intro": "How the Chinese collection came to be part of the archive.",
-      "china": {
-        "title": "An Online Library for China",
-        "body": "Built with Zhejiang University, for readers inside China."
-      },
       "programs": {
         "body": "The preservation and access work across every tradition."
       }
@@ -778,10 +775,7 @@
     "standfirst": "Texts carried into exile, reprinted so their transmission would not be broken, and shared with the world — the collection that seeded BDRC itself.",
     "cta": "Browse the collection",
     "find": {
-      "p1": "When Tibetans went into exile in 1959, among the things they carried were books: texts saved at great cost, often the only copies of their kind to leave Tibet. Many libraries inside Tibet did not survive the years that followed. In India, Nepal, Bhutan, and Sikkim, lamas and lay scholars set about reprinting what had been brought out, so that what had been rescued would not be lost a second time.",
-      "p2": "E. Gene Smith came to that effort already formed by the tradition it belonged to. In 1960 a Rockefeller-funded program brought Tibetan teachers to the University of Washington, among them the Sakya scholar and meditation master Deshung Rinpoche; Gene studied with him for four years and lived with the Sakya family for five. He went to India in 1965 to study with masters of every tradition, and in 1968 joined the Library of Congress field office in New Delhi.",
-      "p3": "There he was able to place the resources of a great library at the service of the community's work. Public Law 480 was an American food-aid law: countries bought surplus US grain in their own currency, and those funds returned to cultural and scientific programs in the same country. Gene used them to buy the volumes Tibetan publishers were bringing out. The arithmetic mattered more than it may sound. Purchasing fifteen or twenty copies at a fair price covered the cost of printing two hundred, so a publisher could give the rest to monasteries and practitioners, or sell them at cost and print again. Over more than two and a half decades the effort saw more than 8,000 volumes into print, spanning every school of Tibetan Buddhism and the wider fields of Tibetan learning, most of them opened by prefaces and tables of contents Gene wrote himself. Sets went to dozens of research libraries across North America and to monasteries, and for a generation they were the working foundation of Tibetan studies.",
-      "p4": "Gene understood himself as a temporary steward of what the community had entrusted to him, never as a collector. In 1999 he and a group of friends founded the organization that became BDRC, to digitize his library — by then the most comprehensive Tibetan library outside Asia — and give the texts away freely. Between 2009 and 2011 the physical volumes were scanned and shipped to Chengdu, where a library bearing his name opened in 2013. \"They came from Asia,\" he told friends, \"and Asia is where they belong.\" He died in December 2010, within hours of returning from another journey carrying the digital library across Asia. The scans gathered here are the seed from which the whole archive grew, and the work of completing the collection continues today."
+      "p1": "When Tibetans went into exile in 1959, they carried books with them, often the last copies of their kind. Over the following decades lamas and scholars in India, Nepal, Bhutan and Sikkim reprinted them. At the Library of Congress office in New Delhi, E. Gene Smith used Public Law 480 food-aid funds to buy copies for American libraries, which paid for each print run: thousands of volumes came out this way, across every school and field of Tibetan learning. Scanned, they became the seed of BDRC."
     },
     "why": {
       "body": "Come for the story, stay for the texts: the collection remains a remarkably broad library of Tibetan literature, and Gene's introductions, later gathered in <em>Among Tibetan Texts</em>, are classics of the field in their own right. Asked once how he had managed to gather so much of a scattered literature, he answered simply: \"Karma, I guess.\""
@@ -790,6 +784,25 @@
       "step1": "The collection filter is already applied; each result is one reprinted volume or work.",
       "step2": "These are <strong>twentieth-century reprints of much older works</strong>: publication dates reflect the reprinting, not the original composition.",
       "step3": "The Tradition and Genre filters work well here, since the collection deliberately spans every school."
+    },
+    "highlights": {
+      "title": "Highlights",
+      "terdzo": {
+        "title": "The Treasury of Rediscovered Teachings",
+        "body": "Jamgön Kongtrul's great collection of Nyingma treasure texts, reprinted at Paro in 111 volumes (1976–1980)."
+      },
+      "damngak": {
+        "title": "The Treasury of Instructions",
+        "body": "Kongtrul's anthology of the practice lineages of all the Tibetan traditions, published at Dilgo Khyentse Rinpoche's request (Paro, 1979–1981)."
+      },
+      "gyushi": {
+        "title": "The Four Tantras",
+        "body": "The root text of Tibetan medicine, reproduced from the 1888 blocks of Lhasa's Chakpori medical college (Leh, 1978)."
+      },
+      "tsangnyon": {
+        "title": "The Life of the Saint of Gtsang",
+        "body": "The biography of Tsangnyön Heruka, author of the Life of Milarepa, edited by Lokesh Chandra with a preface by Gene Smith (New Delhi, 1969)."
+      }
     },
     "deeper": {
       "trust": {
@@ -800,35 +813,9 @@
         "title": "All Collections",
         "body": "The other archives and projects, each with its own history."
       },
-      "tibetan": {
-        "body": "The full Tibetan collection this seed grew into."
-      }
-    },
-    "gene": {
-      "title": "More about Gene Smith",
-      "intro": "His life, his teachers, and the vision that became BDRC.",
-      "smith": {
-        "title": "E. Gene Smith",
-        "body": "A biography: Utah in 1936, through the years in India, to the founding of TBRC."
-      },
-      "remembering": {
-        "title": "Remembering Gene Smith",
-        "body": "BDRC on its founder and the vision the organization still works from."
-      },
-      "deshung": {
-        "title": "Deshung Rinpoche and Gene Smith",
-        "body": "Lama Migmar Tseten's recollections of the teacher and the student who shaped this work together."
-      },
-      "lotus": {
-        "title": "White Lotus",
-        "body": "The Tibetan-language biography of Jamyang Gene Smith, by BDRC senior librarian Kelsang Lhamo."
-      },
-      "personal": {
-        "title": "Gene's Personal Collection",
-        "body": "Digitizing the uncatalogued texts he kept on his own shelves."
-      },
-      "access": {
-        "body": "The guidelines for who may read what, first set out by Gene himself."
+      "exhibition": {
+        "title": "The Gene Smith Exhibition",
+        "body": "Online exhibition: the books Gene gathered, his notebooks, and how his library went home."
       }
     }
   },

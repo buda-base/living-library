@@ -9,7 +9,7 @@ import UnderConstruction from "./UnderConstruction"
 import useDocumentTitle from "../hooks/useDocumentTitle"
 import useAllExhibitions from "../hooks/useAllExhibitions"
 import { record } from "../exhibition/links"
-import { Crumbs, Facts, HeroChevrons, OpeningSequence, Rich } from "../exhibition/parts"
+import { AutoNotice, Crumbs, Facts, HeroChevrons, OpeningSequence, Rich } from "../exhibition/parts"
 import {
   exhImg,
   exhibitionBySlug,
@@ -143,6 +143,7 @@ function ChapterBody({ exh, chapter, t }: { exh: Exhibition; chapter: Chapter; t
           )}
         </div>
       </section>
+      <AutoNotice />
 
       {chapter.sequence && (
         <OpeningSequence
@@ -271,6 +272,7 @@ function Body({ exh, t }: { exh: Exhibition; t: T }) {
           />
         </div>
       </section>
+      <AutoNotice />
 
       <OpeningSequence
         imageLabel={(num) => tApp("exhibitions.common.image", { num })}

@@ -60,6 +60,8 @@ export type HubBlock =
   | { kind: "cards"; cards: HubCard[]; columns?: 6 }
   | { kind: "plates"; plates: HubPlate[] }
   | { kind: "table"; head: [string, string]; rows: [string, ReactNode][] }
+  /** A call to action of its own, e.g. "Browse the collection" under a grid of highlights. */
+  | { kind: "cta"; cta: HubCta }
 
 export type HubSection = { title: string; blocks: HubBlock[] }
 
@@ -896,7 +898,8 @@ const TRADITION_SANSKRIT: PageBuilder = (t) => ({
   description: t("traditionSanskrit.description"),
   eyebrow: t("common.eyebrow.traditions"),
   standfirst: t("traditionSanskrit.standfirst"),
-  hero: "/assets/lib-buda.jpg",
+  // An illuminated Newar folio in Sanskrit (the Nepal exhibition's hero); also the card thumbnail on the hub.
+  hero: "/assets/exhibitions/nepal/hero.jpg",
   ctas: [{ label: t("traditionSanskrit.cta"), href: "/tradition/sa/" }],
   sections: [
     {
@@ -994,7 +997,8 @@ const TRADITION_CHINESE: PageBuilder = (t) => ({
   description: t("traditionChinese.description"),
   eyebrow: t("common.eyebrow.traditions"),
   standfirst: t("traditionChinese.standfirst"),
-  hero: "/assets/lib-ocr.jpg",
+  // A scroll of the Chinese canon, so the page opens on Chinese script (the chinese-canon exhibition's hero).
+  hero: "/assets/exhibitions/chinese-canon/hero.jpg",
   ctas: [{ label: t("traditionChinese.cta"), href: "/tradition/zh/" }],
   sections: [
     {
@@ -1063,11 +1067,6 @@ const TRADITION_CHINESE: PageBuilder = (t) => ({
               title: t("common.card.network.title"),
               body: t("common.card.network.body"),
               href: "https://www.bdrc.io/blog/2017/04/26/announcing-the-sanskrit-and-chinese-buddhist-library-network",
-            },
-            {
-              title: t("traditionChinese.reading.china.title"),
-              body: t("traditionChinese.reading.china.body"),
-              href: "https://www.bdrc.io/blog/2017/11/17/meet-bdrcs-new-mobile-app-and-online-library-for-china",
             },
             {
               title: t("common.card.programs.title"),
@@ -1546,116 +1545,105 @@ const COLLECTIONS: PageBuilder = (t) => ({
   ],
 })
 
-const PL480: PageBuilder = (t) => ({
-  slug: "pl480",
-  title: t("pl480.title"),
-  description: t("pl480.description"),
-  eyebrow: t("common.eyebrow.catalog"),
-  standfirst: t("pl480.standfirst"),
-  hero: "/assets/support-bg.jpg",
-  ctas: [{ label: t("pl480.cta"), href: "/osearch/search?inCollection%5B0%5D=PR1PL480" }],
-  sections: [
-    {
-      title: t("common.section.find"),
-      blocks: [
-        {
-          kind: "prose",
-          children: [
-            <p key="1">{t("pl480.find.p1")}</p>,
-            <p key="2">{t("pl480.find.p2")}</p>,
-            <p key="3">{t("pl480.find.p3")}</p>,
-            <p key="4">{t("pl480.find.p4")}</p>,
-          ],
-        },
-      ],
-    },
-    {
-      title: t("common.section.why"),
-      blocks: [{ kind: "why", children: <p>{rich(t, "pl480.why.body")}</p> }],
-    },
-    {
-      title: t("common.section.arriveQuery"),
-      blocks: [
-        {
-          kind: "steps",
-          items: [
-            t("pl480.arrive.step1"),
-            rich(t, "pl480.arrive.step2"),
-            t("pl480.arrive.step3"),
-          ],
-          guide: readingGuide(t, "cards"),
-        },
-      ],
-    },
-    {
-      title: t("common.section.deeper"),
-      blocks: [
-        {
-          kind: "cards",
-          cards: [
-            {
-              title: t("pl480.deeper.trust.title"),
-              body: t("pl480.deeper.trust.body"),
-              href: "https://www.bdrc.io/blog/2026/02/05/returning-the-trust/",
-              primary: true,
-            },
-            {
-              title: t("pl480.deeper.collections.title"),
-              body: t("pl480.deeper.collections.body"),
-              href: `${GS}/collections`,
-            },
-            {
-              title: t("traditionTibetan.title"),
-              body: t("pl480.deeper.tibetan.body"),
-              href: `${GS}/tradition-tibetan`,
-            },
-          ],
-        },
-      ],
-    },
-    {
-      title: t("pl480.gene.title"),
-      blocks: [
-        { kind: "prose", children: <p>{t("pl480.gene.intro")}</p> },
-        {
-          kind: "cards",
-          cards: [
-            {
-              title: t("pl480.gene.smith.title"),
-              body: t("pl480.gene.smith.body"),
-              href: "https://www.bdrc.io/people/e-gene-smith",
-            },
-            {
-              title: t("pl480.gene.remembering.title"),
-              body: t("pl480.gene.remembering.body"),
-              href: "https://www.bdrc.io/blog/2023/12/15/remembering-bdrc-founder-gene-smith",
-            },
-            {
-              title: t("pl480.gene.deshung.title"),
-              body: t("pl480.gene.deshung.body"),
-              href: "https://www.bdrc.io/blog/2014/10/17/remembering-dezhung-rinpoche-and-gene-smith",
-            },
-            {
-              title: t("pl480.gene.lotus.title"),
-              body: t("pl480.gene.lotus.body"),
-              href: "https://www.bdrc.io/blog/2023/03/28/white-lotus-the-tibetan-biography-of-gene-smith",
-            },
-            {
-              title: t("pl480.gene.personal.title"),
-              body: t("pl480.gene.personal.body"),
-              href: "https://www.bdrc.io/blog/2025/05/09/bdrc-to-digitize-invaluable-tibetan-texts-from-gene-smiths-personal-collection",
-            },
-            {
-              title: t("common.card.access.title"),
-              body: t("pl480.gene.access.body"),
-              href: "https://www.bdrc.io/access-policies",
-            },
-          ],
-        },
-      ],
-    },
-  ],
-})
+/** A highlight picture of the PL480 page, cropped from the reprint's own scan. */
+const pl480Img = (file: string): Thumb => ({ src: `/assets/gettingStarted/pl480/${file}` })
+
+const PL480: PageBuilder = (t) => {
+  const browse = { label: t("pl480.cta"), href: "/osearch/search?inCollection%5B0%5D=PR1PL480" }
+  return {
+    slug: "pl480",
+    title: t("pl480.title"),
+    description: t("pl480.description"),
+    eyebrow: t("common.eyebrow.catalog"),
+    standfirst: t("pl480.standfirst"),
+    hero: "/assets/support-bg.jpg",
+    ctas: [browse],
+    sections: [
+      {
+        title: t("common.section.find"),
+        blocks: [{ kind: "prose", children: <p>{t("pl480.find.p1")}</p> }],
+      },
+      {
+        title: t("common.section.why"),
+        blocks: [{ kind: "why", children: <p>{rich(t, "pl480.why.body")}</p> }],
+      },
+      {
+        title: t("common.section.arriveQuery"),
+        blocks: [
+          {
+            kind: "steps",
+            items: [t("pl480.arrive.step1"), rich(t, "pl480.arrive.step2"), t("pl480.arrive.step3")],
+            guide: readingGuide(t, "cards"),
+          },
+        ],
+      },
+      {
+        // A few works across schools and fields, then the way into all of them.
+        // Pictures: bdr:W20578 p.8, W20877 p.9, W30134 p.3, W1KG9090 p.5 (iiif.bdrc.io).
+        title: t("pl480.highlights.title"),
+        blocks: [
+          {
+            kind: "cards",
+            cards: [
+              {
+                title: t("pl480.highlights.terdzo.title"),
+                body: t("pl480.highlights.terdzo.body"),
+                href: "/show/bdr:MW20578",
+                image: pl480Img("rinchen-terdzo.jpg"),
+              },
+              {
+                title: t("pl480.highlights.damngak.title"),
+                body: t("pl480.highlights.damngak.body"),
+                href: "/show/bdr:MW20877",
+                image: pl480Img("damngak-dzo.jpg"),
+              },
+              {
+                title: t("pl480.highlights.gyushi.title"),
+                body: t("pl480.highlights.gyushi.body"),
+                href: "/show/bdr:MW30134",
+                image: pl480Img("gyushi.jpg"),
+              },
+              {
+                title: t("pl480.highlights.tsangnyon.title"),
+                body: t("pl480.highlights.tsangnyon.body"),
+                href: "/show/bdr:MW1KG9090",
+                image: pl480Img("tsangnyon.jpg"),
+              },
+            ],
+          },
+          { kind: "cta", cta: browse },
+        ],
+      },
+      {
+        title: t("common.section.deeper"),
+        blocks: [
+          {
+            kind: "cards",
+            cards: [
+              {
+                title: t("pl480.deeper.trust.title"),
+                body: t("pl480.deeper.trust.body"),
+                href: "https://www.bdrc.io/blog/2026/02/05/returning-the-trust/",
+                primary: true,
+              },
+              {
+                title: t("pl480.deeper.exhibition.title"),
+                body: t("pl480.deeper.exhibition.body"),
+                href: "/exhibition/gene-smith",
+                image: { src: "/assets/exhibitions/gene-smith/hero.jpg" },
+              },
+              {
+                title: t("pl480.deeper.collections.title"),
+                body: t("pl480.deeper.collections.body"),
+                href: `${GS}/collections`,
+              },
+            ],
+          },
+        ],
+      },
+    ],
+  }
+}
 
 const PEOPLE: PageBuilder = (t) => ({
   slug: "people",

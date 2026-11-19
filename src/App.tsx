@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom"
+import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom"
 import Landing from "./pages/Landing"
 import UnderConstruction from "./pages/UnderConstruction"
 import GettingStarted from "./pages/GettingStarted"
@@ -22,9 +22,13 @@ export default function App() {
           <Route path="/reading" element={<UnderConstruction titleKey="nav.reading" />} />
           <Route path="/publications" element={<Publications />} />
           <Route path="/exhibitions" element={<Exhibitions />} />
-          <Route path="/exhibition" element={<Exhibition page="entry" />} />
-          <Route path="/exhibition/pali" element={<Exhibition page="pali" />} />
-          <Route path="/exhibition/skilling" element={<Exhibition page="skilling" />} />
+          <Route path="/exhibition/fpl" element={<Exhibition page="entry" />} />
+          <Route path="/exhibition/fpl/pali" element={<Exhibition page="pali" />} />
+          <Route path="/exhibition/fpl/skilling" element={<Exhibition page="skilling" />} />
+          {/* Fragile Palm Leaves' first addresses, before it moved under its slug like the others */}
+          <Route path="/exhibition" element={<Navigate to="/exhibition/fpl" replace />} />
+          <Route path="/exhibition/pali" element={<Navigate to="/exhibition/fpl/pali" replace />} />
+          <Route path="/exhibition/skilling" element={<Navigate to="/exhibition/fpl/skilling" replace />} />
           <Route path="/exhibition/:slug" element={<CollectionExhibition />} />
           <Route path="/exhibition/:slug/:chapter" element={<CollectionExhibition />} />
           <Route path="*" element={<UnderConstruction />} />

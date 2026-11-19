@@ -26,15 +26,15 @@ export default function useAllExhibitions(): ExhibitionSummary[] {
     {
       slug: "fpl",
       kind: "collection",
-      href: "/exhibition",
+      href: "/exhibition/fpl",
       image: "/assets/exhibition.jpg",
       eyebrow: t("exhibitions.fpl.eyebrow"),
       title: t("exhibition.title"),
       lead: t("exhibitions.fpl.lead"),
       body: t("exhibition.body"),
       chapters: [
-        { href: "/exhibition/pali", title: t("exhibition.paliTitle") },
-        { href: "/exhibition/skilling", title: t("exhibition.skillingTitle") },
+        { href: "/exhibition/fpl/pali", title: t("exhibition.paliTitle") },
+        { href: "/exhibition/fpl/skilling", title: t("exhibition.skillingTitle") },
       ],
     },
     ...LISTED_EXHIBITIONS.map((e) => ({

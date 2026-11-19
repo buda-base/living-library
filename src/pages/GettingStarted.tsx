@@ -29,7 +29,8 @@ import "../gettingStarted/hub.css"
 /** "Read on bdrc.io →" off site, "Orientation →" inside the set. */
 function defaultCta(t: HubT, href: string): string {
   if (/^https?:/i.test(href)) return t("common.ctaBdrc")
-  return href.startsWith(GS) ? t("common.ctaOrientation") : t("common.ctaArchives")
+  if (href.startsWith(GS)) return t("common.ctaOrientation")
+  return href.startsWith("/exhibition") ? t("common.ctaExhibition") : t("common.ctaArchives")
 }
 
 function Cta({ cta }: { cta: HubCta }) {
@@ -205,6 +206,8 @@ function Block({ block, ctas }: { block: HubBlock; ctas?: HubCta[] }) {
           ))}
         </div>
       )
+    case "cta":
+      return <Cta cta={block.cta} />
     case "table":
       return (
         <table>

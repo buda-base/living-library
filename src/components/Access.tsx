@@ -30,7 +30,7 @@ const FACETS: Facet[] = [
   {
     icon: "library_books",
     key: "collection",
-    href: "/osearch/search?inCollection%5B0%5D=PR1PL480",
+    href: "/osearch/search?type%5B0%5D=Collection",
   },
   { mask: "/assets/icons/person.svg", key: "people", href: "/osearch/search?type%5B0%5D=Person" },
   { mask: "/icons/search/place.svg", key: "place", href: "/osearch/search?type%5B0%5D=Place" },
