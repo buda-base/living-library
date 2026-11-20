@@ -73,11 +73,7 @@
       },
       "ocr": {
         "title": "OCR 与 AI 工具",
-        "subtitle": "跨数百万页检索"
-      },
-      "mobile": {
-        "title": "移动应用",
-        "subtitle": "口袋中的档案库"
+        "subtitle": "快速、精准、大批量的 OCR"
       },
       "recentAcquisitions": {
         "title": "最新入藏",
@@ -336,7 +332,7 @@
     "links": {
       "readingRoom": "阅览室",
       "apiDocs": "API 文档",
-      "librarian": "馆员资源",
+      "librarian": "咨询馆员",
       "etexts": "电子文本与 OCR",
       "ourStory": "我们的故事",
       "geneSmith": "Gene Smith 的遗产",

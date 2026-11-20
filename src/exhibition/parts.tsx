@@ -5,6 +5,7 @@ import AppLink from "../components/AppLink"
 import Icon from "../components/Icon"
 import { LISTED_EXHIBITIONS } from "./collections"
 import { record } from "./links"
+import { linkProps } from "../lib/links"
 
 /*
  * Pieces shared by the Fragile Palm Leaves pages (pages/Exhibition.tsx) and the
@@ -30,8 +31,13 @@ export type Sequence = {
  * A translated phrase with markup, from any namespace: <strong>, <em>, <i>,
  * <br/> work as they are, so the translator sees the whole sentence with its tags.
  */
-export function Rich({ t, k }: { t: TFunction<string>; k: string }) {
+/**
+ * A translated string with its inline markup. `links` adds tags of its own that wrap
+ * their text in a link, e.g. { geneBio: "https://…" } for "<geneBio>E. Gene Smith</geneBio>".
+ */
+export function Rich({ t, k, links }: { t: TFunction<string>; k: string; links?: Record<string, string> }) {
   const markup: Record<string, ReactElement> = { strong: <strong />, em: <em />, i: <i />, br: <br /> }
+  for (const [tag, href] of Object.entries(links ?? {})) markup[tag] = <a {...linkProps(href)} />
   return <Trans t={t} i18nKey={k} components={markup} />
 }
 

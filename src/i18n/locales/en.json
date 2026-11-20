@@ -65,8 +65,7 @@
       },
       "buda": { "title": "Explore BUDA 2.0", "subtitle": "The Buddhist Digital Archive" },
       "reading": { "title": "Reading Room", "subtitle": "Online Study Environment" },
-      "ocr": { "title": "OCR & AI Tools", "subtitle": "Search Across Millions of Pages" },
-      "mobile": { "title": "Mobile App", "subtitle": "The Archive in Your Pocket" },
+      "ocr": { "title": "OCR & AI Tools", "subtitle": "Fast, accurate OCR at scale" },
       "recentAcquisitions": {
         "title": "Recent acquisitions",
         "subtitle": "The Latest Additions to the Archive"
@@ -333,7 +332,7 @@
     "links": {
       "readingRoom": "Reading Room",
       "apiDocs": "API Documentation",
-      "librarian": "Librarian Resources",
+      "librarian": "Ask a librarian",
       "etexts": "E-Texts & OCR",
       "ourStory": "Our Story",
       "geneSmith": "The Gene Smith Legacy",

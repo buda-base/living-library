@@ -51,7 +51,7 @@
     },
     "founder": {
       "label": "Collected by",
-      "value": "E. Gene Smith (1936–2010), founder of TBRC, now BDRC"
+      "value": "<geneBio>E. Gene Smith</geneBio> (1936–2010), founder of TBRC, now BDRC"
     },
     "scanning": {
       "label": "Scanned by",

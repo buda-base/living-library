@@ -11,7 +11,8 @@ const CARDS = [
     icon: "menu_book",
     image: "/assets/lib-digital-dharma.webp",
     alt: "Gene Smith, founder of BDRC",
-    href: "https://www.bdrc.io/people/e-gene-smith/",
+    // his library's exhibition, which links his biography on bdrc.io
+    href: "/exhibition/gene-smith",
   },
   {
     key: "recentAcquisitions",
@@ -40,18 +41,17 @@ const CARDS = [
     icon: "smart_toy",
     image: "/assets/lib-ocr.jpg",
     alt: "Woodblock-printed mandala",
-    href: "https://github.com/buda-base/",
+    // BDRC's OCR service: upload scans, get the text back, fast and in bulk
+    href: "https://ocr.bdrc.io/uploads",
   },
-  {
-    key: "mobile",
-    icon: "install_mobile",
-    image: "/assets/lib-mobile.jpg",
-    alt: "Manuscript scanning station",
-    href: "#",
-  },
+  // The "Mobile App" card had nowhere to go (href "#", testers' feedback): removed
+  // until there is an app to point at.
 ]
 
 const GAP = 32 // matches gap-8
+// Four cards, all on screen at once from lg up: the arrows have nothing to scroll to
+// there, so they are off until the band holds more cards than it shows.
+const SHOW_ARROWS = false
 
 export default function Carousel() {
   const { t } = useTranslation()
@@ -88,6 +88,7 @@ export default function Carousel() {
           >
             {t("carousel.viewAll")}
           </a>
+          {SHOW_ARROWS && (
           <div className="flex gap-[10px]">
             <button
               type="button"
@@ -106,6 +107,7 @@ export default function Carousel() {
               <Icon name="arrow_forward" style={{ fontSize: 20 }} />
             </button>
           </div>
+          )}
         </div>
       </div>
 
@@ -120,7 +122,7 @@ export default function Carousel() {
           <a
             key={card.key}
             {...linkProps(card.href)}
-            className="group block flex-[0_0_348px] snap-start border border-[rgba(42,18,8,0.08)] bg-[#FFFEFA] no-underline transition-all duration-[400ms] ease-[cubic-bezier(0.25,1,0.5,1)] hover:-translate-y-1 hover:shadow-[0_18px_44px_rgba(42,18,8,0.14)]"
+            className="group block flex-[0_0_300px] lg:flex-[0_0_calc((100%-96px)/4)] snap-start border border-[rgba(42,18,8,0.08)] bg-[#FFFEFA] no-underline transition-all duration-[400ms] ease-[cubic-bezier(0.25,1,0.5,1)] hover:-translate-y-1 hover:shadow-[0_18px_44px_rgba(42,18,8,0.14)]"
           >
             <span className="relative block aspect-square overflow-hidden">
               <img

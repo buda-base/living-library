@@ -28,6 +28,10 @@ import "../exhibition/exhibition.css"
 
 type T = TFunction<string>
 
+/** Links the credits' text may carry, as tags (see Rich): Gene Smith's name opens his
+ *  biography on bdrc.io, from his library's exhibition. */
+const CREDIT_LINKS = { geneBio: "https://www.bdrc.io/people/e-gene-smith/" }
+
 const ROMAN = ["I", "II", "III", "IV", "V", "VI"]
 
 /**
@@ -307,7 +311,7 @@ function Body({ exh, t }: { exh: Exhibition; t: T }) {
             {exh.credits.map((key) => (
               <div key={key}>
                 <span className="label">{t(`credits.${key}.label`)}</span>
-                <span className="value">{t(`credits.${key}.value`)}</span>
+                <span className="value"><Rich t={t} k={`credits.${key}.value`} links={CREDIT_LINKS} /></span>
               </div>
             ))}
             <p className="footnote">{t("credits.footnote")}</p>
