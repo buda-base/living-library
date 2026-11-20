@@ -21,8 +21,7 @@
       "auto": true
     },
     "gettingStarted:common.guide.cards": {
-      "en": "d7e5fa8b68",
-      "auto": true
+      "en": "d7e5fa8b68"
     },
     "gettingStarted:common.guide.badges": {
       "en": "a1cb2622b4",
@@ -93,8 +92,7 @@
       "auto": true
     },
     "gettingStarted:common.card.pali.title": {
-      "en": "10e39c7140",
-      "auto": true
+      "en": "10e39c7140"
     },
     "gettingStarted:common.card.pali.body": {
       "en": "1c4f62f0d8",
@@ -301,8 +299,7 @@
       "auto": true
     },
     "gettingStarted:index.traditions.chinese.body": {
-      "en": "cfc841feab",
-      "auto": true
+      "en": "cfc841feab"
     },
     "gettingStarted:index.catalog.title": {
       "en": "f9d3730571",
@@ -365,8 +362,7 @@
       "auto": true
     },
     "gettingStarted:welcome.find.p2": {
-      "en": "5257965764",
-      "auto": true
+      "en": "5257965764"
     },
     "gettingStarted:welcome.why.body": {
       "en": "668462d62f",
@@ -381,12 +377,10 @@
       "auto": true
     },
     "gettingStarted:welcome.arrive.step2": {
-      "en": "88f948aafe",
-      "auto": true
+      "en": "88f948aafe"
     },
     "gettingStarted:welcome.arrive.step3": {
-      "en": "695a153080",
-      "auto": true
+      "en": "695a153080"
     },
     "gettingStarted:welcome.arrive.step4": {
       "en": "0494f3f4fa",
@@ -401,8 +395,7 @@
       "auto": true
     },
     "gettingStarted:welcome.deeper.chinese.body": {
-      "en": "4e2cdd5f60",
-      "auto": true
+      "en": "4e2cdd5f60"
     },
     "gettingStarted:welcome.deeper.search.body": {
       "en": "9ab3b348d6",
@@ -421,8 +414,7 @@
       "auto": true
     },
     "gettingStarted:welcome.about.intro": {
-      "en": "c737a49d2b",
-      "auto": true
+      "en": "c737a49d2b"
     },
     "gettingStarted:welcome.about.buda.title": {
       "en": "ef26845395",
@@ -473,16 +465,14 @@
       "auto": true
     },
     "gettingStarted:search.arrive.step1": {
-      "en": "c035c21539",
-      "auto": true
+      "en": "c035c21539"
     },
     "gettingStarted:search.arrive.step2": {
       "en": "7557bdc8a3",
       "auto": true
     },
     "gettingStarted:search.arrive.step3": {
-      "en": "d301acf498",
-      "auto": true
+      "en": "d301acf498"
     },
     "gettingStarted:search.deeper.etexts.body": {
       "en": "7e8c46129b",
@@ -509,16 +499,14 @@
       "auto": true
     },
     "gettingStarted:search.guide.filters.body": {
-      "en": "9437b40ac6",
-      "auto": true
+      "en": "9437b40ac6"
     },
     "gettingStarted:search.guide.workVersion.body": {
       "en": "c69615b94d",
       "auto": true
     },
     "gettingStarted:search.guide.tips.title": {
-      "en": "05d91e9895",
-      "auto": true
+      "en": "05d91e9895"
     },
     "gettingStarted:search.guide.tips.body": {
       "en": "fbaa6ffa5d",
@@ -529,8 +517,7 @@
       "auto": true
     },
     "gettingStarted:readingResults.description": {
-      "en": "878066bfb1",
-      "auto": true
+      "en": "878066bfb1"
     },
     "gettingStarted:readingResults.eyebrow": {
       "en": "f2b3a23c24",
@@ -541,16 +528,13 @@
       "auto": true
     },
     "gettingStarted:readingResults.cta": {
-      "en": "2bbed3a485",
-      "auto": true
+      "en": "2bbed3a485"
     },
     "gettingStarted:readingResults.sidebar.title": {
-      "en": "80f58230cc",
-      "auto": true
+      "en": "80f58230cc"
     },
     "gettingStarted:readingResults.sidebar.intro": {
-      "en": "e86bf3f110",
-      "auto": true
+      "en": "e86bf3f110"
     },
     "gettingStarted:readingResults.sidebar.item1": {
       "en": "df52172120",
@@ -657,8 +641,7 @@
       "auto": true
     },
     "gettingStarted:readingResults.guide.filters.body": {
-      "en": "a27e171da4",
-      "auto": true
+      "en": "a27e171da4"
     },
     "gettingStarted:readingResults.guide.sorting.title": {
       "en": "0bb20fe928",
@@ -697,8 +680,7 @@
       "auto": true
     },
     "gettingStarted:recentAcquisitions.find.p1": {
-      "en": "3812c45b7e",
-      "auto": true
+      "en": "3812c45b7e"
     },
     "gettingStarted:recentAcquisitions.find.p2": {
       "en": "73e2509f4c",
@@ -717,8 +699,7 @@
       "auto": true
     },
     "gettingStarted:recentAcquisitions.arrive.step3": {
-      "en": "759879509e",
-      "auto": true
+      "en": "759879509e"
     },
     "gettingStarted:recentAcquisitions.deeper.collections.body": {
       "en": "45667e54c6",
@@ -781,12 +762,10 @@
       "auto": true
     },
     "gettingStarted:traditionTibetan.arrive.step1": {
-      "en": "0160f78b76",
-      "auto": true
+      "en": "0160f78b76"
     },
     "gettingStarted:traditionTibetan.arrive.step2": {
-      "en": "8cda4224b5",
-      "auto": true
+      "en": "8cda4224b5"
     },
     "gettingStarted:traditionTibetan.arrive.step3": {
       "en": "0e89bd1886",
@@ -841,8 +820,7 @@
       "auto": true
     },
     "gettingStarted:traditionPali.title": {
-      "en": "8ee3ec8bde",
-      "auto": true
+      "en": "8ee3ec8bde"
     },
     "gettingStarted:traditionPali.description": {
       "en": "b9e09c9b4d",
@@ -857,24 +835,20 @@
       "auto": true
     },
     "gettingStarted:traditionPali.find.p1": {
-      "en": "82310984eb",
-      "auto": true
+      "en": "82310984eb"
     },
     "gettingStarted:traditionPali.find.p2": {
-      "en": "8e4e68397a",
-      "auto": true
+      "en": "8e4e68397a"
     },
     "gettingStarted:traditionPali.why.body": {
-      "en": "52c3e9b93f",
-      "auto": true
+      "en": "52c3e9b93f"
     },
     "gettingStarted:traditionPali.arrive.step1": {
       "en": "0118b0c334",
       "auto": true
     },
     "gettingStarted:traditionPali.arrive.step2": {
-      "en": "bc216c25d4",
-      "auto": true
+      "en": "bc216c25d4"
     },
     "gettingStarted:traditionPali.arrive.step3": {
       "en": "a3759741ec",
@@ -885,8 +859,7 @@
       "auto": true
     },
     "gettingStarted:traditionPali.deeper.recent.body": {
-      "en": "5544e860f8",
-      "auto": true
+      "en": "5544e860f8"
     },
     "gettingStarted:traditionPali.deeper.formats.body": {
       "en": "32c94fac40",
@@ -957,16 +930,13 @@
       "auto": true
     },
     "gettingStarted:traditionSanskrit.why.body": {
-      "en": "3b0b607bad",
-      "auto": true
+      "en": "3b0b607bad"
     },
     "gettingStarted:traditionSanskrit.arrive.step1": {
-      "en": "bd38f1072c",
-      "auto": true
+      "en": "bd38f1072c"
     },
     "gettingStarted:traditionSanskrit.arrive.step2": {
-      "en": "2c3bf978dd",
-      "auto": true
+      "en": "2c3bf978dd"
     },
     "gettingStarted:traditionSanskrit.arrive.step3": {
       "en": "ceef03e3be",
@@ -1005,20 +975,17 @@
       "auto": true
     },
     "gettingStarted:traditionSanskrit.reading.matho.body": {
-      "en": "fbd17d4e8f",
-      "auto": true
+      "en": "fbd17d4e8f"
     },
     "gettingStarted:traditionChinese.title": {
       "en": "f142067245",
       "auto": true
     },
     "gettingStarted:traditionChinese.description": {
-      "en": "c696e2fd68",
-      "auto": true
+      "en": "c696e2fd68"
     },
     "gettingStarted:traditionChinese.standfirst": {
-      "en": "00905cd979",
-      "auto": true
+      "en": "00905cd979"
     },
     "gettingStarted:traditionChinese.cta": {
       "en": "edbae1aa31",
@@ -1033,16 +1000,14 @@
       "auto": true
     },
     "gettingStarted:traditionChinese.why.body": {
-      "en": "30ab00400a",
-      "auto": true
+      "en": "30ab00400a"
     },
     "gettingStarted:traditionChinese.arrive.step1": {
       "en": "97b22eba36",
       "auto": true
     },
     "gettingStarted:traditionChinese.arrive.step2": {
-      "en": "33d7cdc1b3",
-      "auto": true
+      "en": "33d7cdc1b3"
     },
     "gettingStarted:traditionChinese.arrive.step3": {
       "en": "a4aa9deaa9",
@@ -1129,16 +1094,14 @@
       "auto": true
     },
     "gettingStarted:tibetanCanon.reading.ragya.title": {
-      "en": "71f97619dd",
-      "auto": true
+      "en": "71f97619dd"
     },
     "gettingStarted:tibetanCanon.reading.ragya.body": {
       "en": "e4fab6fad0",
       "auto": true
     },
     "gettingStarted:tibetanCanon.reading.woodblock.body": {
-      "en": "13505af9d8",
-      "auto": true
+      "en": "13505af9d8"
     },
     "gettingStarted:tibetanCanon.reading.rockhill.title": {
       "en": "bd6b5f3111",
@@ -1157,8 +1120,7 @@
       "auto": true
     },
     "gettingStarted:tibetanCanon.reading.vienna.title": {
-      "en": "58091c6dd1",
-      "auto": true
+      "en": "58091c6dd1"
     },
     "gettingStarted:tibetanCanon.reading.vienna.body": {
       "en": "69bfc5f038",
@@ -1189,8 +1151,7 @@
       "auto": true
     },
     "gettingStarted:schools.arriveSelected.step1": {
-      "en": "9826b79c30",
-      "auto": true
+      "en": "9826b79c30"
     },
     "gettingStarted:schools.arriveSelected.step2": {
       "en": "139193aee2",
@@ -1205,8 +1166,7 @@
       "auto": true
     },
     "gettingStarted:schools.choose.intro": {
-      "en": "9f9d315b3d",
-      "auto": true
+      "en": "9f9d315b3d"
     },
     "gettingStarted:schools.choose.bon.title": {
       "en": "b609fa1cf2",
@@ -1225,8 +1185,7 @@
       "auto": true
     },
     "gettingStarted:schools.choose.kagyu.body": {
-      "en": "3978efd245",
-      "auto": true
+      "en": "3978efd245"
     },
     "gettingStarted:schools.choose.sakya.body": {
       "en": "fb9c60314b",
@@ -1265,12 +1224,10 @@
       "auto": true
     },
     "gettingStarted:schools.arrive.step1": {
-      "en": "b265f3d335",
-      "auto": true
+      "en": "b265f3d335"
     },
     "gettingStarted:schools.arrive.step2": {
-      "en": "0104d3649c",
-      "auto": true
+      "en": "0104d3649c"
     },
     "gettingStarted:schools.arrive.step3": {
       "en": "41e824096c",
@@ -1345,8 +1302,7 @@
       "auto": true
     },
     "gettingStarted:collections.find.p1": {
-      "en": "2a483c2029",
-      "auto": true
+      "en": "2a483c2029"
     },
     "gettingStarted:collections.find.p2": {
       "en": "72a3f97c82",
@@ -1429,20 +1385,17 @@
       "auto": true
     },
     "gettingStarted:pl480.standfirst": {
-      "en": "380200b3b1",
-      "auto": true
+      "en": "380200b3b1"
     },
     "gettingStarted:pl480.cta": {
-      "en": "9a7c4b0c7c",
-      "auto": true
+      "en": "9a7c4b0c7c"
     },
     "gettingStarted:pl480.find.p1": {
       "en": "a683af8f90",
       "auto": true
     },
     "gettingStarted:pl480.arrive.step1": {
-      "en": "52062f8738",
-      "auto": true
+      "en": "52062f8738"
     },
     "gettingStarted:pl480.arrive.step2": {
       "en": "040fbc391f",
@@ -1597,8 +1550,7 @@
       "auto": true
     },
     "gettingStarted:places.arrive.step2": {
-      "en": "c259050eca",
-      "auto": true
+      "en": "c259050eca"
     },
     "gettingStarted:places.arrive.step3": {
       "en": "07f9ee6e25",
@@ -1621,8 +1573,7 @@
       "auto": true
     },
     "gettingStarted:places.reading.inner.title": {
-      "en": "23a025923e",
-      "auto": true
+      "en": "23a025923e"
     },
     "gettingStarted:places.reading.inner.body": {
       "en": "3fdd3d2bd6",
@@ -1677,8 +1628,7 @@
       "auto": true
     },
     "gettingStarted:topics.arrive.step3": {
-      "en": "df2602f703",
-      "auto": true
+      "en": "df2602f703"
     },
     "gettingStarted:topics.deeper.search.body": {
       "en": "d15936c390",
@@ -1773,12 +1723,10 @@
       "auto": true
     },
     "gettingStarted:formats.why.body": {
-      "en": "bc72d73012",
-      "auto": true
+      "en": "bc72d73012"
     },
     "gettingStarted:formats.arrive.step1": {
-      "en": "bbc9b13c10",
-      "auto": true
+      "en": "bbc9b13c10"
     },
     "gettingStarted:formats.arrive.step2": {
       "en": "c885cf7dbb",
@@ -1905,8 +1853,7 @@
       "auto": true
     },
     "gettingStarted:etexts.further.ai.body": {
-      "en": "f6da342f97",
-      "auto": true
+      "en": "f6da342f97"
     },
     "exhibition:common.documentTitle": {
       "en": "bf0639f4fc",
@@ -1945,40 +1892,33 @@
       "auto": true
     },
     "exhibition:common.photo2017": {
-      "en": "ef6431424e",
-      "auto": true
+      "en": "ef6431424e"
     },
     "exhibition:common.photo2018": {
-      "en": "0bc5d571ea",
-      "auto": true
+      "en": "0bc5d571ea"
     },
     "exhibition:common.teamAlt": {
-      "en": "b6e572f0b9",
-      "auto": true
+      "en": "b6e572f0b9"
     },
     "exhibition:common.scanningStationAlt": {
-      "en": "302d02f3a3",
-      "auto": true
+      "en": "302d02f3a3"
     },
     "exhibition:entry.hero.alt": {
       "en": "602a53acab",
       "auto": true
     },
     "exhibition:entry.hero.kicker": {
-      "en": "ccd67a190f",
-      "auto": true
+      "en": "ccd67a190f"
     },
     "exhibition:entry.hero.standfirst": {
-      "en": "d86f9a3e98",
-      "auto": true
+      "en": "d86f9a3e98"
     },
     "exhibition:entry.facts.online.value": {
       "en": "6863ded0ff",
       "auto": true
     },
     "exhibition:entry.facts.online.label": {
-      "en": "49bb85a03e",
-      "auto": true
+      "en": "49bb85a03e"
     },
     "exhibition:entry.facts.library.value": {
       "en": "5143e3a5c8",
@@ -1993,72 +1933,60 @@
       "auto": true
     },
     "exhibition:entry.facts.period.label": {
-      "en": "0901a9b733",
-      "auto": true
+      "en": "0901a9b733"
     },
     "exhibition:entry.facts.held.value": {
       "en": "c3af403256",
       "auto": true
     },
     "exhibition:entry.facts.held.label": {
-      "en": "6a494b98cd",
-      "auto": true
+      "en": "6a494b98cd"
     },
     "exhibition:entry.sequence.img1.alt": {
-      "en": "e2cc14e0ee",
-      "auto": true
+      "en": "e2cc14e0ee"
     },
     "exhibition:entry.sequence.img1.caption": {
-      "en": "7d2aa3d8d6",
-      "auto": true
+      "en": "7d2aa3d8d6"
     },
     "exhibition:entry.sequence.img2.alt": {
       "en": "1c34bbcb52",
       "auto": true
     },
     "exhibition:entry.sequence.img2.caption": {
-      "en": "11da38bd0b",
-      "auto": true
+      "en": "11da38bd0b"
     },
     "exhibition:entry.sequence.img3.alt": {
       "en": "1cc0d86e4e",
       "auto": true
     },
     "exhibition:entry.sequence.img3.caption": {
-      "en": "9fd72b1826",
-      "auto": true
+      "en": "9fd72b1826"
     },
     "exhibition:entry.sequence.img4.alt": {
       "en": "685a5efc66",
       "auto": true
     },
     "exhibition:entry.sequence.img4.caption": {
-      "en": "fcc9ca6af6",
-      "auto": true
+      "en": "fcc9ca6af6"
     },
     "exhibition:entry.note.eyebrow": {
       "en": "cc3af43d9f",
       "auto": true
     },
     "exhibition:entry.note.lede": {
-      "en": "a6a0e1c27a",
-      "auto": true
+      "en": "a6a0e1c27a"
     },
     "exhibition:entry.note.p1": {
-      "en": "8f42d90a0a",
-      "auto": true
+      "en": "8f42d90a0a"
     },
     "exhibition:entry.note.p2": {
-      "en": "4abf1e8861",
-      "auto": true
+      "en": "4abf1e8861"
     },
     "exhibition:entry.note.p3": {
-      "en": "7389adee38",
-      "auto": true
+      "en": "7389adee38"
     },
     "exhibition:entry.note.p4": {
-      "en": "fca05f5c29",
-      "auto": true
+      "en": "fca05f5c29"
     },
     "exhibition:entry.credits.collection.label": {
       "en": "30c54a96f8",
@@ -2081,8 +2009,7 @@
       "auto": true
     },
     "exhibition:entry.credits.funding.value": {
-      "en": "b7bc8dfb56",
-      "auto": true
+      "en": "b7bc8dfb56"
     },
     "exhibition:entry.credits.objects.label": {
       "en": "c7488c7d9e",
@@ -2093,8 +2020,7 @@
       "auto": true
     },
     "exhibition:entry.credits.footnote": {
-      "en": "7aded753e8",
-      "auto": true
+      "en": "7aded753e8"
     },
     "exhibition:entry.chapters.making.title": {
       "en": "3ff187e441",
@@ -2105,20 +2031,17 @@
       "auto": true
     },
     "exhibition:entry.chapters.pali.title": {
-      "en": "a452059e3a",
-      "auto": true
+      "en": "a452059e3a"
     },
     "exhibition:entry.chapters.pali.blurb": {
-      "en": "397a2e64fa",
-      "auto": true
+      "en": "397a2e64fa"
     },
     "exhibition:entry.chapters.skilling.title": {
       "en": "b2be77c8d4",
       "auto": true
     },
     "exhibition:entry.chapters.skilling.blurb": {
-      "en": "d08ec9a2c3",
-      "auto": true
+      "en": "d08ec9a2c3"
     },
     "exhibition:entry.making.eyebrow": {
       "en": "6aa70dea7c",
@@ -2129,8 +2052,7 @@
       "auto": true
     },
     "exhibition:entry.making.p1": {
-      "en": "9a8cecd80d",
-      "auto": true
+      "en": "9a8cecd80d"
     },
     "exhibition:entry.making.p2": {
       "en": "98bc2ad0b2",
@@ -2153,8 +2075,7 @@
       "auto": true
     },
     "exhibition:entry.making.materials.printedCotton": {
-      "en": "84b95b207e",
-      "auto": true
+      "en": "84b95b207e"
     },
     "exhibition:entry.making.materials.cottonRibbon": {
       "en": "3fbe366a4b",
@@ -2197,40 +2118,33 @@
       "auto": true
     },
     "exhibition:entry.closer.alt": {
-      "en": "8d3e4b6974",
-      "auto": true
+      "en": "8d3e4b6974"
     },
     "exhibition:entry.closer.hotspots.stringHole.title": {
-      "en": "d860df5cce",
-      "auto": true
+      "en": "d860df5cce"
     },
     "exhibition:entry.closer.hotspots.stringHole.text": {
-      "en": "5037aef116",
-      "auto": true
+      "en": "5037aef116"
     },
     "exhibition:entry.closer.hotspots.script.title": {
       "en": "01fb5de587",
       "auto": true
     },
     "exhibition:entry.closer.hotspots.script.text": {
-      "en": "201cfc09e2",
-      "auto": true
+      "en": "201cfc09e2"
     },
     "exhibition:entry.closer.hotspots.unwrittenEnd.title": {
       "en": "2aee2d8b11",
       "auto": true
     },
     "exhibition:entry.closer.hotspots.unwrittenEnd.text": {
-      "en": "850e731b5d",
-      "auto": true
+      "en": "850e731b5d"
     },
     "exhibition:entry.closer.hotspots.edge.title": {
-      "en": "f91168a124",
-      "auto": true
+      "en": "f91168a124"
     },
     "exhibition:entry.closer.hotspots.edge.text": {
-      "en": "a7de7cd2ba",
-      "auto": true
+      "en": "a7de7cd2ba"
     },
     "exhibition:entry.closer.button": {
       "en": "e81f4ba13a",
@@ -2257,8 +2171,7 @@
       "auto": true
     },
     "exhibition:entry.plates.plate1.caption": {
-      "en": "4f8c96e6cb",
-      "auto": true
+      "en": "4f8c96e6cb"
     },
     "exhibition:entry.plates.plate2.alt": {
       "en": "ad7ca52ee8",
@@ -2269,28 +2182,22 @@
       "auto": true
     },
     "exhibition:entry.plates.plate3.alt": {
-      "en": "9e4ae540ff",
-      "auto": true
+      "en": "9e4ae540ff"
     },
     "exhibition:entry.plates.plate3.caption": {
-      "en": "363ebb798e",
-      "auto": true
+      "en": "363ebb798e"
     },
     "exhibition:entry.plates.plate4.alt": {
-      "en": "38c3dbfa74",
-      "auto": true
+      "en": "38c3dbfa74"
     },
     "exhibition:entry.plates.plate4.caption": {
-      "en": "ec90f5570c",
-      "auto": true
+      "en": "ec90f5570c"
     },
     "exhibition:entry.plates.plate5.alt": {
-      "en": "924247f99b",
-      "auto": true
+      "en": "924247f99b"
     },
     "exhibition:entry.plates.plate5.caption": {
-      "en": "71529e494a",
-      "auto": true
+      "en": "71529e494a"
     },
     "exhibition:entry.plates.plate6.alt": {
       "en": "dffea924b6",
@@ -2301,12 +2208,10 @@
       "auto": true
     },
     "exhibition:entry.plates.plate7.alt": {
-      "en": "9bd74f04a4",
-      "auto": true
+      "en": "9bd74f04a4"
     },
     "exhibition:entry.plates.plate7.caption": {
-      "en": "35d7f696c0",
-      "auto": true
+      "en": "35d7f696c0"
     },
     "exhibition:entry.plates.plate8.alt": {
       "en": "a76a8f7369",
@@ -2393,16 +2298,13 @@
       "auto": true
     },
     "exhibition:pali.meta.titles.value": {
-      "en": "0d5739acff",
-      "auto": true
+      "en": "0d5739acff"
     },
     "exhibition:pali.meta.support.label": {
-      "en": "f32d5a3b17",
-      "auto": true
+      "en": "f32d5a3b17"
     },
     "exhibition:pali.meta.support.value": {
-      "en": "31607f5872",
-      "auto": true
+      "en": "31607f5872"
     },
     "exhibition:pali.meta.status.label": {
       "en": "9603121d12",
@@ -2425,24 +2327,19 @@
       "auto": true
     },
     "exhibition:pali.sequence.img2.caption": {
-      "en": "0d3c848861",
-      "auto": true
+      "en": "0d3c848861"
     },
     "exhibition:pali.sequence.img3.alt": {
-      "en": "cec002a9b0",
-      "auto": true
+      "en": "cec002a9b0"
     },
     "exhibition:pali.sequence.img3.caption": {
-      "en": "0b977b4195",
-      "auto": true
+      "en": "0b977b4195"
     },
     "exhibition:pali.sequence.img4.alt": {
-      "en": "389e505738",
-      "auto": true
+      "en": "389e505738"
     },
     "exhibition:pali.sequence.img4.caption": {
-      "en": "3115ba43f9",
-      "auto": true
+      "en": "3115ba43f9"
     },
     "exhibition:pali.sequence.img5.alt": {
       "en": "6e14a3a2b5",
@@ -2549,8 +2446,7 @@
       "auto": true
     },
     "exhibition:pali.genres.kammavaca.role": {
-      "en": "754a186d1d",
-      "auto": true
+      "en": "754a186d1d"
     },
     "exhibition:pali.genres.kammavaca.count": {
       "en": "39985df6f2",
@@ -2565,8 +2461,7 @@
       "auto": true
     },
     "exhibition:pali.objects.hint": {
-      "en": "87a6172d95",
-      "auto": true
+      "en": "87a6172d95"
     },
     "exhibition:pali.objects.patipath.alt": {
       "en": "0bd36912e7",
@@ -2621,8 +2516,7 @@
       "auto": true
     },
     "exhibition:pali.door.blurb": {
-      "en": "a7203402c6",
-      "auto": true
+      "en": "a7203402c6"
     },
     "exhibition:skilling.hero.alt": {
       "en": "f40216bf94",
@@ -2645,8 +2539,7 @@
       "auto": true
     },
     "exhibition:skilling.facts.online.label": {
-      "en": "49bb85a03e",
-      "auto": true
+      "en": "49bb85a03e"
     },
     "exhibition:skilling.facts.kept.value": {
       "en": "c3af403256",
@@ -2689,24 +2582,20 @@
       "auto": true
     },
     "exhibition:skilling.story.lede": {
-      "en": "5993517682",
-      "auto": true
+      "en": "5993517682"
     },
     "exhibition:skilling.story.p1": {
-      "en": "2f4b65485e",
-      "auto": true
+      "en": "2f4b65485e"
     },
     "exhibition:skilling.story.p2": {
       "en": "835b1910d4",
       "auto": true
     },
     "exhibition:skilling.story.p3": {
-      "en": "779f12b48f",
-      "auto": true
+      "en": "779f12b48f"
     },
     "exhibition:skilling.story.p4": {
-      "en": "28edbbe01b",
-      "auto": true
+      "en": "28edbbe01b"
     },
     "exhibition:skilling.timeline.kicker": {
       "en": "2b785b0c17",
@@ -2789,8 +2678,7 @@
       "auto": true
     },
     "exhibition:skilling.timeline.today.text": {
-      "en": "c252183947",
-      "auto": true
+      "en": "c252183947"
     },
     "exhibition:skilling.collection.teamTitle": {
       "en": "e01ffaf7ed",
@@ -2833,8 +2721,7 @@
       "auto": true
     },
     "exhibition:skilling.readOn.announcement.blurb": {
-      "en": "fd7618d7b4",
-      "auto": true
+      "en": "fd7618d7b4"
     },
     "exhibition:skilling.readOn.gilt.kicker": {
       "en": "f942203b3e",
@@ -2965,8 +2852,7 @@
       "auto": true
     },
     "translation:hero.quickLinksLabel": {
-      "en": "14bf298a8b",
-      "auto": true
+      "en": "14bf298a8b"
     },
     "translation:hero.traditions.tibetan": {
       "en": "8b6a4f79c6",
@@ -2993,8 +2879,7 @@
       "auto": true
     },
     "translation:mission.body": {
-      "en": "1ac8c1a8de",
-      "auto": true
+      "en": "1ac8c1a8de"
     },
     "translation:curated.eyebrow": {
       "en": "4827ea2271",
@@ -3033,8 +2918,7 @@
       "auto": true
     },
     "translation:carousel.subtitle": {
-      "en": "f0f88705c5",
-      "auto": true
+      "en": "f0f88705c5"
     },
     "translation:carousel.viewAll": {
       "en": "cf6bd9b20f",
@@ -3069,12 +2953,10 @@
       "auto": true
     },
     "translation:carousel.cards.reading.subtitle": {
-      "en": "7ac336b9a9",
-      "auto": true
+      "en": "7ac336b9a9"
     },
     "translation:carousel.cards.ocr.title": {
-      "en": "ce7c412e97",
-      "auto": true
+      "en": "ce7c412e97"
     },
     "translation:carousel.cards.ocr.subtitle": {
       "en": "bbfd8be0c9",
@@ -3105,8 +2987,7 @@
       "auto": true
     },
     "translation:access.subtitle": {
-      "en": "c99a1b1cc8",
-      "auto": true
+      "en": "c99a1b1cc8"
     },
     "translation:access.facets.tradition": {
       "en": "94cd71c046",
@@ -3133,20 +3014,17 @@
       "auto": true
     },
     "translation:exhibition.eyebrow": {
-      "en": "f81484ac4c",
-      "auto": true
+      "en": "f81484ac4c"
     },
     "translation:exhibition.title": {
-      "en": "b05c5201fe",
-      "auto": true
+      "en": "b05c5201fe"
     },
     "translation:exhibition.lead": {
       "en": "ae74d51430",
       "auto": true
     },
     "translation:exhibition.body": {
-      "en": "36e325ce3a",
-      "auto": true
+      "en": "36e325ce3a"
     },
     "translation:exhibition.cta": {
       "en": "ef9370e037",
@@ -3181,140 +3059,115 @@
       "auto": true
     },
     "translation:impact.subtitle": {
-      "en": "d827e8f627",
-      "auto": true
+      "en": "d827e8f627"
     },
     "translation:impact.pitch": {
       "en": "6abe822302",
       "auto": true
     },
     "translation:impact.donate": {
-      "en": "17587965e5",
-      "auto": true
+      "en": "17587965e5"
     },
     "translation:impact.share": {
       "en": "09ca55ca52",
       "auto": true
     },
     "translation:impact.partner": {
-      "en": "506de006b0",
-      "auto": true
+      "en": "506de006b0"
     },
     "translation:technology.eyebrow": {
-      "en": "6980635af9",
-      "auto": true
+      "en": "6980635af9"
     },
     "translation:technology.title": {
       "en": "6a2d88d17c",
       "auto": true
     },
     "translation:technology.subtitle": {
-      "en": "6c3840b911",
-      "auto": true
+      "en": "6c3840b911"
     },
     "translation:technology.readMore": {
-      "en": "ad086cf55b",
-      "auto": true
+      "en": "ad086cf55b"
     },
     "translation:technology.error": {
-      "en": "d291ecdc7f",
-      "auto": true
+      "en": "d291ecdc7f"
     },
     "translation:highlights.eyebrow": {
       "en": "8e6ec49a13",
       "auto": true
     },
     "translation:highlights.title": {
-      "en": "b7d90a3699",
-      "auto": true
+      "en": "b7d90a3699"
     },
     "translation:highlights.subtitle": {
-      "en": "dc7d286218",
-      "auto": true
+      "en": "dc7d286218"
     },
     "translation:highlights.viewAll": {
       "en": "931e1a4b15",
       "auto": true
     },
     "translation:highlights.readStory": {
-      "en": "9297ab4ca3",
-      "auto": true
+      "en": "9297ab4ca3"
     },
     "translation:highlights.error": {
-      "en": "848454827b",
-      "auto": true
+      "en": "848454827b"
     },
     "translation:news.eyebrow": {
-      "en": "4d8dc5fe41",
-      "auto": true
+      "en": "4d8dc5fe41"
     },
     "translation:news.title": {
-      "en": "e2f824b2a6",
-      "auto": true
+      "en": "e2f824b2a6"
     },
     "translation:news.subtitle": {
-      "en": "83ab892170",
-      "auto": true
+      "en": "83ab892170"
     },
     "translation:news.allNews": {
       "en": "43a0ac6879",
       "auto": true
     },
     "translation:news.error": {
-      "en": "e43ec356c2",
-      "auto": true
+      "en": "e43ec356c2"
     },
     "translation:news.errorLink": {
-      "en": "042c76c1ea",
-      "auto": true
+      "en": "042c76c1ea"
     },
     "translation:support.eyebrow": {
-      "en": "431c141a58",
-      "auto": true
+      "en": "431c141a58"
     },
     "translation:support.title": {
-      "en": "d70e752968",
-      "auto": true
+      "en": "d70e752968"
     },
     "translation:support.body": {
-      "en": "f4625bf94b",
-      "auto": true
+      "en": "f4625bf94b"
     },
     "translation:support.donate": {
-      "en": "17587965e5",
-      "auto": true
+      "en": "17587965e5"
     },
     "translation:support.otherWays": {
-      "en": "5ef1ecfd45",
-      "auto": true
+      "en": "5ef1ecfd45"
     },
     "translation:support.newsletterTitle": {
       "en": "925338de78",
       "auto": true
     },
     "translation:support.newsletterDesc": {
-      "en": "4f5584fecd",
-      "auto": true
+      "en": "4f5584fecd"
     },
     "translation:support.emailPlaceholder": {
       "en": "e1b1790da9",
       "auto": true
     },
     "translation:support.subscribe": {
-      "en": "d6981f7476",
-      "auto": true
+      "en": "d6981f7476"
     },
     "translation:footer.description": {
-      "en": "e22b91e697",
-      "auto": true
+      "en": "e22b91e697"
     },
     "translation:footer.shareAria": {
       "en": "00b7051632",
       "auto": true
     },
     "translation:footer.emailAria": {
-      "en": "54cbe04b36",
-      "auto": true
+      "en": "54cbe04b36"
     },
     "translation:footer.columns.resources": {
       "en": "87df60de33",
@@ -3341,32 +3194,26 @@
       "auto": true
     },
     "translation:footer.links.etexts": {
-      "en": "d6975ab32e",
-      "auto": true
+      "en": "d6975ab32e"
     },
     "translation:footer.links.ourStory": {
       "en": "c8927cf4e8",
       "auto": true
     },
     "translation:footer.links.geneSmith": {
-      "en": "4e2dcd282c",
-      "auto": true
+      "en": "4e2dcd282c"
     },
     "translation:footer.links.whoWeAre": {
-      "en": "cdab446359",
-      "auto": true
+      "en": "cdab446359"
     },
     "translation:footer.links.contact": {
-      "en": "9ad0ccff7c",
-      "auto": true
+      "en": "9ad0ccff7c"
     },
     "translation:footer.links.privacy": {
-      "en": "9db108ba6b",
-      "auto": true
+      "en": "9db108ba6b"
     },
     "translation:footer.links.terms": {
-      "en": "39ca8caa3d",
-      "auto": true
+      "en": "39ca8caa3d"
     },
     "translation:footer.links.cookies": {
       "en": "b93fbde17c",
@@ -3405,16 +3252,14 @@
       "auto": true
     },
     "translation:consent.banner": {
-      "en": "5eadff3e90",
-      "auto": true
+      "en": "5eadff3e90"
     },
     "translation:consent.manage": {
       "en": "bf58d17e56",
       "auto": true
     },
     "translation:consent.reject": {
-      "en": "2b03b59293",
-      "auto": true
+      "en": "2b03b59293"
     },
     "translation:consent.acceptAll": {
       "en": "821d1f7909",
@@ -3425,24 +3270,20 @@
       "auto": true
     },
     "translation:consent.necessary": {
-      "en": "7fd078ae9a",
-      "auto": true
+      "en": "7fd078ae9a"
     },
     "translation:consent.necessaryDesc": {
-      "en": "782ba80c28",
-      "auto": true
+      "en": "782ba80c28"
     },
     "translation:consent.analytics": {
       "en": "25bc962957",
       "auto": true
     },
     "translation:consent.analyticsDesc": {
-      "en": "83b6c489fe",
-      "auto": true
+      "en": "83b6c489fe"
     },
     "translation:consent.rejectAll": {
-      "en": "35c291a4ab",
-      "auto": true
+      "en": "35c291a4ab"
     },
     "translation:consent.save": {
       "en": "956fa7c245",
@@ -3453,24 +3294,19 @@
       "auto": true
     },
     "translation:construction.title": {
-      "en": "da1dee2597",
-      "auto": true
+      "en": "da1dee2597"
     },
     "translation:construction.body": {
-      "en": "0e8d9406fa",
-      "auto": true
+      "en": "0e8d9406fa"
     },
     "translation:construction.back": {
-      "en": "34ac37f56e",
-      "auto": true
+      "en": "34ac37f56e"
     },
     "translation:versionUpdate.message": {
-      "en": "50e20fc552",
-      "auto": true
+      "en": "50e20fc552"
     },
     "translation:versionUpdate.action": {
-      "en": "56e3badc4e",
-      "auto": true
+      "en": "56e3badc4e"
     },
     "translation:exhibitions.common.bandLabel": {
       "en": "22867cbab3",
@@ -9657,8 +9493,7 @@
       "auto": true
     },
     "gettingStarted:pl480.arrive.step3": {
-      "en": "a6ce516a17",
-      "auto": true
+      "en": "a6ce516a17"
     }
   },
   "zh": {
