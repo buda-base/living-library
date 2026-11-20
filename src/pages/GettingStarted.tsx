@@ -76,20 +76,36 @@ function Card({ card }: { card: HubCard }) {
   const title = <span className="card-title">{card.title}</span>
   const body = <p>{card.body}</p>
 
-  // The school capsules are not links: they carry a Works / Teachers pair.
+  // The school capsules are not links: they carry a Works / Teachers pair. So do the
+  // collections of the collections page (the collection in BUDA, then its exhibition),
+  // which keep their picture above.
   if (!card.href) {
+    const links = card.links && (
+      <span className="links">
+        {card.links.map((link) => (
+          <a key={link.href} {...linkProps(link.href)}>
+            {link.label}
+          </a>
+        ))}
+      </span>
+    )
     return (
       <div className={className}>
-        {title}
-        {body}
-        {card.links && (
-          <span className="links">
-            {card.links.map((link) => (
-              <a key={link.href} {...linkProps(link.href)}>
-                {link.label}
-              </a>
-            ))}
-          </span>
+        {image ? (
+          <>
+            {thumb}
+            <span className="body">
+              {title}
+              {body}
+              {links}
+            </span>
+          </>
+        ) : (
+          <>
+            {title}
+            {body}
+            {links}
+          </>
         )}
       </div>
     )

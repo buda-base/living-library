@@ -5,6 +5,7 @@ import type { ReactElement, ReactNode } from "react"
 import type { TFunction } from "i18next"
 import { Trans } from "react-i18next"
 import type { Thumb } from "./thumbs"
+import { collectionPage } from "../lib/collectionPage"
 
 /*
  * Content of the "Getting started" orientation pages, ported from the
@@ -1433,6 +1434,25 @@ const SCHOOLS: PageBuilder = (t) => ({
   ],
 })
 
+/** The largest collections, for the collections page: [i18n key, collection, picture]. */
+const BIG_COLLECTIONS: [string, string, string][] = [
+  ["khmer", "PR1KDPP00", "/assets/exhibitions/khmer/hero.jpg"],
+  ["fpl", "PR1FPL01", "/assets/fpl/hero-wrapper.jpg"],
+  ["nlm", "PR1NLM00", "/assets/exhibitions/mongolia/hero.jpg"],
+  ["acip", "PR1ER12", "/assets/gettingStarted/collections/acip.jpg"],
+  ["geneSmith", "PR3KG13", "/assets/exhibitions/gene-smith/hero.jpg"],
+  ["pl480", "PR1PL480", "/assets/gettingStarted/pl480/rinchen-terdzo.jpg"],
+  ["leiden", "PR0LULDC001", "/assets/gettingStarted/collections/leiden.jpg"],
+  ["eap1490", "PR1ER2", "/assets/gettingStarted/collections/eap1490.jpg"],
+  ["eap1150", "PR1EAP1150", "/assets/gettingStarted/collections/eap1150.jpg"],
+  ["nechu", "PR1NCLK", "/assets/gettingStarted/collections/nechu.jpg"],
+  ["ltwa", "PR1LTWA00", "/assets/gettingStarted/collections/ltwa.jpg"],
+  ["eap676", "PR0EAP676", "/assets/gettingStarted/collections/eap676.jpg"],
+  ["nepal", "PR1NEPAL00", "/assets/exhibitions/nepal/hero.jpg"],
+  ["cudl", "PR0CDL01", "/assets/gettingStarted/collections/cudl.jpg"],
+  ["ngmpp", "PR1NGMPP00", "/assets/gettingStarted/collections/ngmpp.jpg"],
+]
+
 const COLLECTIONS: PageBuilder = (t) => ({
   slug: "collections",
   title: t("collections.title"),
@@ -1442,6 +1462,35 @@ const COLLECTIONS: PageBuilder = (t) => ({
   hero: "/assets/khmer.jpg",
   ctas: [{ label: t("collections.cta"), href: "/osearch/search?type%5B0%5D=Collection" }],
   sections: [
+    {
+      // Élie's feedback: "most big collections should be there", and what the page
+      // offers should be plain from its content. The ten collections with the most
+      // texts (instances) in the search index, largest first (the first fifteen; the TBRC Core Text batches left out), as of November 2026.
+      // Each card links the collection in BUDA first, then its exhibition or guide
+      // when there is one (lib/collectionPage).
+      title: t("collections.big.title"),
+      blocks: [
+        { kind: "prose", children: <p>{t("collections.big.intro")}</p> },
+        {
+          kind: "cards",
+          cards: BIG_COLLECTIONS.map(([key, pr, src]) => {
+            const record = `/show/bdr:${pr}`
+            const page = collectionPage(pr)
+            return {
+              title: t(`collections.big.items.${key}.title`),
+              body: t(`collections.big.items.${key}.body`),
+              image: { src },
+              links: [
+                { label: t("common.ctaArchives"), href: record },
+                ...(page === record
+                  ? []
+                  : [{ label: t(page.startsWith(GS) ? "collections.big.seeOrientation" : "common.ctaExhibition"), href: page }]),
+              ],
+            }
+          }),
+        },
+      ],
+    },
     {
       title: t("common.section.find"),
       blocks: [

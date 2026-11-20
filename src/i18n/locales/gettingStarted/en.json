@@ -721,6 +721,73 @@
     "description": "The archive by provenance: bodies of texts that entered BDRC together.",
     "standfirst": "The archive by provenance: bodies of texts that entered BDRC together, each carrying its own history of survival.",
     "cta": "Browse all collections",
+    "big": {
+      "title": "The largest collections",
+      "intro": "The fifteen collections with the most texts in the library. Each opens in the archives, and some have an exhibition or a guide of their own.",
+      "seeOrientation": "See the orientation page →",
+      "items": {
+        "khmer": {
+          "title": "Khmer Manuscript Heritage Project",
+          "body": "14,000+ texts. Palm-leaf and paper manuscripts from Cambodia’s monasteries, in Khmer and Pali."
+        },
+        "fpl": {
+          "title": "Fragile Palm Leaves",
+          "body": "10,000+ texts. Burmese-style palm-leaf bundles in Pali, catalogued in Nonthaburi, Thailand."
+        },
+        "nlm": {
+          "title": "National Library of Mongolia",
+          "body": "10,000+ texts. Tibetan and Mongolian books held at the National Library in Ulaanbaatar."
+        },
+        "acip": {
+          "title": "ACIP Collection",
+          "body": "2,400+ texts from the Asian Classics Input Project."
+        },
+        "geneSmith": {
+          "title": "Gene Smith’s Personal Collection",
+          "body": "2,400+ texts. The working library of E. Gene Smith, who founded BDRC."
+        },
+        "pl480": {
+          "title": "PL480 Collection",
+          "body": "1,600+ texts. Tibetan books reprinted in India, Nepal and Bhutan from the 1960s and bought for American libraries."
+        },
+        "leiden": {
+          "title": "Leiden University Library",
+          "body": "1,400+ texts. Tibetan block prints and manuscripts held at Leiden."
+        },
+        "eap1490": {
+          "title": "Mongolian authors at the National Library of Mongolia",
+          "body": "500 texts by Mongolian authors, digitized with the British Library’s Endangered Archives Programme (EAP1490)."
+        },
+        "eap1150": {
+          "title": "British Library EAP 1150",
+          "body": "290+ palm-leaf manuscripts digitized by the Fragile Palm Leaves project with the Endangered Archives Programme."
+        },
+        "nechu": {
+          "title": "Texts from the Nechu Lhakhang",
+          "body": "260+ texts from the Nechu Lhakhang."
+        },
+        "ltwa": {
+          "title": "Library of Tibetan Works and Archives",
+          "body": "260+ texts from the LTWA in Dharamsala."
+        },
+        "eap676": {
+          "title": "Newar Sanskrit manuscripts (EAP 676)",
+          "body": "230+ Sanskrit Buddhist manuscripts from Nepal, digitized with the Endangered Archives Programme."
+        },
+        "nepal": {
+          "title": "Nepalese Sanskrit Manuscripts",
+          "body": "200 Buddhist manuscripts from Newar family collections, photographed in Kathmandu."
+        },
+        "cudl": {
+          "title": "Cambridge University Digital Library",
+          "body": "180+ manuscripts from the collections of Cambridge University Library."
+        },
+        "ngmpp": {
+          "title": "Nepal German Manuscript Preservation Project",
+          "body": "160+ texts from the NGMPP’s work in Nepal."
+        }
+      }
+    },
     "find": {
       "p1": "A collection is a group of texts with a shared origin: a monastery's library photographed on site, a preservation project's output, a national library's holdings, a scholar's personal shelves. The range is wide. The <pl480>PL480 Collection</pl480> preserves the reprints that founded Tibetan studies in the West; the Fragile Palm Leaves collection gathers Southeast Asian manuscripts rescued in Bangkok; Gene Smith's personal collection holds the working library of BDRC's founder.",
       "p2": "Provenance is not bookkeeping. Where a copy comes from tells you which edition it is, how it survived, and sometimes why it exists at all."
