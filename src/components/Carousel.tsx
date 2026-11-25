@@ -55,7 +55,9 @@ const CARDS = [
   // until there is an app to point at. The app's store links are under the cards.
 ]
 
-// BDRC's library app, as linked from bdrc.io's home page.
+// BDRC's library app, as linked from bdrc.io's home page. Hidden while the apps
+// are out of date (2026-11-25): set back to true once they are updated.
+const SHOW_APP_LINKS = false
 const APP_LINKS = [
   { key: "ios", href: "https://apps.apple.com/us/app/bdrc-lib/id1254032189" },
   { key: "android", href: "https://play.google.com/store/apps/details?id=org.tbrc.bdrclibapp" },
@@ -143,6 +145,7 @@ export default function Carousel() {
 
       {/* The mobile app, from bdrc.io's home page: one line under the cards
           rather than a card, since there is no app page to send a card to. */}
+      {SHOW_APP_LINKS && (
       <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-3">
         <span className="flex items-center gap-2 text-[12.5px] font-bold uppercase tracking-[0.16em] text-[#7D6350]">
           <Icon name="smartphone" className="text-brand" style={{ fontSize: 18 }} />
@@ -158,6 +161,7 @@ export default function Carousel() {
           </a>
         ))}
       </div>
+      )}
       </div>
     </section>
   )
