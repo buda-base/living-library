@@ -38,9 +38,8 @@ export default function Hero() {
       </div>
 
       <div className="relative z-10 flex w-full max-w-[980px] flex-col items-center px-10 text-center">
-        <span className="mb-[30px] inline-flex items-center gap-[10px] rounded-full border border-[rgba(139,30,43,0.25)] bg-[rgba(139,30,43,0.1)] px-5 py-[9px] text-[12.5px] font-bold uppercase tracking-[0.2em] text-brand">
-          <Icon name="diamond" style={{ fontSize: 16 }} /> {t("hero.badge")}
-        </span>
+        {/* The "Ratnasāgara · The Ocean of Jewels" badge is gone: the name now
+            appears once, with its explanation, in the Mission band below. */}
 
         <h1 className="m-0 mb-9 max-w-[880px] text-balance font-serif text-[56px] font-normal leading-[1.1] tracking-[-0.01em] text-ink [text-shadow:0_1px_0_rgba(251,248,242,0.6)]">
           {t("hero.title")}

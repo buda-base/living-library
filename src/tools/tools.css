@@ -1,0 +1,152 @@
+/*
+ * /tools — on top of /publications' styles (publications.css, .pub-page): the
+ * hero, the maroon panel, the section intros, the .go links. What is its own is
+ * scoped under .tools-page: the hero's crop and the grid of tool cards.
+ */
+
+/* ---- hero: the start of the print's text block sits left, under the lightest
+   veil -------------------------------------------------------------------- */
+.tools-page .hero-img {
+  background-color: #e9dcc4;
+  background-position: 0% 50%;
+  /* /publications stills it; the hub pages keep it */
+  animation: ken-burns 40s ease-in-out infinite alternate;
+}
+/* the hub pages' veil (hub.css), not /publications' darker one, which was cut
+   for its own dark image */
+.tools-page .hero-veil {
+  background: linear-gradient(
+    90deg,
+    rgba(52, 16, 16, 0.08) 0%,
+    rgba(52, 16, 16, 0.22) 34%,
+    rgba(52, 16, 16, 0.7) 62%,
+    rgba(52, 16, 16, 0.9) 100%
+  );
+}
+
+/* ---- groups ------------------------------------------------------------- */
+.tools-page .tool-group {
+  padding: 52px 0;
+}
+.tools-page .zenodo + .tool-group {
+  padding-top: 42px;
+}
+.tools-page .tool-group:last-child {
+  padding-bottom: 96px;
+}
+/* every other group on the sand band, as the Field Reports on /publications
+   (sections count from the GitHub panel: 1 panel, 2 search, 3 language…) */
+.tools-page .tool-group:nth-of-type(odd) {
+  background: var(--hub-band);
+  border-top: 1px solid var(--hub-line);
+  border-bottom: 1px solid var(--hub-line);
+}
+.tools-page .tool-group:nth-of-type(odd):last-child {
+  border-bottom: 0;
+}
+.tools-page .tool-group:nth-of-type(odd) .reports-intro {
+  border-bottom-color: rgba(139, 30, 43, 0.25);
+}
+.tools-page .tool-group:nth-of-type(odd) .tool {
+  background: var(--color-cream);
+  border-color: rgba(139, 30, 43, 0.14);
+  border-top-color: var(--color-gold);
+}
+.tools-page .tool-group:nth-of-type(odd) .tool-foot {
+  border-top-color: rgba(139, 30, 43, 0.14);
+}
+
+/* ---- cards -------------------------------------------------------------- */
+.tools-page .tool-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+.tools-page .tool {
+  display: flex;
+  flex-direction: column;
+  background: var(--hub-card);
+  border: 1px solid var(--hub-line);
+  border-top: 3px solid var(--color-gold);
+  border-radius: 2px;
+  padding: 26px 30px;
+  transition:
+    box-shadow 0.25s,
+    transform 0.25s,
+    border-color 0.25s;
+}
+.tools-page .tool:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(42, 18, 8, 0.12);
+  border-color: rgba(139, 30, 43, 0.35);
+  border-top-color: var(--color-gold);
+}
+.tools-page .tool-name {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 25px;
+  line-height: 1.2;
+  margin-bottom: 6px;
+  overflow-wrap: anywhere;
+}
+.tools-page .tool-name a {
+  color: var(--color-ink-soft);
+}
+.tools-page .tool-name a:hover {
+  color: var(--color-brand);
+}
+.tools-page .tool-tagline {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 16.5px;
+  line-height: 1.4;
+  color: var(--hub-muted);
+  text-wrap: balance;
+}
+.tools-page .tool-desc {
+  margin-top: 14px;
+  font-size: 15.5px;
+  line-height: 1.62;
+  color: var(--hub-body);
+  max-width: 58em;
+  text-wrap: pretty;
+  flex: 1;
+}
+.tools-page .tool-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 22px;
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid var(--hub-line);
+}
+.tools-page .go.demo {
+  color: var(--color-ink-soft);
+}
+.tools-page .go.demo:hover {
+  color: var(--color-brand);
+}
+
+@media (max-width: 900px) {
+  .tools-page .tool-list {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 760px) {
+  .tools-page .tool {
+    padding: 20px 18px;
+  }
+  .tools-page .tool-name {
+    font-size: 21px;
+  }
+  .tools-page .tool-tagline {
+    font-size: 15px;
+  }
+  .tools-page .tool-desc {
+    font-size: 15px;
+  }
+}

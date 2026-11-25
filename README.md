@@ -47,7 +47,7 @@ environments cannot drift apart.
 
 | | landing | BUDA |
 |---|---|---|
-| routes | `/`, `/getting-started`, `/getting-started/*`, `/reading`, `/exhibition`, `/exhibition/*` | everything else, incl. `/show/:IRI`, `/tradition/*`, `/search`, `/user`, `/login` |
+| routes | `/`, `/getting-started`, `/getting-started/*`, `/reading`, `/exhibition`, `/exhibition/*`, `/publications`, `/tools` | everything else, incl. `/show/:IRI`, `/tradition/*`, `/search`, `/user`, `/login` |
 | home | `/` | `/buda` — the landing owns `/`, so BUDA's home moved there (`src/routes.js`) |
 | assets | `/assets/**`, `/version.json`, `/fonts/ogg-*` | `/static/`, `/icons/`, `/images/`, `/scripts/`, `/tbrc/`, `/tradi/`, `/buda-user-guide/`, `/fonts/Noto*`, ~76 root files (`/config_v2.json`, `/meta.json`, `/library-hero.jpg`, …) |
 

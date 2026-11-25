@@ -5,6 +5,8 @@ const WP_BASE = "https://www.bdrc.io/wp-json/wp/v2"
 /** WordPress category names we relabel for display. */
 const CATEGORY_LABELS: Record<string, string> = {
   Uncategorized: "News",
+  // bdrc.io files its technology posts under "BUDA"
+  BUDA: "Technology",
 }
 
 export type WPPost = {

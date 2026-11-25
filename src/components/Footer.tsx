@@ -2,21 +2,14 @@ import { useTranslation } from "react-i18next"
 import Icon from "./Icon"
 import ShareButton from "./ShareButton"
 import { linkProps } from "../lib/links"
+import { RESOURCES } from "./resources"
 import { useConsent } from "../consent/ConsentContext"
 
 const COLUMNS = [
+  // Resources: the same links as the header's ☰ menu (./resources)
   {
     titleKey: "footer.columns.resources",
-    links: [
-      // Reading room off until it exists — re-enable with the /reading page.
-      // { labelKey: "footer.links.readingRoom", href: "/reading" },
-      { labelKey: "footer.links.apiDocs", href: "https://github.com/buda-base/" },
-      { labelKey: "footer.links.librarian", href: "https://www.bdrc.io/contact/" },
-      {
-        labelKey: "footer.links.etexts",
-        href: "/osearch/search?etext_access%5B0%5D=3",
-      },
-    ],
+    links: RESOURCES.map((r) => ({ key: r.key, labelKey: r.label, text: r.text, href: r.href })),
   },
   {
     titleKey: "footer.columns.organization",
@@ -24,7 +17,27 @@ const COLUMNS = [
       { labelKey: "footer.links.ourStory", href: "https://www.bdrc.io/about-us/" },
       { labelKey: "footer.links.geneSmith", href: "https://www.bdrc.io/people/e-gene-smith/" },
       { labelKey: "footer.links.whoWeAre", href: "https://www.bdrc.io/people/" },
+      // Programs, News & blog and Partners: from bdrc.io's footer
+      { labelKey: "footer.links.programs", href: "https://www.bdrc.io/programs/" },
+      { labelKey: "footer.links.news", href: "https://www.bdrc.io/news/" },
+      { labelKey: "footer.links.partners", href: "https://www.bdrc.io/partners/" },
       { labelKey: "footer.links.contact", href: "https://www.bdrc.io/contact/" },
+    ],
+  },
+  // bdrc.io's "Support" column
+  {
+    titleKey: "footer.columns.support",
+    links: [
+      { labelKey: "footer.links.donate", href: "https://www.bdrc.io/donation/" },
+      {
+        labelKey: "footer.links.dharmaProtectors",
+        href: "https://www.bdrc.io/dharma-protectors-circle/",
+      },
+      { labelKey: "footer.links.print", href: "https://www.bdrc.io/print/" },
+      {
+        labelKey: "footer.links.newsletter",
+        href: "https://bdrc.app.neoncrm.com/np/clients/bdrc/subscribe.jsp?subscription=3",
+      },
     ],
   },
   {
@@ -35,6 +48,31 @@ const COLUMNS = [
       // { labelKey: "footer.links.terms", href: "" },
       { labelKey: "footer.links.cookies", action: "cookie-settings" as const },
     ],
+  },
+]
+
+// Simple glyphs (24×24 paths), not the brands' full marks. `nudge`: [x, y] units
+// to move a glyph that measures centred in its ring but does not look it: the f
+// and "in" carry their weight low (the f's stem, the bars under a small dot),
+// and "in" is drawn 0.75 unit left of the middle.
+const SOCIAL = [
+  {
+    key: "facebook",
+    href: "https://www.facebook.com/BDRC.io",
+    // drawn 3–22 high (it sat at 4–24, low in its ring)
+    nudge: [0, -1],
+    path: "M14 7h3V3h-3c-2.8 0-4.5 1.8-4.5 4.6V10H7v4h2.5v8h4v-8h3l.5-4h-3.5V7.8c0-.5.3-.8.5-.8z",
+  },
+  {
+    key: "linkedin",
+    href: "https://www.linkedin.com/company/buddhist-digital-resource-center/",
+    nudge: [1, -2],
+    path: "M4 3a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM2.3 9h3.5v12H2.3zM8.8 9h3.3v1.7c.5-.9 1.7-2 3.6-2 3.8 0 4.5 2.5 4.5 5.7V21h-3.5v-5.9c0-1.4 0-3.2-2-3.2s-2.3 1.5-2.3 3.1v6H8.8z",
+  },
+  {
+    key: "instagram",
+    href: "https://www.instagram.com/buddhist_archive/",
+    path: "M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.3-3.3a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z",
   },
 ]
 
@@ -49,7 +87,7 @@ export default function Footer() {
   const { openSettings } = useConsent()
   return (
     <footer className="border-t-4 border-brand bg-maroon px-10 text-cream">
-      <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-12 pb-16 pt-20 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
+      <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-12 pb-16 pt-20 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr_1fr]">
         {/* Brand column */}
         <div>
           {/* The organisation, not the site: this column is the 501(c)(3) blurb and
@@ -84,6 +122,14 @@ export default function Footer() {
             >
               <Icon name="mail" style={{ fontSize: 19 }} />
             </a>
+            {/* bdrc.io's social accounts */}
+            {SOCIAL.map((s) => (
+              <a key={s.key} {...linkProps(s.href)} aria-label={t(`footer.${s.key}Aria`)} className={SOCIAL_CLASS}>
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true">
+                  <path d={s.path} transform={s.nudge ? `translate(${s.nudge[0]} ${s.nudge[1]})` : undefined} />
+                </svg>
+              </a>
+            ))}
           </div>
         </div>
 
@@ -105,8 +151,8 @@ export default function Footer() {
                     {t(link.labelKey)}
                   </button>
                 ) : (
-                  <a key={link.labelKey} {...linkProps(link.href)} className={LINK_CLASS}>
-                    {t(link.labelKey)}
+                  <a key={link.href} {...linkProps(link.href)} className={LINK_CLASS}>
+                    {"text" in link && link.text ? link.text : t(link.labelKey ?? "")}
                   </a>
                 ),
               )}

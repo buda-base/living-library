@@ -6,10 +6,13 @@ import Access from "../components/Access"
 import Carousel from "../components/Carousel"
 import Exhibition from "../components/Exhibition"
 import Impact from "../components/Impact"
-import Technology from "../components/Technology"
 import News from "../components/News"
 import Support from "../components/Support"
 import Footer from "../components/Footer"
+// Sections brought over from bdrc.io's home page
+import Highlights from "../components/Highlights"
+import History from "../components/History"
+import Organization from "../components/Organization"
 import useHashScroll from "../hooks/useHashScroll"
 
 export default function Landing() {
@@ -27,8 +30,10 @@ export default function Landing() {
         <Access />
         <Carousel />
         <News />
+        <Highlights />
         <Impact />
-        <Technology />
+        <History />
+        <Organization />
         <Support />
       </main>
       <Footer />

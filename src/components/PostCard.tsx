@@ -1,14 +1,10 @@
-import { useTranslation } from "react-i18next"
 import Icon from "./Icon"
-import { useWordPressPosts, type WPPost } from "../hooks/useWordPressPosts"
+import { type WPPost } from "../hooks/useWordPressPosts"
 import { linkProps } from "../lib/links"
 
-// BUDA (41) posts, excluding "Highlights from the archive" (12).
-const BUDA_CAT = 41
-const HIGHLIGHTS_CAT = 12
-
-function Card({ post }: { post: WPPost }) {
-  const { t } = useTranslation()
+// The light card of the archive stories (Highlights). It was the Technology
+// section's card until that section joined News, which draws its own.
+export function Card({ post, cta }: { post: WPPost; cta: string }) {
   return (
     <a
       {...linkProps(post.link)}
@@ -34,14 +30,14 @@ function Card({ post }: { post: WPPost }) {
         </h3>
         <p className="m-0 mb-5 text-[14.5px] leading-[1.6] text-[#5C4A42]">{post.excerpt}</p>
         <span className="mt-auto inline-flex items-center gap-2 text-[12px] font-bold uppercase tracking-[0.12em] text-brand transition-all duration-300 group-hover:gap-3">
-          {t("technology.readMore")} <Icon name="arrow_forward" style={{ fontSize: 16 }} />
+          {cta} <Icon name="arrow_forward" style={{ fontSize: 16 }} />
         </span>
       </div>
     </a>
   )
 }
 
-function Skeleton() {
+export function Skeleton() {
   return (
     <div className="flex h-full animate-pulse flex-col overflow-hidden rounded-[4px] border border-[rgba(42,18,8,0.08)] bg-[rgba(255,253,248,0.45)]">
       <div className="h-[180px] w-full bg-[rgba(42,18,8,0.08)]" />
@@ -51,42 +47,5 @@ function Skeleton() {
         <div className="h-4 w-2/3 rounded bg-[rgba(42,18,8,0.06)]" />
       </div>
     </div>
-  )
-}
-
-export default function Technology() {
-  const { t } = useTranslation()
-  const { posts, status } = useWordPressPosts({
-    count: 4,
-    categories: [BUDA_CAT],
-    categoriesExclude: [HIGHLIGHTS_CAT],
-  })
-
-  return (
-    <section id="technology" className="bg-cream-bg px-10 py-24">
-      <div className="mx-auto max-w-[1440px]">
-        <div className="mb-11 border-b border-[rgba(139,30,43,0.18)] pb-6">
-          <span className="mb-[10px] block text-[12px] font-bold uppercase tracking-[0.2em] text-brand">
-            {t("technology.eyebrow")}
-          </span>
-          <h2 className="m-0 mb-[14px] font-serif text-[42px] font-normal leading-[1.1] text-ink-soft">
-            {t("technology.title")}
-          </h2>
-          <p className="m-0 max-w-[640px] text-[16.5px] leading-[1.6] text-[#7D6350]">
-            {t("technology.subtitle")}
-          </p>
-        </div>
-
-        {status === "error" ? (
-          <p className="text-[15px] text-[#7D6350]">{t("technology.error")}</p>
-        ) : (
-          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {status === "loading"
-              ? [0, 1, 2, 3].map((i) => <Skeleton key={i} />)
-              : posts.map((post) => <Card key={post.id} post={post} />)}
-          </div>
-        )}
-      </div>
-    </section>
   )
 }

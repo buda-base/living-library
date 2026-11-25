@@ -42,7 +42,7 @@ export default function LanguageSwitcher() {
         aria-haspopup="listbox"
         aria-expanded={open}
         aria-label={t("language.label")}
-        className="inline-flex cursor-pointer items-center gap-1 border-none bg-transparent p-0 font-semibold uppercase tracking-[0.12em] text-[rgba(255,250,245,0.92)] transition-colors hover:text-gold"
+        className="inline-flex cursor-pointer items-center gap-1 border-none bg-transparent px-0 py-[3px] font-semibold uppercase tracking-[0.12em] text-[rgba(255,250,245,0.92)] transition-colors hover:text-gold"
       >
         {t(`language.${current}`)}
         <Icon

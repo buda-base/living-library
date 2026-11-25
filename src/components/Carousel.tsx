@@ -2,8 +2,7 @@ import { useRef } from "react"
 import { useTranslation } from "react-i18next"
 import Icon from "./Icon"
 import { linkProps } from "../lib/links"
-
-const VIEW_ALL = "/buda"
+import { scrollToCard } from "../lib/scrollToCard"
 
 const CARDS = [
   {
@@ -44,26 +43,27 @@ const CARDS = [
     // BDRC's OCR service: upload scans, get the text back, fast and in bulk
     href: "https://ocr.bdrc.io/uploads",
   },
+  {
+    key: "tools",
+    icon: "code",
+    image: "/assets/lib-tools.jpg",
+    alt: "Woodblock-printed Tibetan folio",
+    // BDRC's open-source software for Tibetan, this landing's /tools page
+    href: "/tools",
+  },
   // The "Mobile App" card had nowhere to go (href "#", testers' feedback): removed
-  // until there is an app to point at.
+  // until there is an app to point at. The app's store links are under the cards.
 ]
 
-const GAP = 32 // matches gap-8
-// Four cards, all on screen at once from lg up: the arrows have nothing to scroll to
-// there, so they are off until the band holds more cards than it shows.
-const SHOW_ARROWS = false
+// BDRC's library app, as linked from bdrc.io's home page.
+const APP_LINKS = [
+  { key: "ios", href: "https://apps.apple.com/us/app/bdrc-lib/id1254032189" },
+  { key: "android", href: "https://play.google.com/store/apps/details?id=org.tbrc.bdrclibapp" },
+]
 
 export default function Carousel() {
   const { t } = useTranslation()
   const trackRef = useRef<HTMLDivElement>(null)
-
-  function scrollBy(dir: 1 | -1) {
-    const track = trackRef.current
-    if (!track) return
-    const card = track.querySelector("a")
-    const step = card ? card.getBoundingClientRect().width + GAP : track.clientWidth
-    track.scrollBy({ left: dir * step, behavior: "smooth" })
-  }
 
   return (
     <section id="living-library" className="px-10 pb-[88px] pt-24">
@@ -81,18 +81,13 @@ export default function Carousel() {
             {t("carousel.subtitle")}
           </p>
         </div>
+        {/* No "View all resources" link: it went to BUDA's home, which is not a
+            list of these pathways. */}
         <div className="flex flex-shrink-0 items-center gap-6">
-          <a
-            {...linkProps(VIEW_ALL)}
-            className="whitespace-nowrap border-b-2 border-transparent pb-1 text-[12.5px] font-bold uppercase tracking-[0.16em] text-brand no-underline transition-colors duration-300 hover:border-brand"
-          >
-            {t("carousel.viewAll")}
-          </a>
-          {SHOW_ARROWS && (
           <div className="flex gap-[10px]">
             <button
               type="button"
-              onClick={() => scrollBy(-1)}
+              onClick={() => scrollToCard(trackRef.current, -1)}
               aria-label={t("carousel.prev")}
               className="flex h-11 w-11 cursor-pointer items-center justify-center rounded-full border border-[rgba(139,30,43,0.35)] bg-[#FFFEFA] text-brand transition-all duration-300 hover:bg-brand hover:text-cream"
             >
@@ -100,14 +95,13 @@ export default function Carousel() {
             </button>
             <button
               type="button"
-              onClick={() => scrollBy(1)}
+              onClick={() => scrollToCard(trackRef.current, 1)}
               aria-label={t("carousel.next")}
               className="flex h-11 w-11 cursor-pointer items-center justify-center rounded-full border border-[rgba(139,30,43,0.35)] bg-[#FFFEFA] text-brand transition-all duration-300 hover:bg-brand hover:text-cream"
             >
               <Icon name="arrow_forward" style={{ fontSize: 20 }} />
             </button>
           </div>
-          )}
         </div>
       </div>
 
@@ -116,13 +110,13 @@ export default function Carousel() {
         ref={trackRef}
         role="region"
         aria-label={t("carousel.title")}
-        className="flex snap-x snap-mandatory gap-8 overflow-x-auto px-1 pb-3 pt-1 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+        className="flex snap-x snap-mandatory gap-8 overflow-x-auto px-1 lg:snap-none pb-3 pt-1 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
       >
         {CARDS.map((card) => (
           <a
             key={card.key}
             {...linkProps(card.href)}
-            className="group block flex-[0_0_300px] lg:flex-[0_0_calc((100%-96px)/4)] snap-start border border-[rgba(42,18,8,0.08)] bg-[#FFFEFA] no-underline transition-all duration-[400ms] ease-[cubic-bezier(0.25,1,0.5,1)] hover:-translate-y-1 hover:shadow-[0_18px_44px_rgba(42,18,8,0.14)]"
+            className="group block flex-[0_0_300px] sm:flex-[0_0_348px] snap-start border border-[rgba(42,18,8,0.08)] bg-[#FFFEFA] no-underline transition-all duration-[400ms] ease-[cubic-bezier(0.25,1,0.5,1)] hover:-translate-y-1 hover:shadow-[0_18px_44px_rgba(42,18,8,0.14)]"
           >
             <span className="relative block aspect-square overflow-hidden">
               <img
@@ -143,6 +137,24 @@ export default function Carousel() {
                 {t(`carousel.cards.${card.key}.subtitle`)}
               </span>
             </span>
+          </a>
+        ))}
+      </div>
+
+      {/* The mobile app, from bdrc.io's home page: one line under the cards
+          rather than a card, since there is no app page to send a card to. */}
+      <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-3">
+        <span className="flex items-center gap-2 text-[12.5px] font-bold uppercase tracking-[0.16em] text-[#7D6350]">
+          <Icon name="smartphone" className="text-brand" style={{ fontSize: 18 }} />
+          {t("carousel.app.label")}
+        </span>
+        {APP_LINKS.map((app) => (
+          <a
+            key={app.key}
+            {...linkProps(app.href)}
+            className="inline-flex items-center gap-2 rounded-full border border-[rgba(42,18,8,0.16)] bg-[#FFFEFA] px-[18px] py-[9px] text-[14px] font-semibold text-[#3B2414] no-underline transition-all duration-300 hover:border-brand hover:text-brand"
+          >
+            {t(`carousel.app.${app.key}`)}
           </a>
         ))}
       </div>

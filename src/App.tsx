@@ -6,6 +6,7 @@ import Exhibition from "./pages/Exhibition"
 import CollectionExhibition from "./pages/CollectionExhibition"
 import Exhibitions from "./pages/Exhibitions"
 import Publications from "./pages/Publications"
+import Tools from "./pages/Tools"
 import { ConsentProvider } from "./consent/ConsentContext"
 import CookieConsent from "./components/CookieConsent"
 import VersionUpdate from "./components/VersionUpdate"
@@ -21,6 +22,7 @@ export default function App() {
           <Route path="/getting-started/:slug" element={<GettingStarted />} />
           <Route path="/reading" element={<UnderConstruction titleKey="nav.reading" />} />
           <Route path="/publications" element={<Publications />} />
+          <Route path="/tools" element={<Tools />} />
           <Route path="/exhibitions" element={<Exhibitions />} />
           <Route path="/exhibition/fpl" element={<Exhibition page="entry" />} />
           <Route path="/exhibition/fpl/pali" element={<Exhibition page="pali" />} />

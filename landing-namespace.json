@@ -1,6 +1,6 @@
 {
   "comment": "What this landing page owns on the shared server root. Everything NOT listed here belongs to the BUDA library app (public-digital-library), whose index.html answers as the fallback — that is what keeps permalinks like /show/bdr:MW12827 working unprefixed. Read by scripts/build-serve-root.mjs (deploy) and vite.config.ts (dev proxy): keep both in sync by editing only this file. Adding a route to src/App.tsx means adding it here too, or the server will hand it to BUDA. routePrefixes covers a whole routed subtree (the orientation pages under /getting-started/, the exhibitions under /exhibition/), so its pages need no entry of their own.",
-  "routes": ["/getting-started", "/reading", "/exhibitions", "/exhibition", "/exhibition/pali", "/exhibition/skilling", "/publications"],
+  "routes": ["/getting-started", "/reading", "/exhibitions", "/exhibition", "/exhibition/pali", "/exhibition/skilling", "/publications", "/tools"],
   "routePrefixes": ["/getting-started/", "/exhibition/"],
   "assetPrefixes": ["/assets/"],
   "assetFiles": ["/version.json", "/serve.json"],

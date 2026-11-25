@@ -18,10 +18,18 @@ export default function Mission() {
       />
 
       <div className="relative z-10 mx-auto flex max-w-[1100px] flex-col items-center text-center">
-        <span className="mb-9 flex items-center gap-4 text-[12px] font-bold uppercase tracking-[0.3em] text-gold">
-          <span className="h-px w-10 bg-gold" /> {t("mission.eyebrow")}{" "}
-          <span className="h-px w-10 bg-gold" />
-        </span>
+        {/* The Ratnasāgara lockup, moved here from the header when this landing
+            became the BDRC home: the band's text explains the name. Wordmark
+            and caption only, no knot: the header above already shows it. */}
+        <div className="mb-10 flex flex-col items-center gap-[6px]">
+          <span className="font-serif text-[44px] leading-none tracking-[0.04em] text-[#FBF4E8] sm:text-[56px]">
+            Ratnasāgara
+          </span>
+          <span className="flex items-center gap-4 text-[12px] font-semibold uppercase tracking-[0.3em] text-gold">
+            <span className="h-px w-10 bg-gold" /> The ocean of jewels{" "}
+            <span className="h-px w-10 bg-gold" />
+          </span>
+        </div>
 
         <h2 className="m-0 mb-11 text-balance font-serif text-[52px] font-normal leading-[1.08] tracking-[-0.005em]">
           {t("mission.title")}
