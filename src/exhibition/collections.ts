@@ -375,7 +375,8 @@ export const EXHIBITIONS: CollectionExhibition[] = [
     // BDRC blog, 2024-01-10: digitizing the fragments at Matho
     slide: { file: "process-CIMG1283.jpg", position: "center center" },
     facts: ["fragments", "stupas", "century", "found"],
-    // One fragment, I1BL829: drawn deities, its back, then a detail
+    // I1BL870, a painted hand in the Kashmiri style, very rare (Élie); then one
+    // fragment, I1BL829: drawn deities and its back
     sequence: { mw: "MW1BL9", count: 5330, files: ["seq-1.jpg", "seq-2.jpg", "seq-3.jpg"] },
     noteParagraphs: 4,
     credits: ["collection", "photographs", "license", "sources"],

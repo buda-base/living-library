@@ -24,16 +24,16 @@
   },
   "sequence": {
     "img1": {
+      "alt": "A painted fragment: a large hand in red, outlined in blue, a beaded arc at the wrist",
+      "caption": "A painted hand, in the Kashmiri style — a very rare survival."
+    },
+    "img2": {
       "alt": "A torn fragment with two drawn deities, each before a circle filled with letters",
       "caption": "One fragment: two drawn deities, each holding before it a circle of syllables — a protective diagram, drawn and written by hand."
     },
-    "img2": {
+    "img3": {
       "alt": "The back of the fragment, lines of Tibetan script",
       "caption": "Its other side, written in lines of an early hand."
-    },
-    "img3": {
-      "alt": "A detail of the drawing in black and white",
-      "caption": "A detail, photographed again in black and white to bring out the lines."
     }
   },
   "note": {

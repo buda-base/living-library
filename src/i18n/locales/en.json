@@ -135,7 +135,11 @@
       "collectionIntro": "Each of these follows one body of books: who gathered and kept them, how they reached the library, and what they hold.",
       "workEyebrow": "Works",
       "workTitle": "One text, many books",
-      "workIntro": "Each of these follows a single work through its editions and copies: the same text, carved, printed and written out again and again."
+      "workIntro": "Each of these follows a single work through its editions and copies: the same text, carved, printed and written out again and again.",
+      "moreEyebrow": "Beyond the exhibitions",
+      "moreTitle": "And there is more",
+      "moreIntro": "These pages tell only a few stories. The library holds many more collections, from every Buddhist tradition: start with the largest, or browse them all.",
+      "moreAll": "Every collection in the library"
     },
     "fpl": {
       "eyebrow": "Pali · Myanmar",

@@ -165,3 +165,8 @@
     font-size: 30px;
   }
 }
+
+/* "And there is more": the button to every collection in BUDA, under the entry */
+.exh-list-page .exh-more .cta {
+  margin-top: 32px;
+}

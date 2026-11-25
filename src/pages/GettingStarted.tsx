@@ -41,7 +41,7 @@ function Cta({ cta }: { cta: HubCta }) {
   )
 }
 
-function Card({ card }: { card: HubCard }) {
+export function Card({ card }: { card: HubCard }) {
   const { t } = useTranslation("gettingStarted")
   // A card carries the picture of what it opens: the WordPress thumbnail for a
   // bdrc.io article, the target page's hero for a card into this set. A card

@@ -4,16 +4,20 @@ import Footer from "../components/Footer"
 import AppLink from "../components/AppLink"
 import useDocumentTitle from "../hooks/useDocumentTitle"
 import useAllExhibitions from "../hooks/useAllExhibitions"
+import { GS } from "../gettingStarted/pages"
 import "../gettingStarted/hub.css"
 import "../exhibition/list.css"
 
 /*
  * /exhibitions — every online exhibition, one full-width entry each, the whole
  * entry a link. Same frame as /publications: the hub pages' hero and
- * breadcrumb (hub.css), then the list (exhibition/list.css).
+ * breadcrumb (hub.css), then the list (exhibition/list.css). It ends on "And
+ * there is more": the guide to the library's largest collections, an entry like
+ * the others, then every collection in BUDA.
  */
 export default function Exhibitions() {
   const { t } = useTranslation()
+  const { t: gs } = useTranslation("gettingStarted")
   const all = useAllExhibitions()
   useDocumentTitle(`${t("exhibitions.common.allTitle")} — Buddhist Digital Resource Center`)
 
@@ -92,6 +96,35 @@ export default function Exhibitions() {
               </div>
             </section>
           ))}
+
+          <section className="exh-group exh-more" aria-labelledby="exh-more">
+            <div className="wrap">
+              <div className="group-intro">
+                <div className="eyebrow">{t("exhibitions.common.moreEyebrow")}</div>
+                <h2 id="exh-more">{t("exhibitions.common.moreTitle")}</h2>
+                <p>{t("exhibitions.common.moreIntro")}</p>
+              </div>
+              <ol className="exh-list">
+                <li>
+                  <AppLink href={`${GS}/collections`} className="exh-entry">
+                    <span className="pic">
+                      <img src="/assets/khmer.jpg" alt="" loading="lazy" />
+                    </span>
+                    <span className="txt">
+                      <span className="eyebrow">{gs("common.eyebrow.catalog")}</span>
+                      <span className="title">{gs("collections.title")}</span>
+                      <span className="lead">{gs("collections.standfirst")}</span>
+                      <span className="body">{gs("collections.big.intro")}</span>
+                      <span className="go">{gs("common.ctaOrientation")}</span>
+                    </span>
+                  </AppLink>
+                </li>
+              </ol>
+              <AppLink href="/osearch/search?type%5B0%5D=Collection" className="cta">
+                {t("exhibitions.common.moreAll")} →
+              </AppLink>
+            </div>
+          </section>
         </main>
       </div>
       <Footer />
