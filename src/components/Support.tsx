@@ -1,5 +1,5 @@
 import { useTranslation } from "react-i18next"
-import Icon from "./Icon"
+import DonateIcon from "./DonateIcon"
 import { linkProps } from "../lib/links"
 
 // NeonCRM's own subscribe page (holds the CSRF token); we prefill the email.
@@ -51,7 +51,7 @@ export default function Support() {
               {...linkProps("https://www.bdrc.io/donation/")}
               className="inline-flex items-center gap-3 rounded-[2px] bg-brand px-[42px] py-5 text-[14px] font-bold uppercase tracking-[0.14em] text-cream no-underline shadow-[0_16px_38px_rgba(139,30,43,0.45)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-brand-hover"
             >
-              {t("support.donate")} <Icon name="favorite" style={{ fontSize: 19 }} />
+              {t("support.donate")} <DonateIcon size={19} />
             </a>
             <a
               {...linkProps("https://www.bdrc.io/dharma-protectors-circle/")}

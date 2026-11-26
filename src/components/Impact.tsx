@@ -1,5 +1,6 @@
 import { useTranslation } from "react-i18next"
 import Icon from "./Icon"
+import DonateIcon from "./DonateIcon"
 import ShareButton from "./ShareButton"
 import { linkProps } from "../lib/links"
 
@@ -45,7 +46,7 @@ export default function Impact() {
               {...linkProps("https://www.bdrc.io/donation/")}
               className="inline-flex items-center gap-[10px] rounded-[4px] bg-gold px-7 py-[14px] text-[13.5px] font-bold uppercase tracking-[0.12em] text-maroon no-underline shadow-[0_6px_16px_rgba(229,168,50,0.2)] transition-all duration-300 hover:-translate-y-px hover:bg-cream hover:text-brand"
             >
-              {t("impact.donate")} <Icon name="favorite" style={{ fontSize: 18 }} />
+              {t("impact.donate")} <DonateIcon />
             </a>
             <ShareButton
               aria-label={t("share.aria")}

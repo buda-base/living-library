@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react"
 import { Link, useLocation } from "react-router-dom"
 import { useTranslation } from "react-i18next"
 import Icon from "./Icon"
+import DonateIcon from "./DonateIcon"
 import LanguageSwitcher from "./LanguageSwitcher"
 import { SEARCH_INPUT_ID } from "./SearchBox"
 import { BUDA, RESOURCES } from "./resources"
@@ -173,14 +174,15 @@ export default function Header() {
             />
             {/* Wordmark and gold caption, drawn as BUDA and bdrc.io draw theirs
                 ("BUDA / The Buddhist Digital Archives", "BDRC / Buddhist Digital
-                Resource Center"). The caption gives way on the narrowest phones. */}
+                Resource Center"). On phones (600px and below, as on bdrc.io) the
+                caption goes and the wordmark is centred on its own. */}
             <span className="flex flex-col gap-[2px] whitespace-nowrap">
               {/* BDRC's own lockup: this landing is now the BDRC home page.
                   Ratnasāgara, the library's name, moved to the Mission band. */}
               <span className="font-serif text-[22px] leading-none tracking-[0.04em] text-[#FBF4E8] sm:text-[28px]">
                 BDRC
               </span>
-              <span className="text-[10.5px] font-semibold uppercase leading-[1.2] tracking-[0.16em] text-gold max-[400px]:hidden">
+              <span className="text-[10.5px] font-semibold uppercase leading-[1.2] tracking-[0.16em] text-gold max-[600px]:hidden">
                 Buddhist Digital Resource Center
               </span>
             </span>
@@ -230,10 +232,13 @@ export default function Header() {
             {/* Donate: the header's one filled button, as on bdrc.io. */}
             <a
               {...sameTab("https://www.bdrc.io/donation/")}
+              // the label hides below 400px (it pushed the icons onto the wordmark):
+              // the heart alone keeps the name for screen readers
+              aria-label={t("header.donate")}
               className="inline-flex flex-shrink-0 items-center gap-2 rounded-[2px] border border-brand bg-brand px-[12px] py-[10px] text-[13px] font-bold uppercase tracking-[0.12em] text-[#FBF4E8] no-underline shadow-[0_6px_16px_rgba(139,30,43,0.35)] transition-all duration-300 hover:border-brand-hover hover:bg-brand-hover sm:px-[18px]"
             >
-              <Icon name="favorite" style={{ fontSize: 18 }} />
-              <span className="max-[359px]:hidden">{t("header.donate")}</span>
+              <DonateIcon className="block" />
+              <span className="max-[399px]:hidden">{t("header.donate")}</span>
             </a>
 
             <button
