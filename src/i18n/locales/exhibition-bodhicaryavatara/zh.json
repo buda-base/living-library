@@ -56,8 +56,7 @@
     "sources": {
       "label": "年代",
       "value": "据图书馆记录"
-    },
-    "footnote": "文字：BDRC 初稿——有待审阅。"
+    }
   },
   "genres": {
     "kicker": "二十二部藏本",

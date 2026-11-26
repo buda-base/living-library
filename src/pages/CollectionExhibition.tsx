@@ -9,7 +9,7 @@ import UnderConstruction from "./UnderConstruction"
 import useDocumentTitle from "../hooks/useDocumentTitle"
 import useAllExhibitions from "../hooks/useAllExhibitions"
 import { record } from "../exhibition/links"
-import { AutoNotice, Crumbs, Facts, HeroChevrons, OpeningSequence, Rich } from "../exhibition/parts"
+import { Crumbs, Facts, HeroChevrons, OpeningSequence, Rich } from "../exhibition/parts"
 import {
   exhImg,
   exhibitionBySlug,
@@ -147,7 +147,6 @@ function ChapterBody({ exh, chapter, t }: { exh: Exhibition; chapter: Chapter; t
           )}
         </div>
       </section>
-      <AutoNotice />
 
       {chapter.sequence && (
         <OpeningSequence
@@ -276,7 +275,6 @@ function Body({ exh, t }: { exh: Exhibition; t: T }) {
           />
         </div>
       </section>
-      <AutoNotice />
 
       <OpeningSequence
         imageLabel={(num) => tApp("exhibitions.common.image", { num })}
@@ -314,7 +312,8 @@ function Body({ exh, t }: { exh: Exhibition; t: T }) {
                 <span className="value"><Rich t={t} k={`credits.${key}.value`} links={CREDIT_LINKS} /></span>
               </div>
             ))}
-            <p className="footnote">{t("credits.footnote")}</p>
+            {/* not every exhibition has one */}
+            {t("credits.footnote", { defaultValue: "" }) && <p className="footnote">{t("credits.footnote")}</p>}
           </aside>
         </div>
       </section>

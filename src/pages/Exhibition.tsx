@@ -16,7 +16,6 @@ import {
   type ExhT,
 } from "../exhibition/content"
 import {
-  AutoNotice,
   Crumbs as SharedCrumbs,
   Facts,
   HeroChevrons,
@@ -83,7 +82,6 @@ function Entry({ t }: { t: ExhT }) {
           <Facts facts={content.heroFacts} />
         </div>
       </section>
-      <AutoNotice />
 
       <OpeningSequence t={t} sequence={content.sequence} />
 
@@ -310,7 +308,6 @@ function Pali({ t }: { t: ExhT }) {
           </div>
         </div>
       </section>
-      <AutoNotice />
 
       <OpeningSequence t={t} sequence={content.sequence} />
 
@@ -430,7 +427,6 @@ function Skilling({ t }: { t: ExhT }) {
           <Facts facts={content.facts} />
         </div>
       </section>
-      <AutoNotice />
 
       <OpeningSequence t={t} sequence={content.sequence} />
 

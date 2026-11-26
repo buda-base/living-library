@@ -57,7 +57,7 @@
       "label": "数字化",
       "value": "BDRC 与 Digital Divide Data、Brechin Imaging Services 及柬埔寨写本出版基金会 (FEMC) 合作，在柬埔寨文化艺术部支持下完成；胶片底片经法国远东学院 (EFEO) 许可使用。资助：A Khmer Buddhist Foundation"
     },
-    "footnote": "各品名称依编目者记录的标题。文字：BDRC 初稿——有待审阅。"
+    "footnote": "各品名称依编目者记录的标题。"
   },
   "genres": {
     "kicker": "九部藏本",
@@ -110,7 +110,7 @@
         "note": "似为六王族品，第 1–8 叶。"
       }
     },
-    "footnote": "每一部藏本都可在 BDRC 图书馆中打开。品名据目录标题读出，有待确认。"
+    "footnote": "每一部藏本都可在 BDRC 图书馆中打开。品名据目录标题读出。"
   },
   "plates": {
     "kicker": "选自藏本",

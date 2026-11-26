@@ -81,7 +81,7 @@
         "label": "展出藏品",
         "value": "11,192 函中的 12 函"
       },
-      "footnote": "数据统计自 BDRC 馆藏 bdr:PR1FPL01，2026 年 9 月。策展人署名与版权说明尚待确认。"
+      "footnote": "数据统计自 BDRC 馆藏 bdr:PR1FPL01，2026 年 9 月。"
     },
     "chapters": {
       "making": {
@@ -379,7 +379,7 @@
     "timeline": {
       "kicker": "工作年表",
       "title": "从书柜到档案库",
-      "footnote": "日期依据 BDRC 发布的项目报道（2017 年、2018 年）。基金会本身的成立日期仍有待与 FPL 确认。",
+      "footnote": "日期依据 BDRC 发布的项目报道（2017 年、2018 年）。",
       "kengtung": {
         "year": "1990 年代初",
         "title": "景栋",
@@ -388,7 +388,7 @@
       "foundation": {
         "year": "1990 年代",
         "title": "基金会",
-        "text": "Skilling 发起一项保护工作，后来发展为 Fragile Palm Leaves 基金会。成立日期有待确认。"
+        "text": "Skilling 发起一项保护工作，后来发展为 Fragile Palm Leaves 基金会。"
       },
       "lumbini": {
         "year": "2003",

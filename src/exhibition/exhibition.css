@@ -338,24 +338,6 @@
 
 /* ---- curatorial note --------------------------------------------------- */
 
-/* The "auto-generated" line under a collection exhibition's hero: small and quiet,
-   but on every page, so nobody reads the text as reviewed. */
-.exh-auto {
-  background: var(--exh-band);
-  border-bottom: 1px solid var(--exh-line);
-}
-.exh-auto p {
-  margin: 0;
-  padding: 10px 0;
-  font-size: 13px;
-  line-height: 1.5;
-  color: var(--exh-muted);
-}
-.exh-auto strong {
-  font-weight: 600;
-  color: var(--exh-dark);
-}
-
 .exh-note {
   border-bottom: 1px solid rgba(42, 18, 8, 0.1);
 }

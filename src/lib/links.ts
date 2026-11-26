@@ -47,9 +47,11 @@ export function withLang(href: string): string {
  * living=true on the WordPress site so its header picks up this page's palette
  * (the flag is stored in a session cookie there, so it survives navigation).
  */
-export function withSiteParams(href: string): string {
+export function withSiteParams(href: string, untranslatedIn: string[] = []): string {
   const params: Record<string, string> = {}
-  if (BDRC_HOST.test(href)) {
+  // `untranslatedIn`: the languages bdrc.io has no version of this page in. There
+  // the link goes without ?lang, to the English page, instead of to a 404.
+  if (BDRC_HOST.test(href) && !untranslatedIn.includes(i18n.language)) {
     const lang = LANG_PARAM[i18n.language]
     if (lang) params.lang = lang
   }

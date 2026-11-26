@@ -39,7 +39,9 @@ export const PAPERS: Paper[] = [
     authors: ["Élie Roux"],
     venue: "Revue d'Études Tibétaines",
     details: "no. 63, pp. 49–61",
-    href: "https://himalaya.socanth.cam.ac.uk/collections/journals/ret/pdf/ret_63_02.pdf",
+    // The Internet Archive's copy: the journal's host (Digital Himalaya,
+    // himalaya.socanth.cam.ac.uk) is IPv6-only and unreachable over IPv4.
+    href: "https://web.archive.org/web/20240427101912/https://himalaya.socanth.cam.ac.uk/collections/journals/ret/pdf/ret_63_02.pdf",
     abstract:
       "Since the modern Tibetan alphabetical order is the only one encountered in the dictionaries in use today, it can be tempting to consider it to be an original feature of the Tibetan language. In this article, I test that idea by exploring the different structures of Tibetan lexicons, from the imperial period to today’s computers. As it turns out, throughout history there have in fact been various types of lexicographical organization, with the alphabetical order starting to be used only in the 15th century. The initial variety of alphabetical orders then settle into the order we use today, which became prevalent in the 20th century.",
     cover: "/assets/papers/2022-ret-alphabetical-order.jpg",

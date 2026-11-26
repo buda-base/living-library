@@ -7,12 +7,13 @@ import { linkProps } from "../lib/links"
 // Partner logos link to bdrc.io's partners page, never out to the partners'
 // own sites: one of those domains (A Khmer Buddhist Foundation's) no longer
 // belongs to the foundation. Logos are still served by bdrc.io's WordPress.
-const WP = "https://www.bdrc.io/wp-content/uploads/2020/01/"
+// The first three of bdrc.io's Major Funding Partners, in its order.
+const WP = "https://www.bdrc.io/wp-content/uploads/"
 
 const PARTNERS = [
-  { key: "khyentse", logo: "Khyentse-Foundation-logo.jpg" },
-  { key: "ho", logo: "The-Robert-H-N-Ho-Family-Foundation.jpg" },
-  { key: "akbf", logo: "AKBF-200x200-1.png" },
+  { key: "khyentse", logo: "2020/01/Khyentse-Foundation-logo.jpg" },
+  { key: "ho", logo: "2020/01/The-Robert-H-N-Ho-Family-Foundation.jpg" },
+  { key: "yenching", logo: "2026/11/Harvard-Yenching-Library-logo-300x300.png" },
 ]
 
 const PANELS = [

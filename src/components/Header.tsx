@@ -29,11 +29,22 @@ const NAV: { key: string; label: string; href: string; also?: string }[] = [
 // The strip is the organisation: BUDA (see below), About us, Contact, News,
 // then the language. No "Home" (the logo does it) and no "BDRC" (this landing
 // is the BDRC home).
-const ORG: { key: string; label: string; href: string; phone?: boolean }[] = [
+type OrgLink = { key: string; label: string; href: string; phone?: boolean; untranslatedIn?: string[] }
+
+const ORG: OrgLink[] = [
   { key: "about", label: "nav.about", href: "https://www.bdrc.io/about-us/", phone: true },
   // Contact gives way on phones, where the strip has no room; the menu has it.
   { key: "contact", label: "footer.links.contact", href: "https://www.bdrc.io/contact/" },
   { key: "news", label: "nav.news", href: "https://www.bdrc.io/news/", phone: true },
+]
+
+// The menu's Organization group: the strip's links, plus Partners after About
+// us (menu only: the strip stays the same on the three sites). bdrc.io has no
+// Chinese Partners page, so in Chinese the link goes to the English one.
+const ORG_MENU: OrgLink[] = [
+  ORG[0],
+  { key: "partners", label: "footer.links.partners", href: "https://www.bdrc.io/partners/", untranslatedIn: ["zh"] },
+  ...ORG.slice(1),
 ]
 
 // BUDA (from ./resources) keeps its place at the head of the strip, as on the
@@ -44,7 +55,7 @@ const ORG: { key: string; label: string; href: string; phone?: boolean }[] = [
 const MENU = [
   { key: "library", title: null, items: NAV },
   { key: "resources", title: "footer.columns.resources", items: RESOURCES },
-  { key: "organization", title: "footer.columns.organization", items: ORG },
+  { key: "organization", title: "footer.columns.organization", items: ORG_MENU },
 ]
 
 /**
@@ -52,8 +63,8 @@ const MENU = [
  * organisation's site, and its header leads back here. (Elsewhere on the page
  * linkProps opens external links in a new tab.)
  */
-function sameTab(href: string) {
-  return { href: /^https?:/i.test(href) ? withSiteParams(href) : linkProps(href).href }
+function sameTab(href: string, untranslatedIn?: string[]) {
+  return { href: /^https?:/i.test(href) ? withSiteParams(href, untranslatedIn) : linkProps(href).href }
 }
 
 const STRIP_LINK =
@@ -258,7 +269,9 @@ export default function Header() {
                     {group.items.map((item) => (
                       <a
                         key={item.key}
-                        {...("external" in item && item.external ? linkProps(item.href) : sameTab(item.href))}
+                        {...("external" in item && item.external
+                          ? linkProps(item.href)
+                          : sameTab(item.href, "untranslatedIn" in item ? item.untranslatedIn : undefined))}
                         onClick={() => setMenuOpen(false)}
                         aria-current={isCurrent(item) ? "page" : undefined}
                         className="aria-[current=page]:text-gold block border-t border-[rgba(229,168,50,0.15)] px-[13px] py-[13px] text-[14px] font-semibold uppercase tracking-[0.12em] text-[rgba(251,244,232,0.82)] no-underline transition-colors hover:bg-[rgba(229,168,50,0.14)] hover:text-gold"
