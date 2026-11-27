@@ -202,7 +202,7 @@ function Block({ block, ctas }: { block: HubBlock; ctas?: HubCta[] }) {
       )
     case "cards":
       return (
-        <div className={block.columns === 6 ? "cards cards-6" : "cards"}>
+        <div className={block.columns ? `cards cards-${block.columns}` : "cards"}>
           {block.cards.map((card) => (
             <Card key={card.title} card={card} />
           ))}

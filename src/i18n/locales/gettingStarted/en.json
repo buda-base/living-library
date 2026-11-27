@@ -723,70 +723,94 @@
     "cta": "Browse all collections",
     "big": {
       "title": "The largest collections",
-      "intro": "The fifteen collections with the most texts in the library. Each opens in the archives, and some have an exhibition or a guide of their own.",
+      "intro": "The sixteen largest collections in the library, ranked by the number of pages they hold. Each opens in the archives, and some have an exhibition or a guide of their own.",
       "seeOrientation": "See the orientation page →",
       "items": {
-        "khmer": {
-          "title": "Khmer Manuscript Heritage Project",
-          "body": "14,000+ texts. Palm-leaf and paper manuscripts from Cambodia’s monasteries, in Khmer and Pali."
-        },
         "fpl": {
           "title": "Fragile Palm Leaves",
-          "body": "10,000+ texts. Burmese-style palm-leaf bundles in Pali, catalogued in Nonthaburi, Thailand."
+          "body": "4.3 million pages. Burmese-style palm-leaf bundles in Pali, catalogued in Nonthaburi, Thailand."
+        },
+        "geneSmith": {
+          "title": "Gene Smith’s Personal Collection",
+          "body": "3.9 million pages. The working library of E. Gene Smith, who founded BDRC."
         },
         "nlm": {
           "title": "National Library of Mongolia",
-          "body": "10,000+ texts. Tibetan and Mongolian books held at the National Library in Ulaanbaatar."
+          "body": "3.6 million pages. Tibetan and Mongolian books held at the National Library in Ulaanbaatar."
+        },
+        "pl480": {
+          "title": "PL480 Collection",
+          "body": "2.1 million pages. Tibetan books reprinted in India, Nepal and Bhutan from the 1960s and bought for American libraries."
+        },
+        "khmer": {
+          "title": "Khmer Manuscript Heritage Project",
+          "body": "1.4 million pages. Palm-leaf and paper manuscripts from Cambodia’s monasteries, in Khmer and Pali."
+        },
+        "tmpv": {
+          "title": "Tibetan Manuscript Project Vienna (TMPV)",
+          "body": "1.1 million pages. Manuscripts photographed on site in Spiti, Zanskar, Ladakh and elsewhere, with complete Kangyurs and the older “proto-Kangyur” collections."
+        },
+        "lokesh": {
+          "title": "Lokesh Chandra Collection",
+          "body": "610,000+ pages. The library of Raghu Vira and his son Lokesh Chandra, pioneers of Buddhist studies in India: texts gathered in China in 1955 and after."
+        },
+        "cihts": {
+          "title": "Central Institute of Higher Tibetan Studies",
+          "body": "480,000+ pages. Old and rare manuscripts scanned in Himalayan monasteries by the CIHTS team in Sarnath."
+        },
+        "nechu": {
+          "title": "Texts from the Nechu Lhakhang",
+          "body": "420,000+ pages from the Nechu Lhakhang."
+        },
+        "translators": {
+          "title": "Resources for Translators",
+          "body": "335,000+ pages. Reference works gathered for translators: the Mahāvyutpatti and other Sanskrit–Tibetan glossaries, the comparative edition of the Tengyur, and catalogues of the canon."
+        },
+        "ltwa": {
+          "title": "Library of Tibetan Works and Archives",
+          "body": "210,000+ pages from the LTWA in Dharamsala."
+        },
+        "eap1490": {
+          "title": "Mongolian authors at the National Library of Mongolia",
+          "body": "140,000+ pages. Texts by Mongolian authors, digitized with the British Library’s Endangered Archives Programme (EAP1490)."
+        },
+        "palpung": {
+          "title": "Palpung Sherabling",
+          "body": "140,000+ pages. Scans given to BDRC by Palpung Sherabling monastery in India."
+        },
+        "yeshede": {
+          "title": "Yeshe De Text Preservation Project",
+          "body": "120,000+ pages. Editions of the Tibetan canon and Nyingma texts from the Yeshe De project."
+        },
+        "ngmpp": {
+          "title": "Nepal German Manuscript Preservation Project",
+          "body": "79,000 pages from the NGMPP’s work in Nepal."
+        },
+        "geneSmith2025": {
+          "title": "Gene Smith’s pechas, scanned in 2025",
+          "body": "42,000+ pages. 162 pechas from Gene Smith’s library, scanned in 2025 at the Boston Public Library."
+        },
+        "ttbbc": {
+          "title": "TiBET / TTBBC: early Tibetan prints",
+          "body": "21,000+ pages. Blockprints of the 15th and 16th centuries from southwestern Tibet, many of the Bodong tradition, gathered by two Cambridge projects."
+        },
+        "pemako": {
+          "title": "Pemako Collection",
+          "body": "13,000+ pages. Two family libraries from the hidden valley of Pemako, with texts and authors found nowhere else."
+        },
+        "nepal": {
+          "title": "Nepalese Sanskrit Manuscripts",
+          "body": "14,000+ pages. Buddhist manuscripts from Newar family collections, photographed in Kathmandu."
         },
         "acip": {
           "title": "ACIP Collection",
           "body": "2,400+ texts from the Asian Classics Input Project."
-        },
-        "geneSmith": {
-          "title": "Gene Smith’s Personal Collection",
-          "body": "2,400+ texts. The working library of E. Gene Smith, who founded BDRC."
-        },
-        "pl480": {
-          "title": "PL480 Collection",
-          "body": "1,600+ texts. Tibetan books reprinted in India, Nepal and Bhutan from the 1960s and bought for American libraries."
-        },
-        "leiden": {
-          "title": "Leiden University Library",
-          "body": "1,400+ texts. Tibetan block prints and manuscripts held at Leiden."
-        },
-        "eap1490": {
-          "title": "Mongolian authors at the National Library of Mongolia",
-          "body": "500 texts by Mongolian authors, digitized with the British Library’s Endangered Archives Programme (EAP1490)."
-        },
-        "eap1150": {
-          "title": "British Library EAP 1150",
-          "body": "290+ palm-leaf manuscripts digitized by the Fragile Palm Leaves project with the Endangered Archives Programme."
-        },
-        "nechu": {
-          "title": "Texts from the Nechu Lhakhang",
-          "body": "260+ texts from the Nechu Lhakhang."
-        },
-        "ltwa": {
-          "title": "Library of Tibetan Works and Archives",
-          "body": "260+ texts from the LTWA in Dharamsala."
-        },
-        "eap676": {
-          "title": "Newar Sanskrit manuscripts (EAP 676)",
-          "body": "230+ Sanskrit Buddhist manuscripts from Nepal, digitized with the Endangered Archives Programme."
-        },
-        "nepal": {
-          "title": "Nepalese Sanskrit Manuscripts",
-          "body": "200 Buddhist manuscripts from Newar family collections, photographed in Kathmandu."
-        },
-        "cudl": {
-          "title": "Cambridge University Digital Library",
-          "body": "180+ manuscripts from the collections of Cambridge University Library."
-        },
-        "ngmpp": {
-          "title": "Nepal German Manuscript Preservation Project",
-          "body": "160+ texts from the NGMPP’s work in Nepal."
         }
       }
+    },
+    "notable": {
+      "title": "Other collections worth a look",
+      "intro": "Smaller collections, here for what they preserve: early prints from southwestern Tibet, Buddhist manuscripts from Newar households, the family libraries of Pemako, and the etexts of the Asian Classics Input Project."
     },
     "find": {
       "p1": "A collection is a group of texts with a shared origin: a monastery's library photographed on site, a preservation project's output, a national library's holdings, a scholar's personal shelves. The range is wide. The <pl480>PL480 Collection</pl480> preserves the reprints that founded Tibetan studies in the West; the Fragile Palm Leaves collection gathers Southeast Asian manuscripts rescued in Bangkok; Gene Smith's personal collection holds the working library of BDRC's founder.",

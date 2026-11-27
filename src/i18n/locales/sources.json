@@ -9480,7 +9480,7 @@
       "auto": true
     },
     "gettingStarted:collections.big.intro": {
-      "en": "0fd43fed97",
+      "en": "e77c9b9044",
       "auto": true
     },
     "gettingStarted:collections.big.items.khmer.title": {
@@ -9488,7 +9488,7 @@
       "auto": true
     },
     "gettingStarted:collections.big.items.khmer.body": {
-      "en": "53da5aa1a1",
+      "en": "8aa9f3a6c4",
       "auto": true
     },
     "gettingStarted:collections.big.items.fpl.title": {
@@ -9496,7 +9496,7 @@
       "auto": true
     },
     "gettingStarted:collections.big.items.fpl.body": {
-      "en": "bc1827ab99",
+      "en": "0c013e857e",
       "auto": true
     },
     "gettingStarted:collections.big.items.nlm.title": {
@@ -9504,7 +9504,7 @@
       "auto": true
     },
     "gettingStarted:collections.big.items.nlm.body": {
-      "en": "529e62bd69",
+      "en": "cb4b92ea16",
       "auto": true
     },
     "gettingStarted:collections.big.items.acip.title": {
@@ -9520,7 +9520,7 @@
       "auto": true
     },
     "gettingStarted:collections.big.items.geneSmith.body": {
-      "en": "b37d7cdcae",
+      "en": "121716ff49",
       "auto": true
     },
     "gettingStarted:collections.big.items.pl480.title": {
@@ -9528,15 +9528,7 @@
       "auto": true
     },
     "gettingStarted:collections.big.items.pl480.body": {
-      "en": "be0cda3f2b",
-      "auto": true
-    },
-    "gettingStarted:collections.big.items.leiden.title": {
-      "en": "4c6caf9ef1",
-      "auto": true
-    },
-    "gettingStarted:collections.big.items.leiden.body": {
-      "en": "59f08e456f",
+      "en": "51f249291c",
       "auto": true
     },
     "gettingStarted:collections.big.items.eap1490.title": {
@@ -9544,15 +9536,7 @@
       "auto": true
     },
     "gettingStarted:collections.big.items.eap1490.body": {
-      "en": "0af2c8e00e",
-      "auto": true
-    },
-    "gettingStarted:collections.big.items.eap1150.title": {
-      "en": "aaacd62f40",
-      "auto": true
-    },
-    "gettingStarted:collections.big.items.eap1150.body": {
-      "en": "8ac615c9cd",
+      "en": "f3914824eb",
       "auto": true
     },
     "gettingStarted:collections.big.items.nechu.title": {
@@ -9560,7 +9544,7 @@
       "auto": true
     },
     "gettingStarted:collections.big.items.nechu.body": {
-      "en": "b24ff9e4b9",
+      "en": "686eb4c57e",
       "auto": true
     },
     "gettingStarted:collections.big.items.ltwa.title": {
@@ -9568,15 +9552,7 @@
       "auto": true
     },
     "gettingStarted:collections.big.items.ltwa.body": {
-      "en": "a4ee4a245e",
-      "auto": true
-    },
-    "gettingStarted:collections.big.items.eap676.title": {
-      "en": "5eae916742",
-      "auto": true
-    },
-    "gettingStarted:collections.big.items.eap676.body": {
-      "en": "eeddc37fa1",
+      "en": "42f73b17f1",
       "auto": true
     },
     "gettingStarted:collections.big.items.nepal.title": {
@@ -9584,15 +9560,75 @@
       "auto": true
     },
     "gettingStarted:collections.big.items.nepal.body": {
-      "en": "70e71e5b36",
+      "en": "d97d13364a",
       "auto": true
     },
-    "gettingStarted:collections.big.items.cudl.title": {
-      "en": "1f87d7bfdc",
+    "gettingStarted:collections.big.seeOrientation": {
+      "en": "7e1c3a2ccd",
       "auto": true
     },
-    "gettingStarted:collections.big.items.cudl.body": {
-      "en": "c2f5b8feae",
+    "gettingStarted:collections.big.items.tmpv.title": {
+      "en": "9e6ae15b26",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.tmpv.body": {
+      "en": "81ad44f016",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.lokesh.title": {
+      "en": "aee2d98cb4",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.lokesh.body": {
+      "en": "46dd3f6816",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.cihts.title": {
+      "en": "716b03ee8d",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.cihts.body": {
+      "en": "a1c720dec8",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.palpung.title": {
+      "en": "a091afa09e",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.palpung.body": {
+      "en": "2665a5ca9a",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.ttbbc.title": {
+      "en": "3056b91790",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.ttbbc.body": {
+      "en": "6677648a1c",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.pemako.title": {
+      "en": "1b6fea53cf",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.pemako.body": {
+      "en": "a4561af457",
+      "auto": true
+    },
+    "gettingStarted:collections.notable.title": {
+      "en": "9001bb85df",
+      "auto": true
+    },
+    "gettingStarted:collections.notable.intro": {
+      "en": "ac9f09c24d",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.yeshede.title": {
+      "en": "759e247c62",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.yeshede.body": {
+      "en": "364a446652",
       "auto": true
     },
     "gettingStarted:collections.big.items.ngmpp.title": {
@@ -9600,11 +9636,23 @@
       "auto": true
     },
     "gettingStarted:collections.big.items.ngmpp.body": {
-      "en": "e66560b739",
+      "en": "8c0003d27e",
       "auto": true
     },
-    "gettingStarted:collections.big.seeOrientation": {
-      "en": "7e1c3a2ccd",
+    "gettingStarted:collections.big.items.translators.title": {
+      "en": "75c538a629",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.translators.body": {
+      "en": "c911ed8091",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.geneSmith2025.title": {
+      "en": "447894d1e4",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.geneSmith2025.body": {
+      "en": "7680f36b78",
       "auto": true
     }
   },
@@ -19254,7 +19302,7 @@
       "auto": true
     },
     "gettingStarted:collections.big.intro": {
-      "en": "0fd43fed97",
+      "en": "e77c9b9044",
       "auto": true
     },
     "gettingStarted:collections.big.items.khmer.title": {
@@ -19262,7 +19310,7 @@
       "auto": true
     },
     "gettingStarted:collections.big.items.khmer.body": {
-      "en": "53da5aa1a1",
+      "en": "8aa9f3a6c4",
       "auto": true
     },
     "gettingStarted:collections.big.items.fpl.title": {
@@ -19270,7 +19318,7 @@
       "auto": true
     },
     "gettingStarted:collections.big.items.fpl.body": {
-      "en": "bc1827ab99",
+      "en": "0c013e857e",
       "auto": true
     },
     "gettingStarted:collections.big.items.nlm.title": {
@@ -19278,7 +19326,7 @@
       "auto": true
     },
     "gettingStarted:collections.big.items.nlm.body": {
-      "en": "529e62bd69",
+      "en": "cb4b92ea16",
       "auto": true
     },
     "gettingStarted:collections.big.items.acip.title": {
@@ -19294,7 +19342,7 @@
       "auto": true
     },
     "gettingStarted:collections.big.items.geneSmith.body": {
-      "en": "b37d7cdcae",
+      "en": "121716ff49",
       "auto": true
     },
     "gettingStarted:collections.big.items.pl480.title": {
@@ -19302,15 +19350,7 @@
       "auto": true
     },
     "gettingStarted:collections.big.items.pl480.body": {
-      "en": "be0cda3f2b",
-      "auto": true
-    },
-    "gettingStarted:collections.big.items.leiden.title": {
-      "en": "4c6caf9ef1",
-      "auto": true
-    },
-    "gettingStarted:collections.big.items.leiden.body": {
-      "en": "59f08e456f",
+      "en": "51f249291c",
       "auto": true
     },
     "gettingStarted:collections.big.items.eap1490.title": {
@@ -19318,15 +19358,7 @@
       "auto": true
     },
     "gettingStarted:collections.big.items.eap1490.body": {
-      "en": "0af2c8e00e",
-      "auto": true
-    },
-    "gettingStarted:collections.big.items.eap1150.title": {
-      "en": "aaacd62f40",
-      "auto": true
-    },
-    "gettingStarted:collections.big.items.eap1150.body": {
-      "en": "8ac615c9cd",
+      "en": "f3914824eb",
       "auto": true
     },
     "gettingStarted:collections.big.items.nechu.title": {
@@ -19334,7 +19366,7 @@
       "auto": true
     },
     "gettingStarted:collections.big.items.nechu.body": {
-      "en": "b24ff9e4b9",
+      "en": "686eb4c57e",
       "auto": true
     },
     "gettingStarted:collections.big.items.ltwa.title": {
@@ -19342,15 +19374,7 @@
       "auto": true
     },
     "gettingStarted:collections.big.items.ltwa.body": {
-      "en": "a4ee4a245e",
-      "auto": true
-    },
-    "gettingStarted:collections.big.items.eap676.title": {
-      "en": "5eae916742",
-      "auto": true
-    },
-    "gettingStarted:collections.big.items.eap676.body": {
-      "en": "eeddc37fa1",
+      "en": "42f73b17f1",
       "auto": true
     },
     "gettingStarted:collections.big.items.nepal.title": {
@@ -19358,15 +19382,75 @@
       "auto": true
     },
     "gettingStarted:collections.big.items.nepal.body": {
-      "en": "70e71e5b36",
+      "en": "d97d13364a",
       "auto": true
     },
-    "gettingStarted:collections.big.items.cudl.title": {
-      "en": "1f87d7bfdc",
+    "gettingStarted:collections.big.seeOrientation": {
+      "en": "7e1c3a2ccd",
       "auto": true
     },
-    "gettingStarted:collections.big.items.cudl.body": {
-      "en": "c2f5b8feae",
+    "gettingStarted:collections.big.items.tmpv.title": {
+      "en": "9e6ae15b26",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.tmpv.body": {
+      "en": "81ad44f016",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.lokesh.title": {
+      "en": "aee2d98cb4",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.lokesh.body": {
+      "en": "46dd3f6816",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.cihts.title": {
+      "en": "716b03ee8d",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.cihts.body": {
+      "en": "a1c720dec8",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.palpung.title": {
+      "en": "a091afa09e",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.palpung.body": {
+      "en": "2665a5ca9a",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.ttbbc.title": {
+      "en": "3056b91790",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.ttbbc.body": {
+      "en": "6677648a1c",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.pemako.title": {
+      "en": "1b6fea53cf",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.pemako.body": {
+      "en": "a4561af457",
+      "auto": true
+    },
+    "gettingStarted:collections.notable.title": {
+      "en": "9001bb85df",
+      "auto": true
+    },
+    "gettingStarted:collections.notable.intro": {
+      "en": "ac9f09c24d",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.yeshede.title": {
+      "en": "759e247c62",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.yeshede.body": {
+      "en": "364a446652",
       "auto": true
     },
     "gettingStarted:collections.big.items.ngmpp.title": {
@@ -19374,11 +19458,23 @@
       "auto": true
     },
     "gettingStarted:collections.big.items.ngmpp.body": {
-      "en": "e66560b739",
+      "en": "8c0003d27e",
       "auto": true
     },
-    "gettingStarted:collections.big.seeOrientation": {
-      "en": "7e1c3a2ccd",
+    "gettingStarted:collections.big.items.translators.title": {
+      "en": "75c538a629",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.translators.body": {
+      "en": "c911ed8091",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.geneSmith2025.title": {
+      "en": "447894d1e4",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.geneSmith2025.body": {
+      "en": "7680f36b78",
       "auto": true
     }
   }

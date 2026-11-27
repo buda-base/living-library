@@ -58,7 +58,7 @@ export type HubBlock =
   | { kind: "why"; children: ReactNode }
   | { kind: "bullets"; items: ReactNode[] }
   | { kind: "steps"; items: ReactNode[]; guide?: ReactNode }
-  | { kind: "cards"; cards: HubCard[]; columns?: 6 }
+  | { kind: "cards"; cards: HubCard[]; columns?: 4 | 6 }
   | { kind: "plates"; plates: HubPlate[] }
   | { kind: "table"; head: [string, string]; rows: [string, ReactNode][] }
   /** A call to action of its own, e.g. "Browse the collection" under a grid of highlights. */
@@ -1434,24 +1434,75 @@ const SCHOOLS: PageBuilder = (t) => ({
   ],
 })
 
-/** The largest collections, for the collections page: [i18n key, collection, picture]. */
-const BIG_COLLECTIONS: [string, string, string][] = [
-  ["khmer", "PR1KDPP00", "/assets/exhibitions/khmer/hero.jpg"],
-  ["fpl", "PR1FPL01", "/assets/fpl/hero-wrapper.jpg"],
-  ["nlm", "PR1NLM00", "/assets/exhibitions/mongolia/hero.jpg"],
-  ["acip", "PR1ER12", "/assets/gettingStarted/collections/acip.jpg"],
-  ["geneSmith", "PR3KG13", "/assets/exhibitions/gene-smith/hero.jpg"],
-  ["pl480", "PR1PL480", "/assets/gettingStarted/pl480/rinchen-terdzo.jpg"],
-  ["leiden", "PR0LULDC001", "/assets/gettingStarted/collections/leiden.jpg"],
-  ["eap1490", "PR1ER2", "/assets/gettingStarted/collections/eap1490.jpg"],
-  ["eap1150", "PR1EAP1150", "/assets/gettingStarted/collections/eap1150.jpg"],
-  ["nechu", "PR1NCLK", "/assets/gettingStarted/collections/nechu.jpg"],
-  ["ltwa", "PR1LTWA00", "/assets/gettingStarted/collections/ltwa.jpg"],
-  ["eap676", "PR0EAP676", "/assets/gettingStarted/collections/eap676.jpg"],
-  ["nepal", "PR1NEPAL00", "/assets/exhibitions/nepal/hero.jpg"],
-  ["cudl", "PR0CDL01", "/assets/gettingStarted/collections/cudl.jpg"],
-  ["ngmpp", "PR1NGMPP00", "/assets/gettingStarted/collections/ngmpp.jpg"],
-]
+/**
+ * The collections shown on the collections page, in three groups, each a list of
+ * [i18n key, collection, picture]. The card texts live under collections.big.items.
+ *
+ * - big: ranked by pages of released scans (Élie: pages say more than the number
+ *   of texts), counted in the BDRC data repositories in November 2026, the TBRC
+ *   Core Text and Wisdom Masters batches left out, and EAP 1150 (Élie: not
+ *   interesting). The first sixteen, four rows of four.
+ * - notable: smaller, but worth showing (TTBBC and Pemako asked for by Élie),
+ *   also by pages; ACIP (etexts, no page count) last.
+ */
+const COLLECTION_GROUPS: Record<"big" | "notable", [string, string, string][]> = {
+  big: [
+    ["fpl", "PR1FPL01", "/assets/fpl/hero-wrapper.jpg"],
+    ["geneSmith", "PR3KG13", "/assets/exhibitions/gene-smith/hero.jpg"],
+    ["nlm", "PR1NLM00", "/assets/exhibitions/mongolia/hero.jpg"],
+    ["pl480", "PR1PL480", "/assets/gettingStarted/pl480/rinchen-terdzo.jpg"],
+    ["khmer", "PR1KDPP00", "/assets/exhibitions/khmer/hero.jpg"],
+    ["tmpv", "PR1VIENNA00", "/assets/gettingStarted/collections/tmpv.jpg"],
+    ["lokesh", "PR1LOKESH01", "/assets/gettingStarted/collections/lokesh.jpg"],
+    ["cihts", "PR1CIHTS00", "/assets/gettingStarted/collections/cihts.jpg"],
+    ["nechu", "PR1NCLK", "/assets/gettingStarted/collections/nechu.jpg"],
+    ["translators", "PR4JW5430", "/assets/gettingStarted/collections/translators.jpg"],
+    ["ltwa", "PR1LTWA00", "/assets/gettingStarted/collections/ltwa.jpg"],
+    ["eap1490", "PR1ER2", "/assets/gettingStarted/collections/eap1490.jpg"],
+    ["palpung", "PR1KG1", "/assets/gettingStarted/collections/palpung.jpg"],
+    ["yeshede", "PR3KG2", "/assets/gettingStarted/collections/yeshede.jpg"],
+    ["ngmpp", "PR1NGMPP00", "/assets/gettingStarted/collections/ngmpp.jpg"],
+    ["geneSmith2025", "PR1JR1", "/assets/gettingStarted/collections/gene-smith-2025.jpg"],
+  ],
+  notable: [
+    ["ttbbc", "PR1TIBET00", "/assets/gettingStarted/collections/ttbbc.jpg"],
+    ["nepal", "PR1NEPAL00", "/assets/exhibitions/nepal/hero.jpg"],
+    ["pemako", "PR1PEMAKOD00", "/assets/gettingStarted/collections/pemako.jpg"],
+    ["acip", "PR1ER12", "/assets/gettingStarted/collections/acip.jpg"],
+  ],
+}
+
+/**
+ * One group of collections as a section. Each card links the collection in BUDA
+ * first, then its exhibition or guide when there is one (lib/collectionPage).
+ */
+function collectionSection(t: HubT, group: keyof typeof COLLECTION_GROUPS): HubSection {
+  return {
+    title: t(`collections.${group}.title`),
+    blocks: [
+      { kind: "prose", children: <p>{t(`collections.${group}.intro`)}</p> },
+      {
+        kind: "cards",
+        columns: 4,
+        cards: COLLECTION_GROUPS[group].map(([key, pr, src]) => {
+          const record = `/show/bdr:${pr}`
+          const page = collectionPage(pr)
+          return {
+            title: t(`collections.big.items.${key}.title`),
+            body: t(`collections.big.items.${key}.body`),
+            image: { src },
+            links: [
+              { label: t("common.ctaArchives"), href: record },
+              ...(page === record
+                ? []
+                : [{ label: t(page.startsWith(GS) ? "collections.big.seeOrientation" : "common.ctaExhibition"), href: page }]),
+            ],
+          }
+        }),
+      },
+    ],
+  }
+}
 
 const COLLECTIONS: PageBuilder = (t) => ({
   slug: "collections",
@@ -1462,35 +1513,10 @@ const COLLECTIONS: PageBuilder = (t) => ({
   hero: "/assets/khmer.jpg",
   ctas: [{ label: t("collections.cta"), href: "/osearch/search?type%5B0%5D=Collection" }],
   sections: [
-    {
-      // Élie's feedback: "most big collections should be there", and what the page
-      // offers should be plain from its content. The ten collections with the most
-      // texts (instances) in the search index, largest first (the first fifteen; the TBRC Core Text batches left out), as of November 2026.
-      // Each card links the collection in BUDA first, then its exhibition or guide
-      // when there is one (lib/collectionPage).
-      title: t("collections.big.title"),
-      blocks: [
-        { kind: "prose", children: <p>{t("collections.big.intro")}</p> },
-        {
-          kind: "cards",
-          cards: BIG_COLLECTIONS.map(([key, pr, src]) => {
-            const record = `/show/bdr:${pr}`
-            const page = collectionPage(pr)
-            return {
-              title: t(`collections.big.items.${key}.title`),
-              body: t(`collections.big.items.${key}.body`),
-              image: { src },
-              links: [
-                { label: t("common.ctaArchives"), href: record },
-                ...(page === record
-                  ? []
-                  : [{ label: t(page.startsWith(GS) ? "collections.big.seeOrientation" : "common.ctaExhibition"), href: page }]),
-              ],
-            }
-          }),
-        },
-      ],
-    },
+    // Élie's feedback: "most big collections should be there", and what the page
+    // offers should be plain from its content. See COLLECTION_GROUPS.
+    collectionSection(t, "big"),
+    collectionSection(t, "notable"),
     {
       title: t("common.section.find"),
       blocks: [

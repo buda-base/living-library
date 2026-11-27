@@ -308,6 +308,11 @@
   gap: 16px;
   margin-top: 8px;
 }
+/* at most four across, still dropping to three, two, one as the page narrows
+   (the collections page: twelve cards in three rows of four) */
+.hub-page .cards.cards-4 {
+  grid-template-columns: repeat(auto-fit, minmax(max(240px, calc((100% - 3 * 16px) / 4)), 1fr));
+}
 .hub-page .card {
   display: flex;
   flex-direction: column;
