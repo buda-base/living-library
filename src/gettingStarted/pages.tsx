@@ -1588,11 +1588,6 @@ const COLLECTIONS: PageBuilder = (t) => ({
           kind: "cards",
           cards: [
             {
-              title: t("collections.reading.dharmaJewels.title"),
-              body: t("collections.reading.dharmaJewels.body"),
-              href: "https://www.bdrc.io/blog/2021/12/23/dharma-jewels-online-the-bdrc-collections",
-            },
-            {
               title: t("collections.reading.india.title"),
               body: t("collections.reading.india.body"),
               href: "https://www.bdrc.io/blog/2021/03/19/indian-partners-and-their-collections",
