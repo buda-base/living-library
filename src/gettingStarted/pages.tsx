@@ -1435,20 +1435,24 @@ const SCHOOLS: PageBuilder = (t) => ({
 })
 
 /**
- * The collections shown on the collections page, in three groups, each a list of
+ * The collections shown on the collections page, in two groups, each a list of
  * [i18n key, collection, picture]. The card texts live under collections.big.items.
  *
  * - big: ranked by pages of released scans (Élie: pages say more than the number
- *   of texts), counted in the BDRC data repositories in November 2026, the TBRC
- *   Core Text and Wisdom Masters batches left out, and EAP 1150 (Élie: not
- *   interesting). The first sixteen, four rows of four.
- * - notable: smaller, but worth showing (TTBBC and Pemako asked for by Élie),
- *   also by pages; ACIP (etexts, no page count) last.
+ *   of texts), counted in the BDRC data repositories in November 2026. Left out:
+ *   the TBRC Core Text and Wisdom Masters batches (subscription products, not
+ *   provenance), EAP 1150 (Élie: not interesting), LTWA (politically sensitive
+ *   in China), Gene Smith's pechas scanned in 2025 and Resources for Translators
+ *   (Élie, Nov. 30). The first thirteen run from 4.3 million pages down to
+ *   79,000; the last three (TTBBC, the Nepalese manuscripts, Pemako, 22,000 to
+ *   13,000 pages) are smaller but here for what they preserve.
+ * - partners: images served by the partner library over IIIF, so BDRC has no
+ *   page count for them; ranked by number of texts.
  */
-const COLLECTION_GROUPS: Record<"big" | "notable", [string, string, string][]> = {
+const COLLECTION_GROUPS: Record<"big" | "partners", [string, string, string][]> = {
   big: [
     ["fpl", "PR1FPL01", "/assets/fpl/hero-wrapper.jpg"],
-    ["geneSmith", "PR3KG13", "/assets/exhibitions/gene-smith/hero.jpg"],
+    ["geneSmith", "PR3KG13", "/assets/gettingStarted/collections/gene-smith.jpg"],
     ["nlm", "PR1NLM00", "/assets/exhibitions/mongolia/hero.jpg"],
     ["pl480", "PR1PL480", "/assets/gettingStarted/pl480/rinchen-terdzo.jpg"],
     ["khmer", "PR1KDPP00", "/assets/exhibitions/khmer/hero.jpg"],
@@ -1456,19 +1460,19 @@ const COLLECTION_GROUPS: Record<"big" | "notable", [string, string, string][]> =
     ["lokesh", "PR1LOKESH01", "/assets/gettingStarted/collections/lokesh.jpg"],
     ["cihts", "PR1CIHTS00", "/assets/gettingStarted/collections/cihts.jpg"],
     ["nechu", "PR1NCLK", "/assets/gettingStarted/collections/nechu.jpg"],
-    ["translators", "PR4JW5430", "/assets/gettingStarted/collections/translators.jpg"],
-    ["ltwa", "PR1LTWA00", "/assets/gettingStarted/collections/ltwa.jpg"],
     ["eap1490", "PR1ER2", "/assets/gettingStarted/collections/eap1490.jpg"],
     ["palpung", "PR1KG1", "/assets/gettingStarted/collections/palpung.jpg"],
     ["yeshede", "PR3KG2", "/assets/gettingStarted/collections/yeshede.jpg"],
     ["ngmpp", "PR1NGMPP00", "/assets/gettingStarted/collections/ngmpp.jpg"],
-    ["geneSmith2025", "PR1JR1", "/assets/gettingStarted/collections/gene-smith-2025.jpg"],
-  ],
-  notable: [
     ["ttbbc", "PR1TIBET00", "/assets/gettingStarted/collections/ttbbc.jpg"],
     ["nepal", "PR1NEPAL00", "/assets/exhibitions/nepal/hero.jpg"],
     ["pemako", "PR1PEMAKOD00", "/assets/gettingStarted/collections/pemako.jpg"],
-    ["acip", "PR1ER12", "/assets/gettingStarted/collections/acip.jpg"],
+  ],
+  partners: [
+    ["leiden", "PR0LULDC001", "/assets/gettingStarted/collections/leiden.jpg"],
+    ["eap105", "PR0EAP105-2", "/assets/gettingStarted/collections/eap105.jpg"],
+    ["eap676", "PR0EAP676", "/assets/gettingStarted/collections/eap676.jpg"],
+    ["cudl", "PR0CDL01", "/assets/gettingStarted/collections/cudl.jpg"],
   ],
 }
 
@@ -1516,7 +1520,7 @@ const COLLECTIONS: PageBuilder = (t) => ({
     // Élie's feedback: "most big collections should be there", and what the page
     // offers should be plain from its content. See COLLECTION_GROUPS.
     collectionSection(t, "big"),
-    collectionSection(t, "notable"),
+    collectionSection(t, "partners"),
     {
       title: t("common.section.find"),
       blocks: [

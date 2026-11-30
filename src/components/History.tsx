@@ -32,7 +32,7 @@ export default function History() {
   const trackRef = useRef<HTMLDivElement>(null)
 
   return (
-    <section id="history" className="bg-cream-bg px-10 py-24">
+    <section id="history" className="border-y border-[rgba(42,18,8,0.1)] bg-[#F4EBDC] px-10 py-24">
       <div className="mx-auto max-w-[1440px]">
         <div className="mb-11 flex flex-wrap items-end justify-between gap-6 border-b border-[rgba(139,30,43,0.18)] pb-6">
           <div>

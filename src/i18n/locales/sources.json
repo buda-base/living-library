@@ -6352,18 +6352,6 @@
       "en": "d69d4847f0",
       "auto": true
     },
-    "exhibition-bardo:genres.items.ltwa.name": {
-      "en": "0917b7f686",
-      "auto": true
-    },
-    "exhibition-bardo:genres.items.ltwa.role": {
-      "en": "69b0025aec",
-      "auto": true
-    },
-    "exhibition-bardo:genres.items.ltwa.note": {
-      "en": "8618500d2e",
-      "auto": true
-    },
     "exhibition-bardo:genres.items.mongolia.name": {
       "en": "bd812bc2ef",
       "auto": true
@@ -7310,18 +7298,6 @@
     },
     "exhibition-lamrim:genres.items.nlm1452.note": {
       "en": "1ff1c50957",
-      "auto": true
-    },
-    "exhibition-lamrim:genres.items.ltwa.name": {
-      "en": "0917b7f686",
-      "auto": true
-    },
-    "exhibition-lamrim:genres.items.ltwa.role": {
-      "en": "69b0025aec",
-      "auto": true
-    },
-    "exhibition-lamrim:genres.items.ltwa.note": {
-      "en": "1afbf86b19",
       "auto": true
     },
     "exhibition-lamrim:genres.items.mongol1.name": {
@@ -9480,7 +9456,7 @@
       "auto": true
     },
     "gettingStarted:collections.big.intro": {
-      "en": "e77c9b9044",
+      "en": "bd7ab52799",
       "auto": true
     },
     "gettingStarted:collections.big.items.khmer.title": {
@@ -9505,14 +9481,6 @@
     },
     "gettingStarted:collections.big.items.nlm.body": {
       "en": "cb4b92ea16",
-      "auto": true
-    },
-    "gettingStarted:collections.big.items.acip.title": {
-      "en": "d1ec7a0189",
-      "auto": true
-    },
-    "gettingStarted:collections.big.items.acip.body": {
-      "en": "843e315648",
       "auto": true
     },
     "gettingStarted:collections.big.items.geneSmith.title": {
@@ -9545,14 +9513,6 @@
     },
     "gettingStarted:collections.big.items.nechu.body": {
       "en": "686eb4c57e",
-      "auto": true
-    },
-    "gettingStarted:collections.big.items.ltwa.title": {
-      "en": "0917b7f686",
-      "auto": true
-    },
-    "gettingStarted:collections.big.items.ltwa.body": {
-      "en": "42f73b17f1",
       "auto": true
     },
     "gettingStarted:collections.big.items.nepal.title": {
@@ -9615,14 +9575,6 @@
       "en": "a4561af457",
       "auto": true
     },
-    "gettingStarted:collections.notable.title": {
-      "en": "9001bb85df",
-      "auto": true
-    },
-    "gettingStarted:collections.notable.intro": {
-      "en": "ac9f09c24d",
-      "auto": true
-    },
     "gettingStarted:collections.big.items.yeshede.title": {
       "en": "759e247c62",
       "auto": true
@@ -9639,20 +9591,44 @@
       "en": "8c0003d27e",
       "auto": true
     },
-    "gettingStarted:collections.big.items.translators.title": {
-      "en": "75c538a629",
+    "gettingStarted:collections.big.items.leiden.title": {
+      "en": "4c6caf9ef1",
       "auto": true
     },
-    "gettingStarted:collections.big.items.translators.body": {
-      "en": "c911ed8091",
+    "gettingStarted:collections.big.items.leiden.body": {
+      "en": "59f08e456f",
       "auto": true
     },
-    "gettingStarted:collections.big.items.geneSmith2025.title": {
-      "en": "447894d1e4",
+    "gettingStarted:collections.big.items.eap676.title": {
+      "en": "5eae916742",
       "auto": true
     },
-    "gettingStarted:collections.big.items.geneSmith2025.body": {
-      "en": "7680f36b78",
+    "gettingStarted:collections.big.items.eap676.body": {
+      "en": "eeddc37fa1",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.cudl.title": {
+      "en": "1f87d7bfdc",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.cudl.body": {
+      "en": "c2f5b8feae",
+      "auto": true
+    },
+    "gettingStarted:collections.partners.title": {
+      "en": "57460a0a4a",
+      "auto": true
+    },
+    "gettingStarted:collections.partners.intro": {
+      "en": "09b12770a8",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.eap105.title": {
+      "en": "c8e79ccae8",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.eap105.body": {
+      "en": "80e4db6f06",
       "auto": true
     }
   },
@@ -16173,18 +16149,6 @@
       "en": "d69d4847f0",
       "auto": true
     },
-    "exhibition-bardo:genres.items.ltwa.name": {
-      "en": "0917b7f686",
-      "auto": true
-    },
-    "exhibition-bardo:genres.items.ltwa.role": {
-      "en": "69b0025aec",
-      "auto": true
-    },
-    "exhibition-bardo:genres.items.ltwa.note": {
-      "en": "8618500d2e",
-      "auto": true
-    },
     "exhibition-bardo:genres.items.mongolia.name": {
       "en": "bd812bc2ef",
       "auto": true
@@ -17131,18 +17095,6 @@
     },
     "exhibition-lamrim:genres.items.nlm1452.note": {
       "en": "1ff1c50957",
-      "auto": true
-    },
-    "exhibition-lamrim:genres.items.ltwa.name": {
-      "en": "0917b7f686",
-      "auto": true
-    },
-    "exhibition-lamrim:genres.items.ltwa.role": {
-      "en": "69b0025aec",
-      "auto": true
-    },
-    "exhibition-lamrim:genres.items.ltwa.note": {
-      "en": "1afbf86b19",
       "auto": true
     },
     "exhibition-lamrim:genres.items.mongol1.name": {
@@ -19302,7 +19254,7 @@
       "auto": true
     },
     "gettingStarted:collections.big.intro": {
-      "en": "e77c9b9044",
+      "en": "bd7ab52799",
       "auto": true
     },
     "gettingStarted:collections.big.items.khmer.title": {
@@ -19327,14 +19279,6 @@
     },
     "gettingStarted:collections.big.items.nlm.body": {
       "en": "cb4b92ea16",
-      "auto": true
-    },
-    "gettingStarted:collections.big.items.acip.title": {
-      "en": "d1ec7a0189",
-      "auto": true
-    },
-    "gettingStarted:collections.big.items.acip.body": {
-      "en": "843e315648",
       "auto": true
     },
     "gettingStarted:collections.big.items.geneSmith.title": {
@@ -19367,14 +19311,6 @@
     },
     "gettingStarted:collections.big.items.nechu.body": {
       "en": "686eb4c57e",
-      "auto": true
-    },
-    "gettingStarted:collections.big.items.ltwa.title": {
-      "en": "0917b7f686",
-      "auto": true
-    },
-    "gettingStarted:collections.big.items.ltwa.body": {
-      "en": "42f73b17f1",
       "auto": true
     },
     "gettingStarted:collections.big.items.nepal.title": {
@@ -19437,14 +19373,6 @@
       "en": "a4561af457",
       "auto": true
     },
-    "gettingStarted:collections.notable.title": {
-      "en": "9001bb85df",
-      "auto": true
-    },
-    "gettingStarted:collections.notable.intro": {
-      "en": "ac9f09c24d",
-      "auto": true
-    },
     "gettingStarted:collections.big.items.yeshede.title": {
       "en": "759e247c62",
       "auto": true
@@ -19461,20 +19389,44 @@
       "en": "8c0003d27e",
       "auto": true
     },
-    "gettingStarted:collections.big.items.translators.title": {
-      "en": "75c538a629",
+    "gettingStarted:collections.big.items.leiden.title": {
+      "en": "4c6caf9ef1",
       "auto": true
     },
-    "gettingStarted:collections.big.items.translators.body": {
-      "en": "c911ed8091",
+    "gettingStarted:collections.big.items.leiden.body": {
+      "en": "59f08e456f",
       "auto": true
     },
-    "gettingStarted:collections.big.items.geneSmith2025.title": {
-      "en": "447894d1e4",
+    "gettingStarted:collections.big.items.eap676.title": {
+      "en": "5eae916742",
       "auto": true
     },
-    "gettingStarted:collections.big.items.geneSmith2025.body": {
-      "en": "7680f36b78",
+    "gettingStarted:collections.big.items.eap676.body": {
+      "en": "eeddc37fa1",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.cudl.title": {
+      "en": "1f87d7bfdc",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.cudl.body": {
+      "en": "c2f5b8feae",
+      "auto": true
+    },
+    "gettingStarted:collections.partners.title": {
+      "en": "57460a0a4a",
+      "auto": true
+    },
+    "gettingStarted:collections.partners.intro": {
+      "en": "09b12770a8",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.eap105.title": {
+      "en": "c8e79ccae8",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.eap105.body": {
+      "en": "80e4db6f06",
       "auto": true
     }
   }

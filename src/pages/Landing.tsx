@@ -27,11 +27,12 @@ export default function Landing() {
         <Mission />
         <Exhibition />
         <Curated />
+        {/* moved up from after Highlights, so the 30 million pages show early */}
+        <Impact />
         <Access />
         <Carousel />
         <News />
         <Highlights />
-        <Impact />
         <History />
         <Organization />
         <Support />
