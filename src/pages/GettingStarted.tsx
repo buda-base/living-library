@@ -302,7 +302,16 @@ function useColumnBreaks(deps: unknown) {
       const sections = [...el.children].filter(
         (c): c is HTMLElement => c instanceof HTMLElement && c.tagName === "SECTION",
       )
-      const single = getComputedStyle(el).columnCount === "1"
+      // Not `columnCount === "1"`: the computed column-count is the declared 2 even
+      // when the 34em minimum leaves room for one column only, and a forced column
+      // break in a one-column flow opens a second column off-screen to the right
+      // (the "When you arrive" block on phones). So measure: two columns need two
+      // column widths and the gap.
+      const cs = getComputedStyle(el)
+      const colW = parseFloat(cs.columnWidth)
+      const gap = parseFloat(cs.columnGap) || 0
+      const inner = el.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight)
+      const single = cs.columnCount === "1" || (colW > 0 && inner < 2 * colW + gap)
       const marked = new Set<HTMLElement>()
 
       if (!single) {
