@@ -96,6 +96,39 @@
   height: 16px;
 }
 
+/* Zenodo and Substack side by side: in a half-width tile the button goes under
+   the text. The Substack tile is the cream twin of the maroon Zenodo one. */
+.pub-page .zenodo-tiles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+.pub-page .zenodo-tiles .zenodo-card {
+  grid-template-columns: minmax(0, 1fr);
+  align-content: space-between;
+  justify-items: start;
+}
+.pub-page .zenodo .substack-card {
+  background: var(--color-cream);
+  border: 1px solid rgba(139, 30, 43, 0.18);
+  border-bottom: 3px solid var(--color-gold);
+}
+.pub-page .zenodo .substack-card .eyebrow,
+.pub-page .zenodo .substack-card h2 {
+  color: var(--color-maroon);
+}
+.pub-page .zenodo .substack-card p {
+  color: #5a4636;
+}
+.pub-page .zenodo .substack-card .zenodo-btn {
+  background: var(--color-maroon);
+  color: var(--color-cream);
+}
+.pub-page .zenodo .substack-card .zenodo-btn:hover {
+  background: var(--color-gold);
+  color: var(--color-maroon);
+}
+
 /* ---- Published papers --------------------------------------------------
    Field Report tiles (.report, below); only what differs is here. */
 .pub-page .papers {
@@ -324,6 +357,9 @@
 }
 
 @media (max-width: 760px) {
+  .pub-page .zenodo-tiles {
+    grid-template-columns: minmax(0, 1fr);
+  }
   .pub-page .hero-in {
     min-height: 0;
   }

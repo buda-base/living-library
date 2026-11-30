@@ -23,6 +23,9 @@ import "../publications/publications.css"
  * list. Every report opens its PDF in a new tab.
  */
 
+/** BDRC's newsletter (also in the header's resources menu, components/resources.ts). */
+const SUBSTACK = "https://bdrc.substack.com/"
+
 const PDF_LINK = { target: "_blank", rel: "noopener", type: "application/pdf" } as const
 
 function ReportItem({ report }: { report: FieldReport }) {
@@ -164,8 +167,9 @@ export default function Publications() {
         </nav>
 
         <main>
+          {/* Two tiles: the research on Zenodo, and BDRC's newsletter on Substack */}
           <section className="zenodo" aria-labelledby="zenodo-h">
-            <div className="wrap">
+            <div className="wrap zenodo-tiles">
               <div className="zenodo-card">
                 <div>
                   <div className="eyebrow">BDRC on Zenodo</div>
@@ -177,6 +181,29 @@ export default function Publications() {
                 </div>
                 <a className="zenodo-btn" {...linkProps(ZENODO_COMMUNITY)}>
                   Visit the community
+                  <svg viewBox="0 0 16 16" aria-hidden>
+                    <path
+                      d="M9 3h4v4M13 3 7 9M11 9.5V13H3V5h3.5"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="1.7"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    />
+                  </svg>
+                </a>
+              </div>
+              <div className="zenodo-card substack-card">
+                <div>
+                  <div className="eyebrow">BDRC on Substack</div>
+                  <h2 id="substack-h">Digital Dharma</h2>
+                  <p>
+                    Our newsletter: stories from the archive, new collections, and news of the
+                    work of preserving Buddhist literature.
+                  </p>
+                </div>
+                <a className="zenodo-btn" {...linkProps(SUBSTACK)}>
+                  Read Digital Dharma
                   <svg viewBox="0 0 16 16" aria-hidden>
                     <path
                       d="M9 3h4v4M13 3 7 9M11 9.5V13H3V5h3.5"
