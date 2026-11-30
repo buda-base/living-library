@@ -16,6 +16,9 @@ import "../tools/tools.css"
  * section per group of tools.
  */
 
+/** BDRC's OCR service (also in the header's resources menu, components/resources.ts). */
+const OCR_APP = "https://ocr.bdrc.io/uploads"
+
 const Arrow = () => (
   <svg viewBox="0 0 16 16" aria-hidden>
     <path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" strokeWidth="1.8" />
@@ -105,8 +108,9 @@ export default function Tools() {
         </nav>
 
         <main>
+          {/* Two tiles: the code on GitHub, and BDRC's OCR service */}
           <section className="zenodo" aria-labelledby="github-h">
-            <div className="wrap">
+            <div className="wrap zenodo-tiles">
               <div className="zenodo-card">
                 <div>
                   <div className="eyebrow">BDRC on GitHub</div>
@@ -119,6 +123,20 @@ export default function Tools() {
                 </div>
                 <a className="zenodo-btn" {...linkProps(GITHUB_ORG)}>
                   Visit buda-base
+                  <External />
+                </a>
+              </div>
+              <div className="zenodo-card light">
+                <div>
+                  <div className="eyebrow">BDRC OCR</div>
+                  <h2 id="ocr-h">Turn scans into text</h2>
+                  <p>
+                    Upload images of Tibetan pages and get their text back, fast and in bulk,
+                    with BDRC's OCR service.
+                  </p>
+                </div>
+                <a className="zenodo-btn" {...linkProps(OCR_APP)}>
+                  Open the OCR service
                   <External />
                 </a>
               </div>

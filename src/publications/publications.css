@@ -96,8 +96,9 @@
   height: 16px;
 }
 
-/* Zenodo and Substack side by side: in a half-width tile the button goes under
-   the text. The Substack tile is the cream twin of the maroon Zenodo one. */
+/* Two tiles side by side (Zenodo and Substack here, GitHub and OCR on /tools):
+   in a half-width tile the button goes under the text. `.light` is the cream
+   twin of the maroon tile. */
 .pub-page .zenodo-tiles {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -108,23 +109,23 @@
   align-content: space-between;
   justify-items: start;
 }
-.pub-page .zenodo .substack-card {
+.pub-page .zenodo .zenodo-card.light {
   background: var(--color-cream);
   border: 1px solid rgba(139, 30, 43, 0.18);
   border-bottom: 3px solid var(--color-gold);
 }
-.pub-page .zenodo .substack-card .eyebrow,
-.pub-page .zenodo .substack-card h2 {
+.pub-page .zenodo .zenodo-card.light .eyebrow,
+.pub-page .zenodo .zenodo-card.light h2 {
   color: var(--color-maroon);
 }
-.pub-page .zenodo .substack-card p {
+.pub-page .zenodo .zenodo-card.light p {
   color: #5a4636;
 }
-.pub-page .zenodo .substack-card .zenodo-btn {
+.pub-page .zenodo .zenodo-card.light .zenodo-btn {
   background: var(--color-maroon);
   color: var(--color-cream);
 }
-.pub-page .zenodo .substack-card .zenodo-btn:hover {
+.pub-page .zenodo .zenodo-card.light .zenodo-btn:hover {
   background: var(--color-gold);
   color: var(--color-maroon);
 }

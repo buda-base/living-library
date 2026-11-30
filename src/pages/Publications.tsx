@@ -193,7 +193,7 @@ export default function Publications() {
                   </svg>
                 </a>
               </div>
-              <div className="zenodo-card substack-card">
+              <div className="zenodo-card light">
                 <div>
                   <div className="eyebrow">BDRC on Substack</div>
                   <h2 id="substack-h">Digital Dharma</h2>
