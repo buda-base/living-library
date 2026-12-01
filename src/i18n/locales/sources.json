@@ -2997,9 +2997,6 @@
       "en": "041a5dec48",
       "auto": true
     },
-    "translation:exhibition.eyebrow": {
-      "en": "f81484ac4c"
-    },
     "translation:exhibition.title": {
       "en": "b05c5201fe"
     },
@@ -3009,10 +3006,6 @@
     },
     "translation:exhibition.body": {
       "en": "36e325ce3a"
-    },
-    "translation:exhibition.cta": {
-      "en": "ef9370e037",
-      "auto": true
     },
     "translation:exhibition.credit": {
       "en": "0469cfb12f",
@@ -12741,10 +12734,6 @@
       "en": "041a5dec48",
       "auto": true
     },
-    "translation:exhibition.eyebrow": {
-      "en": "f81484ac4c",
-      "auto": true
-    },
     "translation:exhibition.title": {
       "en": "b05c5201fe",
       "auto": true
@@ -12755,10 +12744,6 @@
     },
     "translation:exhibition.body": {
       "en": "36e325ce3a",
-      "auto": true
-    },
-    "translation:exhibition.cta": {
-      "en": "ef9370e037",
       "auto": true
     },
     "translation:exhibition.credit": {

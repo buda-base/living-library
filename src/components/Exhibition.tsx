@@ -84,7 +84,7 @@ export default function Exhibition() {
       title: t("exhibition.title"),
       lead: t("exhibition.lead"),
       body: t("exhibition.body"),
-      cta: t("exhibition.cta"),
+      cta: t("exhibitions.common.enter"),
       extra: (
         <Sublinks
           links={SUBLINKS.map((l) => ({
