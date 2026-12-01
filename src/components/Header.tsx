@@ -14,12 +14,12 @@ import { linkProps, withSiteParams } from "../lib/links"
 // `also`: other paths of this app under which the item is the current one.
 const NAV: { key: string; label: string; href: string; also?: string }[] = [
   { key: "gettingStarted", label: "nav.gettingStarted", href: "/getting-started" },
-  // The exhibitions, labelled Collections (nav.collections, already translated).
-  // Their URLs keep /exhibition(s) so existing links still work.
-  { key: "collections", label: "nav.collections", href: "/exhibitions", also: "/exhibition" },
-  // The library itself (BUDA), in place of bdrc.io's "Archive", which led to
-  // a page about it. The strip keeps "BUDA" as well.
-  { key: "archive", label: "nav.archive", href: "/buda" },
+  // Collections is the guide to the largest collections, one of the getting-started
+  // pages; the exhibitions have an entry of their own (Greg: two pages answered to
+  // "collections"). Exhibitions takes the place of "Archive", which led to BUDA like
+  // the strip's "BUDA" link, so nothing is lost.
+  { key: "collections", label: "nav.collections", href: "/getting-started/collections" },
+  { key: "exhibitions", label: "nav.exhibitions", href: "/exhibitions", also: "/exhibition" },
   // Reading room off until it exists — re-enable with the /reading page.
   // { key: "reading", label: "nav.reading", href: "/reading" },
   { key: "publications", label: "nav.publications", href: "/publications" },
@@ -81,8 +81,13 @@ export default function Header() {
   // Only this app's own routes can be the current page; the rest of the nav
   // leaves the site or goes to BUDA.
   const under = (path: string) => pathname === path || pathname.startsWith(`${path}/`)
-  const isCurrent = ({ href, also }: { href: string; also?: string }) =>
+  const matches = ({ href, also }: { href: string; also?: string }) =>
     href.startsWith("/") && !href.includes("?") && (under(href) || (!!also && under(also)))
+  // The most specific entry wins: on /getting-started/collections that is
+  // Collections, not Getting started as well.
+  const current = NAV.filter(matches).sort((a, b) => b.href.length - a.href.length)[0]
+  const isCurrent = (item: { key: string; href: string; also?: string }) =>
+    NAV.some((n) => n.key === item.key) ? item.key === current?.key : matches(item)
 
   // Close on navigation, on Escape and on a click outside the header.
   useEffect(() => setMenuOpen(false), [pathname, hash])
