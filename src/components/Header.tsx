@@ -12,6 +12,10 @@ import { linkProps, withSiteParams } from "../lib/links"
 //
 // The bar is the library: what BDRC holds and does. `label` is the i18n key;
 // `also`: other paths of this app under which the item is the current one.
+/** Scroll distance (px) that counts as a change of direction, so a jittery
+ *  trackpad does not flicker the header. */
+const SCROLL_SLOP = 8
+
 const NAV: { key: string; label: string; href: string; also?: string }[] = [
   { key: "gettingStarted", label: "nav.gettingStarted", href: "/getting-started" },
   // Collections is the guide to the largest collections, one of the getting-started
@@ -104,8 +108,8 @@ export default function Header() {
     }
   }, [menuOpen])
 
-  // Both rows (the strip and the bar) stay at the top of the screen while the
-  // page scrolls: the header no longer slides away on the way down.
+  // The header slides away on the way down and comes back on the way up (as before
+  // Nov. 25, when the two-row rewrite had made it stay put; Nico preferred this).
   const ref = useRef<HTMLElement>(null)
 
   // Publish the strip's and the header's heights for the page background, which
@@ -127,11 +131,49 @@ export default function Header() {
     return () => ro.disconnect()
   }, [])
 
+  // `lift` is the header's whole height while hidden, 0 while shown.
+  const [lift, setLift] = useState(0)
+  useEffect(() => {
+    let last = window.scrollY
+    let frame: number | undefined
+    const onScroll = () => {
+      if (frame !== undefined) return
+      frame = requestAnimationFrame(() => {
+        frame = undefined
+        const y = window.scrollY
+        // Never hide while the header still covers its own spot at the top.
+        const height = ref.current?.offsetHeight ?? 0
+        if (y <= height) {
+          setLift(0)
+          last = y
+        } else if (Math.abs(y - last) > SCROLL_SLOP) {
+          setLift(y > last ? height : 0)
+          last = y
+        }
+      })
+    }
+    window.addEventListener("scroll", onScroll, { passive: true })
+    return () => {
+      window.removeEventListener("scroll", onScroll)
+      if (frame !== undefined) cancelAnimationFrame(frame)
+    }
+  }, [])
+
+  const hidden = lift > 0 && !menuOpen
+  const slide = "transition-transform duration-300 ease-[ease] motion-reduce:transition-none"
+
   return (
-    <header ref={ref} className="sticky top-0 z-50 w-full">
+    <header
+      ref={ref}
+      // Keyboard focus landing in a hidden header brings it back.
+      onFocus={() => setLift(0)}
+      // The header box itself stays put, empty once its two rows are gone: let
+      // clicks through to the page under it.
+      className={`sticky top-0 z-50 w-full ${hidden ? "pointer-events-none" : ""}`}
+    >
       {/* Strip: the tagline, then the organisation's links and the language.
           Links are 24px tall (3px padding on an 18px line) inside a 32px strip. */}
-      <div className="relative z-10 bg-brand px-4 py-[4px] sm:px-10 text-[12px] tracking-[0.08em] text-[rgba(255,250,245,0.92)]">
+      <div className={`${slide} ${hidden ? "-translate-y-full" : ""} relative z-10 bg-brand px-4 py-[4px] sm:px-10 text-[12px] tracking-[0.08em] text-[rgba(255,250,245,0.92)]`}>
         <div className="mx-auto flex max-w-[1440px] items-center justify-between gap-6">
           <span className="hidden min-w-0 flex-1 truncate italic tracking-[0.04em] opacity-85 md:block">
             {t("header.announcement")}
@@ -161,7 +203,8 @@ export default function Header() {
 
       {/* Main bar */}
       <div
-        className="relative border-b border-[rgba(229,168,50,0.25)] bg-maroon px-4 sm:px-10"
+        className={`${slide} relative border-b border-[rgba(229,168,50,0.25)] bg-maroon px-4 sm:px-10`}
+        style={hidden ? { transform: `translateY(-${lift}px)` } : undefined}
       >
         <div className="mx-auto flex max-w-[1440px] items-center justify-between gap-x-3 py-3 sm:gap-x-7 lg:py-4">
           {/* The brand is this page's own home, not bdrc.io — it came pointing
