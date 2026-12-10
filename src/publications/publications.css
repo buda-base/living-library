@@ -196,6 +196,62 @@
   text-wrap: pretty;
 }
 
+/* the report list in two batches: the newest with a short intro, then 1 to 8 */
+.pub-page .reports-batch + .reports-batch {
+  margin-top: 56px;
+}
+.pub-page .batch-intro {
+  max-width: 860px;
+  margin-bottom: 22px;
+}
+.pub-page .batch-intro .eyebrow {
+  margin-bottom: 8px;
+}
+.pub-page .batch-intro h3 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 27px;
+  line-height: 1.2;
+  margin-bottom: 8px;
+}
+.pub-page .batch-intro p {
+  font-size: 16px;
+  line-height: 1.68;
+  color: var(--hub-body);
+  text-wrap: pretty;
+}
+
+/* the newest batch's panel already sets it off: no rule under the series intro */
+.pub-page .reports .reports-intro {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+/* each batch draws the rule under its own intro, as above the papers */
+.pub-page .batch-intro {
+  padding-bottom: 22px;
+  border-bottom: 1px solid rgba(139, 30, 43, 0.25);
+}
+
+/* the newest batch stands in its own panel, a deeper sand under a gold rule,
+   so it reads apart from reports 1 to 8 on the band's lighter sand */
+.pub-page .reports-batch.latest {
+  background: #ead9bf;
+  border-top: 3px solid var(--color-gold);
+  border-radius: 2px;
+  padding: 34px 36px 38px;
+  margin-inline: -36px;
+}
+.pub-page .reports-batch.latest .report {
+  background: var(--hub-card);
+}
+@media (max-width: 760px) {
+  .pub-page .reports-batch.latest {
+    margin-inline: -16px;
+    padding: 26px 16px 30px;
+  }
+}
+
 .pub-page .report-list {
   list-style: none;
   margin: 0;

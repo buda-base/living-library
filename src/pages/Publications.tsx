@@ -7,6 +7,7 @@ import { linkProps } from "../lib/links"
 import {
   coverSrc,
   DF_ASSETS,
+  LATEST_FROM,
   pdfHref,
   REPORTS,
   ZENODO_COMMUNITY,
@@ -25,6 +26,9 @@ import "../publications/publications.css"
 
 /** BDRC's newsletter (also in the header's resources menu, components/resources.ts). */
 const SUBSTACK = "https://bdrc.substack.com/"
+
+const LATEST = REPORTS.filter((r) => r.number >= LATEST_FROM)
+const EARLIER = REPORTS.filter((r) => r.number < LATEST_FROM)
 
 const PDF_LINK = { target: "_blank", rel: "noopener", type: "application/pdf" } as const
 
@@ -250,11 +254,40 @@ export default function Publications() {
                   status until a person has followed it up.
                 </p>
               </div>
-              <ol className="report-list">
-                {REPORTS.map((r) => (
-                  <ReportItem key={r.number} report={r} />
-                ))}
-              </ol>
+
+              {/* The newest batch first, with its own short intro */}
+              <section className="reports-batch latest" aria-labelledby="latest-h">
+                <div className="batch-intro">
+                  <div className="eyebrow">New · 9 December 2026</div>
+                  <h3 id="latest-h">Reports 9 to 16</h3>
+                  <p>
+                    Where reports 3 to 8 traced how the Great Perfection traditions took shape,
+                    the eight new reports turn to the texts themselves: the vocabulary of
+                    liberation across the Buddhist and Bon sections, one word written two ways,
+                    Longchenpa’s six kinds of mindfulness, the way two canons are put together,
+                    a single file of the rNying ma rgyud ’bum, the copies of the{" "}
+                    <i>Kun byed rgyal po</i>, and the history of <i>thod rgal</i>. The last of
+                    them reads the method and evidence of a recent book.
+                  </p>
+                </div>
+                <ol className="report-list">
+                  {LATEST.map((r) => (
+                    <ReportItem key={r.number} report={r} />
+                  ))}
+                </ol>
+              </section>
+
+              <section className="reports-batch" aria-labelledby="earlier-h">
+                <div className="batch-intro">
+                  <h3 id="earlier-h">Reports 1 to 8</h3>
+                  <p>Revised in the same release, 9 December 2026.</p>
+                </div>
+                <ol className="report-list">
+                  {EARLIER.map((r) => (
+                    <ReportItem key={r.number} report={r} />
+                  ))}
+                </ol>
+              </section>
             </div>
           </section>
         </main>
