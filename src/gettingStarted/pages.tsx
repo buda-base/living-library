@@ -1447,7 +1447,9 @@ const SCHOOLS: PageBuilder = (t) => ({
  *   79,000; the last three (TTBBC, the Nepalese manuscripts, Pemako, 22,000 to
  *   13,000 pages) are smaller but here for what they preserve.
  * - partners: images served by the partner library over IIIF, so BDRC has no
- *   page count for them; ranked by number of texts.
+ *   page count for them; ranked by number of texts. The EAP collections
+ *   (Ogyen Choling, EAP 676) were dropped in Dec. 2026: BUDA showed 1 and 0 of
+ *   their texts. Check them again once Élie's EAP import is done.
  */
 const COLLECTION_GROUPS: Record<"big" | "partners", [string, string, string][]> = {
   big: [
@@ -1470,9 +1472,9 @@ const COLLECTION_GROUPS: Record<"big" | "partners", [string, string, string][]> 
   ],
   partners: [
     ["leiden", "PR0LULDC001", "/assets/gettingStarted/collections/leiden.jpg"],
-    ["eap105", "PR0EAP105-2", "/assets/gettingStarted/collections/eap105.jpg"],
-    ["eap676", "PR0EAP676", "/assets/gettingStarted/collections/eap676.jpg"],
+    ["waddell", "PR0SBB001", "/assets/gettingStarted/collections/waddell.jpg"],
     ["cudl", "PR0CDL01", "/assets/gettingStarted/collections/cudl.jpg"],
+    ["utokyo", "PR0UTSAT001", "/assets/gettingStarted/collections/utokyo.jpg"],
   ],
 }
 

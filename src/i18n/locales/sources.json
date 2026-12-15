@@ -9581,15 +9581,7 @@
       "auto": true
     },
     "gettingStarted:collections.big.items.leiden.body": {
-      "en": "59f08e456f",
-      "auto": true
-    },
-    "gettingStarted:collections.big.items.eap676.title": {
-      "en": "5eae916742",
-      "auto": true
-    },
-    "gettingStarted:collections.big.items.eap676.body": {
-      "en": "eeddc37fa1",
+      "en": "e51500bc4e",
       "auto": true
     },
     "gettingStarted:collections.big.items.cudl.title": {
@@ -9608,12 +9600,20 @@
       "en": "09b12770a8",
       "auto": true
     },
-    "gettingStarted:collections.big.items.eap105.title": {
-      "en": "c8e79ccae8",
+    "gettingStarted:collections.big.items.waddell.title": {
+      "en": "db92afdd1c",
       "auto": true
     },
-    "gettingStarted:collections.big.items.eap105.body": {
-      "en": "80e4db6f06",
+    "gettingStarted:collections.big.items.waddell.body": {
+      "en": "74844bf2da",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.utokyo.title": {
+      "en": "5fd1639499",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.utokyo.body": {
+      "en": "f7b27226a3",
       "auto": true
     }
   },
@@ -19363,15 +19363,7 @@
       "auto": true
     },
     "gettingStarted:collections.big.items.leiden.body": {
-      "en": "59f08e456f",
-      "auto": true
-    },
-    "gettingStarted:collections.big.items.eap676.title": {
-      "en": "5eae916742",
-      "auto": true
-    },
-    "gettingStarted:collections.big.items.eap676.body": {
-      "en": "eeddc37fa1",
+      "en": "e51500bc4e",
       "auto": true
     },
     "gettingStarted:collections.big.items.cudl.title": {
@@ -19390,12 +19382,20 @@
       "en": "09b12770a8",
       "auto": true
     },
-    "gettingStarted:collections.big.items.eap105.title": {
-      "en": "c8e79ccae8",
+    "gettingStarted:collections.big.items.waddell.title": {
+      "en": "db92afdd1c",
       "auto": true
     },
-    "gettingStarted:collections.big.items.eap105.body": {
-      "en": "80e4db6f06",
+    "gettingStarted:collections.big.items.waddell.body": {
+      "en": "74844bf2da",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.utokyo.title": {
+      "en": "5fd1639499",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.utokyo.body": {
+      "en": "f7b27226a3",
       "auto": true
     }
   }

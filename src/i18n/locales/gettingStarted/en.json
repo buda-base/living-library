@@ -792,19 +792,19 @@
         },
         "leiden": {
           "title": "Leiden University Library",
-          "body": "1,400+ texts. Tibetan block prints and manuscripts held at Leiden."
+          "body": "1,400+ texts. Tibetan block prints and manuscripts gathered in Calcutta by the Dutch orientalist Johan van Manen (1877–1943), founder of Tibetology in the Netherlands."
         },
-        "eap105": {
-          "title": "Ogyen Choling manuscripts, Bhutan (EAP 105)",
-          "body": "530 manuscripts from the Ogyen Choling manor in Bumthang, central Bhutan, digitized with the British Library’s Endangered Archives Programme."
-        },
-        "eap676": {
-          "title": "Newar Sanskrit manuscripts (EAP 676)",
-          "body": "230+ Sanskrit Buddhist manuscripts from Nepal, digitized with the Endangered Archives Programme."
+        "waddell": {
+          "title": "Waddell Collection, Staatsbibliothek zu Berlin",
+          "body": "270 texts. From the collection that Laurence Waddell (1854–1938) sold to the Royal Museum of Ethnology in Berlin in 1906."
         },
         "cudl": {
           "title": "Cambridge University Digital Library",
           "body": "180+ manuscripts from the collections of Cambridge University Library."
+        },
+        "utokyo": {
+          "title": "Sanskrit manuscripts, University of Tokyo Library",
+          "body": "58 texts. Buddhist palm-leaf manuscripts in Sanskrit from the University of Tokyo’s General Library, published with the SAT Daizōkyō Database Committee."
         }
       }
     },
