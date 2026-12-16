@@ -58,7 +58,7 @@ export type HubBlock =
   | { kind: "why"; children: ReactNode }
   | { kind: "bullets"; items: ReactNode[] }
   | { kind: "steps"; items: ReactNode[]; guide?: ReactNode }
-  | { kind: "cards"; cards: HubCard[]; columns?: 4 | 6 }
+  | { kind: "cards"; cards: HubCard[]; columns?: 4 | 5 | 6 }
   | { kind: "plates"; plates: HubPlate[] }
   | { kind: "table"; head: [string, string]; rows: [string, ReactNode][] }
   /** A call to action of its own, e.g. "Browse the collection" under a grid of highlights. */
@@ -1475,6 +1475,7 @@ const COLLECTION_GROUPS: Record<"big" | "partners", [string, string, string][]> 
     ["waddell", "PR0SBB001", "/assets/gettingStarted/collections/waddell.jpg"],
     ["cudl", "PR0CDL01", "/assets/gettingStarted/collections/cudl.jpg"],
     ["utokyo", "PR0UTSAT001", "/assets/gettingStarted/collections/utokyo.jpg"],
+    ["hodgson", "PR0IA_HOD01", "/assets/gettingStarted/collections/hodgson.jpg"],
   ],
 }
 
@@ -1489,7 +1490,8 @@ function collectionSection(t: HubT, group: keyof typeof COLLECTION_GROUPS): HubS
       { kind: "prose", children: <p>{t(`collections.${group}.intro`)}</p> },
       {
         kind: "cards",
-        columns: 4,
+        // the partners fit on one row of five
+        columns: group === "partners" ? 5 : 4,
         cards: COLLECTION_GROUPS[group].map(([key, pr, src]) => {
           const record = `/show/bdr:${pr}`
           const page = collectionPage(pr)

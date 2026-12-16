@@ -805,6 +805,10 @@
         "utokyo": {
           "title": "Sanskrit manuscripts, University of Tokyo Library",
           "body": "58 texts. Buddhist palm-leaf manuscripts in Sanskrit from the University of Tokyo’s General Library, published with the SAT Daizōkyō Database Committee."
+        },
+        "hodgson": {
+          "title": "Hodgson Collection",
+          "body": "32 texts. Sanskrit Buddhist manuscripts that Brian Houghton Hodgson, a 19th-century British civil servant in India and Nepal, gave to the Royal Asiatic Society, digitized by the Internet Archive."
         }
       }
     },

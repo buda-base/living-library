@@ -9615,6 +9615,14 @@
     "gettingStarted:collections.big.items.utokyo.body": {
       "en": "f7b27226a3",
       "auto": true
+    },
+    "gettingStarted:collections.big.items.hodgson.title": {
+      "en": "afbdb71145",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.hodgson.body": {
+      "en": "03959cc2df",
+      "auto": true
     }
   },
   "zh": {
@@ -19396,6 +19404,14 @@
     },
     "gettingStarted:collections.big.items.utokyo.body": {
       "en": "f7b27226a3",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.hodgson.title": {
+      "en": "afbdb71145",
+      "auto": true
+    },
+    "gettingStarted:collections.big.items.hodgson.body": {
+      "en": "03959cc2df",
       "auto": true
     }
   }

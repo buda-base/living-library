@@ -313,6 +313,11 @@
 .hub-page .cards.cards-4 {
   grid-template-columns: repeat(auto-fit, minmax(max(240px, calc((100% - 3 * 16px) / 4)), 1fr));
 }
+/* at most five across, the partner libraries on one row; narrower cards (200px)
+   so that five fit in the page width */
+.hub-page .cards.cards-5 {
+  grid-template-columns: repeat(auto-fit, minmax(max(200px, calc((100% - 4 * 16px) / 5)), 1fr));
+}
 .hub-page .card {
   display: flex;
   flex-direction: column;
